@@ -62,8 +62,8 @@ Now, let us analyze what each line denotes.
 "monster_name": "A monster name",
 ```
 
-The option "monster_name" denotes how the entry/monster should be named. The option is then separated by a colon ":" followed by the name for the entry in double quotes. 
-For this case, we have as the name "A monster name", which can be renamed to any other name. \
+The option "monster_name" denotes how the entry/monster should be named. The option is then separated by a colon ":" followed by the name of the entry in double quotes. 
+For this case, we have as the name "A monster name", which can be renamed to any other name.
 
 ```JSON
 "monster_description": "A monster description",
