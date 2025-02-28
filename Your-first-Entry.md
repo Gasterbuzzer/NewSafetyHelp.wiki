@@ -73,7 +73,7 @@ For this example, let us see an example template how the game formats it's descr
 ```JSON
 "monster_description": "<b>DESCRIPTION:</b>\n\nExample Description. \n\n<b>DANGER:</b>\n\nExample Danger Description. \n\n<b>SOLUTION:</b>\n\nExample Solution Description.",
 ```
-Here, all sections are divided by a `\n\n<b>SECTION_NAME:</b>\n\n` attribute string, anything followed by it will appear as if it belonged to a section. The "\n" denotes a newline, while the "<b> TEXT BETWEEN </b>" tags make the text in between the tags bold.
+Here, all sections are divided by a `\n\n<b>SECTION_NAME:</b>\n\n` attribute string, anything followed by it will appear as if it belonged to a section. The "\n" denotes a newline, while the `<b> TEXT BETWEEN </b>` tags make the text in between the tags bold.
 For more tags, see the Rich Text Markup documentation.
 
 We can also provide an image and an audio clip for our entry:
