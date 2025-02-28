@@ -1,3 +1,3 @@
 
 ***
-Next: [Your first Entry](Your first entry)
+Next: [Your first Entry](Your-first-Entry)
