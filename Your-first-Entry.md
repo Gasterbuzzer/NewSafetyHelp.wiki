@@ -20,3 +20,22 @@ A folder named **NewSafetyHelp** should be here, if not, launch the game once. T
 Here we can create any new folder which can hold any amount of entries. It is required to create a folder for it, but you are free to name it anything.\
 Step inside the newly created folder and create a new text file: \
 ![NewTXT](https://github.com/user-attachments/assets/e5453d3d-df99-47b7-947d-6d4ecfaca030)
+
+If you have file extensions shown, replace the ".txt" to ".json" which is a format that NewSafetyHelp understands. A human-readable format. \
+If you cannot see the ".txt" either enable it under [Folder Options](https://support.microsoft.com/en-us/windows/file-explorer-in-windows-ef370130-1cca-9dc5-e0df-2f7416fe1cb1) (Recommended) or open the file and make sure to save it as a ".json" file by extending it to the end of the file. \
+Incase its hidden for you, the image shows where you can disable hiding the file extension in Folder Options: \
+![hiddenfolder](https://github.com/user-attachments/assets/aafef095-9bc7-413b-8045-14e6788f02f5)
+
+After converting it to a json file, it should look like this: \
+![image](https://github.com/user-attachments/assets/1aaa3d76-5a0d-4826-8dde-9271df828b89)
+
+Open it up with your prefered editor and insert the following default layout for JSON Files (The curly brackets are required):
+```JSON
+{
+	"monster_name": "A monster name",
+	"monster_description": "A monster description",
+	"monster_portrait_image_name": "image_of_a_monster.png"
+}
+```
+
+After this, save the file and you have finished the setup. Next up, we will cover how to modify the entry and
