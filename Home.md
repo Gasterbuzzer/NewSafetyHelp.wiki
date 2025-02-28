@@ -8,7 +8,7 @@
 
 <br/><br/>
 
-This Wiki contains the documentation of all features and how to apply them.
+This wiki contains the documentation of all features and how to apply them.
 
 The first section will handle how to create a simple entry for the game.
 
