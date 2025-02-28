@@ -52,7 +52,7 @@ If you wish to add a new line or option, just append it below the lowest line an
 	"monster_name": "A monster name",
 	"monster_description": "A monster description",
 	"monster_portrait_image_name": "image_of_a_monster.png",
-        "monster_audio_clip_name": "cat_pizza.mp3"
+        "monster_audio_clip_name": "monster_audio_clip.mp3"
 }
 ```
 
@@ -74,4 +74,14 @@ For this example, let us see an example template how the game formats it's descr
 "monster_description": "<b>DESCRIPTION:</b>\n\nExample Description. \n\n<b>DANGER:</b>\n\nExample Danger Description. \n\n<b>SOLUTION:</b>\n\nExample Solution Description.",
 ```
 Here, all sections are divided by a `\n\n<b>SECTION_NAME:</b>\n\n` attribute string, anything followed by it will appear as if it belonged to a section. The "\n" denotes a newline, while the "<b> TEXT BETWEEN </b>" tags make the text in between the tags bold.
-For more tags, see the Rich Text Markup documentation.
+For more tags, see the Rich Text Markup documentation. \
+
+We can also provide an image and an audio clip for our entry:
+
+```JSON
+"monster_portrait_image_name": "image_of_a_monster.png",
+"monster_audio_clip_name": "monster_audio_clip.mp3"
+```
+
+For these to work, the file names must also be included in the same folder ass the JSON file:
+![logo](https://github.com/user-attachments/assets/3eca28fe-a846-477e-ab61-9dc766d470a5)
