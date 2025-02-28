@@ -89,6 +89,7 @@ For these to work, the file names must also be included in the same folder ass t
 In the JSON file, the name of the file with its extension must be provided. This ensures that they are correctly imported. Not all formats are supported, but most modern and most used are. See the Unity Documentation for a list if it is failing for you. ([Audio Types](https://docs.unity3d.com/ScriptReference/AudioType.html), [Image and other File Types](https://docs.unity3d.com/Manual/AssetTypes.html))
 
 Excluding the name and the description, if you provide the image and clip, you should see a new entry appear in the game that looks like this:
+![image](https://github.com/user-attachments/assets/099a000a-adc0-4934-8073-08ec07b530b8)
 
 
 
