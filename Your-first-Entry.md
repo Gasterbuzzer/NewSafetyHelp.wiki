@@ -26,10 +26,10 @@ If you cannot see the ".txt" either enable it under [Folder Options](https://sup
 Incase its hidden for you, the image shows where you can disable hiding the file extension in Folder Options: \
 ![hiddenfolder](https://github.com/user-attachments/assets/aafef095-9bc7-413b-8045-14e6788f02f5)
 
-After converting it to a json file, it should look like this: \
+After converting it to a JSON file, it should look like this: \
 ![image](https://github.com/user-attachments/assets/1aaa3d76-5a0d-4826-8dde-9271df828b89)
 
-Open it up with your prefered editor and insert the following default layout for JSON Files (The curly brackets are required):
+Open it up with your preferred editor and insert the following default layout for JSON Files (The curly brackets are required):
 ```JSON
 {
 	"monster_name": "A monster name",
@@ -46,7 +46,7 @@ Now that we have a simple file containing the basic structure of an entry, we ca
 
 As it can be seen, all options are separated by a line followed with a comma value. As it is required to follow the JSON Format (If interested: [JSON Tutorial](https://www.w3schools.com/js/js_json_intro.asp)) all texts (strings) must be contained inside two double quotes, while numbers do not use any double quotes.
 
-If you wish to add a new line or option, just append it below the lowest line and make sure that it stays between the curly brackets and that the previous line includes a comma to separate the lines. For now ignore what it exactly means, but notice that the previous line now has a comma at the end followed by a new line:
+If you wish to add a new line or option, just append it below the lowest line and make sure that it stays between the curly brackets and that the previous line includes a comma to separate the lines. For now, ignore what it exactly means, but notice that the previous line now has a comma at the end followed by a new line:
 ```JSON
 {
 	"monster_name": "A monster name",
@@ -56,4 +56,22 @@ If you wish to add a new line or option, just append it below the lowest line an
 }
 ```
 
+Now, let us analyze what each line denotes.
 
+```JSON
+"monster_name": "A monster name",
+```
+
+The option "monster_name" denotes how the entry/monster should be named. The option is then separated by a colon ":" followed by the name for the entry in double quotes. 
+For this case, we have as the name "A monster name", which can be renamed to any other name. \
+
+```JSON
+"monster_description": "A monster description",
+```
+Just as the name, we can also provide a description. The description for standard entries in the game are written in [Rich Text Markup](https://docs.unity3d.com/Packages/com.unity.textmeshpro@4.0/manual/RichText.html), so if you wish to color or change any part of the description, visit the official documentation. \
+For this example, let us see an example template how the game formats it's description:
+```JSON
+"monster_description": "<b>DESCRIPTION:</b>\n\nExample Description. \n\n<b>DANGER:</b>\n\nExample Danger Description. \n\n<b>SOLUTION:</b>\n\nExample Solution Description.",
+```
+Here, all sections are divided by a `\n\n<b>SECTION_NAME:</b>\n\n` attribute string, anything followed by it will appear as if it belonged to a section. The "\n" denotes a newline, while the "<b> TEXT BETWEEN </b>" tags make the text in between the tags bold.
+For more tags, see the Rich Text Markup documentation.
