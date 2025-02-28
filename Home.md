@@ -1,6 +1,6 @@
 <div align="center"> 
 
-### Welcome to the NewSafetyHelp Wiki! 
+# Welcome to the NewSafetyHelp Wiki! 
 
 <img src="https://github.com/user-attachments/assets/6a09e932-7bca-484c-a4d5-de41e460a178" width="400">
 
