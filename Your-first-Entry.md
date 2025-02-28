@@ -2,7 +2,7 @@
 
 This following section will cover all the basics on how to create a new entry for **NewSafetyHelp**.
 
-### Setup
+## Setup
 
 But first a small section on how to set up a new entry.
 
@@ -38,4 +38,6 @@ Open it up with your prefered editor and insert the following default layout for
 }
 ```
 
-After this, save the file and you have finished the setup. Next up, we will cover how to modify the entry and
+After this, save the file and you have finished the setup. Next up, we will cover how to modify the entry.
+
+## Simple Entry
