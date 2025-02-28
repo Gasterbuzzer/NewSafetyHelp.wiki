@@ -41,3 +41,19 @@ Open it up with your prefered editor and insert the following default layout for
 After this, save the file and you have finished the setup. Next up, we will cover how to modify the entry.
 
 ## Simple Entry
+
+Now that we have a simple file containing the basic structure of an entry, we can start working on it. Please note, that technically all values are optional, though not including something may have unexpected or unwanted behavior.
+
+As it can be seen, all options are separated by a line followed with a comma value. As it is required to follow the JSON Format (If interested: [JSON Tutorial](https://www.w3schools.com/js/js_json_intro.asp)) all texts (strings) must be contained inside two double quotes, while numbers do not use any double quotes.
+
+If you wish to add a new line or option, just append it below the lowest line and make sure that it stays between the curly brackets and that the previous line includes a comma to separate the lines. For now ignore what it exactly means, but notice that the previous line now has a comma at the end followed by a new line:
+```JSON
+{
+	"monster_name": "A monster name",
+	"monster_description": "A monster description",
+	"monster_portrait_image_name": "image_of_a_monster.png",
+        "monster_audio_clip_name": "cat_pizza.mp3"
+}
+```
+
+
