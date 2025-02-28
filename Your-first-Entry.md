@@ -1,6 +1,8 @@
-### Setup
+# Your first Entry
 
 This following section will cover all the basics on how to create a new entry for **NewSafetyHelp**.
+
+### Setup
 
 But first a small section on how to set up a new entry.
 
