@@ -83,5 +83,9 @@ We can also provide an image and an audio clip for our entry:
 "monster_audio_clip_name": "monster_audio_clip.mp3"
 ```
 
-For these to work, the file names must also be included in the same folder ass the JSON file:
-![logo](https://github.com/user-attachments/assets/3eca28fe-a846-477e-ab61-9dc766d470a5)
+For these to work, the file names must also be included in the same folder ass the JSON file (Must be in the same folder): \
+![image](https://github.com/user-attachments/assets/5ec3b324-e4dc-43e8-bc27-99c9ac1d8563)
+
+In the JSON file, the name of the file with its extension must be provided. This ensures that they are correctly imported. Not all formats are supported, but most modern and most used are. See the Unity Documentation for a list if it is failing for you. ([Audio Types](https://docs.unity3d.com/ScriptReference/AudioType.html), [Image and other File Types](https://docs.unity3d.com/Manual/AssetTypes.html)) \
+
+
