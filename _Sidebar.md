@@ -3,6 +3,5 @@
   * Setup
   * Simple Entry
   * Extending the Example
-  * Advanced Features
-  * Replacing an Entry
+  * Advanced Features (Replacing an Entry)
 * Documentation
