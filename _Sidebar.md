@@ -3,5 +3,5 @@
   * [Setup](Your-first-Entry#setup)
   * [Simple Entry](Your-first-Entry#simple-entry)
   * [Extending the Example](Your-first-Entry#extending-the-example-replacing-an-entry)
-  * [Advanced Features (Replacing an Entry)](Your-first-Entry#setup)
+  * [Advanced Features (Replacing an Entry)](Your-first-Entry#advanced-features)
 * [Documentation](Documentation)
