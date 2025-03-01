@@ -95,6 +95,16 @@ The game also supports some accessibility features that automatically hides any 
 It is best to also allow the game to do it for our entry if present. Every phobia is set to false by default, so no need to mention every single one. \
 Here is a list of all available phobias and how to enable them. They can hold either the value `true` or `false`, which is different to the strings (text) we previously had which required the double quotes, Booleans (true or false) do not require them.
 
+```JSON
+"spider_phobia": true,
+"darkness_phobia": true,
+"dog_phobia": true,
+"holes_phobia": true,
+"insect_phobia": true,
+"watching_phobia": true,
+"tight_space_phobia": true
+```
+
 This should cover how a simple entry works, for the next section, let us expand it and use more features.
 
 ## Extending the Example
