@@ -111,5 +111,27 @@ This should cover how a simple entry works, for the next section, let us expand 
 ## Extending the Example
 
 We can not only create a new entry and be happy to see it, but we can even make a caller for it.
+A custom caller will replace a main campaign caller with a certain chance (By default: 10% = 0.1).
 
-For this to work
+For this, we add this new example section into our JSON. It must be in the same JSON file for it to be associated to the same entry.
+
+```JSON
+
+"include_campaign": true,
+
+"caller_name": "Caller Name Here",
+"caller_transcript": "Caller Text Here: Hello I need help!",
+"caller_image_name": "caller_image.jpg",
+"caller_audio_clip_name": "caller_audio.mp3"
+```
+
+The first line:
+```JSON
+"include_campaign": true
+```
+Allows us to enable the caller for main campaign, if not provided it will assume it's only for arcade/training mode. Arcade/Training mode, however, will only use the caller audio and the `"arcade_calls"` tag which contains a list (A list are multiple texts inside square brackets):
+```JSON
+"arcade_calls": ["Hello call 1 random", "Hello call 2 random"]
+```
+
+
