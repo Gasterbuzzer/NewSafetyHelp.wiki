@@ -64,7 +64,7 @@ Now, let us analyze what each line denotes.
 "monster_name": "A monster name",
 ```
 
-The option "monster_name" denotes how the entry/monster should be named. The option is then separated by a colon ":" followed by the name of the entry in double quotes. 
+The option "monster_name" denotes how the entry/monster should be named. The option is then separated by a colon ":" followed by the name of the entry in double quotes. \
 For this case, we have as the name "A monster name", which can be renamed to any other name.
 
 ```JSON
@@ -119,7 +119,7 @@ This should cover how a simple entry works, for the next section, let us expand 
 
 ## Extending the Example (Replacing an Entry)
 
-We can not only create a new entry and be happy to see it, but we can even make a caller for it.
+We can not only create a new entry and be happy to see it, but we can even make a caller for it. \
 A custom caller will replace a main campaign caller with a certain chance (By default: 10% = 0.1).
 
 For this, we add this new example section into our JSON. It must be in the same JSON file for it to be associated to the same entry.
@@ -156,7 +156,7 @@ And again, we can set the audio and the image of the caller:
 "caller_audio_clip_name": "caller_audio.mp3"
 ```
 
-Now let us see a more advanced caller and how to maybe test it.
+Now let us see a more advanced caller and how to maybe test it. \
 The caller has a random chance to replace the actual caller, we can adjust the chance to a higher one, we can set it to 100% (1.0) for example:
 ```JSON
 "caller_chance": 1.0
@@ -170,7 +170,7 @@ To make it more immersive and less annoying, the custom caller will only be able
 If we provide all valid lines, a caller could look like this now:
 ![image](https://github.com/user-attachments/assets/b3698840-f38f-41a0-b575-424442690cfd)
 
-We can also allow the custom entry to work only in the DLC (Seasonal Worker) or in both the main game and the DLC. 
+We can also allow the custom entry to work only in the DLC (Seasonal Worker) or in both the main game and the DLC. \
 We can provide either one of these:
 ```JSON
 "only_dlc": true,
@@ -188,7 +188,7 @@ Each entry in the game has its own ID, if we know the ID or wish to provide our 
 ```JSON
 "monster_id": 74
 ```
-Note, you do not need to provide an ID for adding entries, it is automatically handled if not provided.
+Note, you do not need to provide an ID for adding entries, it is automatically handled if not provided. \
 If you provide the same ID as an existing entry, it will replace it with everything provided.
 
 Now, sometimes we only wish to update an entry instead of replacing the entire entry. We can do that by providing the replace entry tag:
@@ -208,5 +208,6 @@ If true, it will replace the entry with the provided name. So for example if we 
 With a nice hat added, it look like this:
 ![image](https://github.com/user-attachments/assets/fa0e3dd7-877e-4950-9be1-fba7eb085603)
 
-And that covers all the features!
-If you want to read what each tags does in a quick overview, then check out the documentation.
+And that covers all the features! \
+If you want to read what each tags does in a quick overview, then check out the documentation.  \
+Have fun 
