@@ -99,9 +99,9 @@ Here is a list of all available phobias and how to enable them. They can hold ei
 "spider_phobia": true,
 "darkness_phobia": true,
 "dog_phobia": true,
-"holes_phobia": true,
+"holes_phobia": false,
 "insect_phobia": true,
-"watching_phobia": true,
+"watching_phobia": false,
 "tight_space_phobia": true
 ```
 
