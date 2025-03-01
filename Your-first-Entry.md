@@ -117,7 +117,7 @@ Here is a list of all available phobias and how to enable them. They can hold ei
 For a more detailed description, you can read the documentation section on each of the values and much more. \
 This should cover how a simple entry works, for the next section, let us expand it and use more features.
 
-## Extending the Example
+## Extending the Example (Replacing an Entry)
 
 We can not only create a new entry and be happy to see it, but we can even make a caller for it.
 A custom caller will replace a main campaign caller with a certain chance (By default: 10% = 0.1).
