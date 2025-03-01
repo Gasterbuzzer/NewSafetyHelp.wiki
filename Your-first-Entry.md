@@ -117,7 +117,7 @@ Here is a list of all available phobias and how to enable them. They can hold ei
 For a more detailed description, you can read the documentation section on each of the values and much more. \
 This should cover how a simple entry works, for the next section, let us expand it and use more features.
 
-## Extending the Example (Replacing an Entry)
+## Extending the Example
 
 We can not only create a new entry and be happy to see it, but we can even make a caller for it. \
 A custom caller will replace a main campaign caller with a certain chance (By default: 10% = 0.1).
@@ -180,7 +180,7 @@ The only DLC means the entry will only appear in the DLC, while include DLC mean
 
 This covers all the basic functionalities of the Mod, the next section will cover a more advanced topic of replacing an entry instead of adding a new one.
 
-## Advanced Features
+## Advanced Features (Replacing an Entry)
 
 In order to replace an entry, we can do it in two ways. Either we provide a monster ID and it will completely replace the entry or we only replace parts we provide.
 
