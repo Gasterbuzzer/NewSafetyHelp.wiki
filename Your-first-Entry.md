@@ -205,5 +205,5 @@ If true, it will replace the entry with the provided name. So for example if we 
 "monster_description": "No, no more entry for the Animation for you!"
 ```
 
-This will result in (With a nice hat added):
+With a nice hat added, it look like this:
 ![image](https://github.com/user-attachments/assets/fa0e3dd7-877e-4950-9be1-fba7eb085603)
