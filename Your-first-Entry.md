@@ -105,6 +105,7 @@ Here is a list of all available phobias and how to enable them. They can hold ei
 "tight_space_phobia": true
 ```
 
+For a more detailed description, you can read the documentation section on each of the values and much more. \
 This should cover how a simple entry works, for the next section, let us expand it and use more features.
 
 ## Extending the Example
