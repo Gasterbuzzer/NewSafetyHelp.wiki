@@ -170,3 +170,14 @@ To make it more immersive and less annoying, the custom caller will only be able
 If we provide all valid lines, a caller could look like this now:
 ![image](https://github.com/user-attachments/assets/b3698840-f38f-41a0-b575-424442690cfd)
 
+We can also allow the custom entry to work only in the DLC (Seasonal Worker) or in both the main game and the DLC. 
+We can provide either one of these:
+```JSON
+"only_dlc": true,
+"include_dlc": true
+```
+The only DLC means the entry will only appear in the DLC, while include DLC means to also include it in the DLC.
+
+This covers all the basic functionalities of the Mod, the next section will cover a more advanced topic of replacing an entry instead of adding a new one.
+
+## Advanced Features
