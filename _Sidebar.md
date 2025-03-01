@@ -2,6 +2,6 @@
 * [Your first Entry](Your-first-Entry)
   * [Setup](Your-first-Entry#setup)
   * [Simple Entry](Your-first-Entry#simple-entry)
-  * [Extending the Example](Your-first-Entry#extending-the-example-replacing-an-entry)
-  * [Advanced Features (Replacing an Entry)](Your-first-Entry#advanced-features)
+  * [Extending the Example](Your-first-Entry#extending-the-example)
+  * [Advanced Features (Replacing an Entry)](Your-first-Entry#advanced-features-replacing-an-entry)
 * [Documentation](Documentation)
