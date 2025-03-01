@@ -34,7 +34,9 @@ Open it up with your preferred editor and insert the following default layout fo
 {
 	"monster_name": "A monster name",
 	"monster_description": "A monster description",
-	"monster_portrait_image_name": "image_of_a_monster.png"
+	"monster_portrait_image_name": "image_of_a_monster.png",
+
+        "access_level": 0
 }
 ```
 
