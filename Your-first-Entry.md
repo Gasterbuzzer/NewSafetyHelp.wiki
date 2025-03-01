@@ -93,4 +93,8 @@ Excluding the audio and the image, you should see a new entry appear in the game
 
 This should cover how a simple entry works, for the next section, let us expand it and use more features.
 
+## Extending the Example
 
+We can not only create a new entry and be happy to see it, but we can even make a caller for it.
+
+For this to work
