@@ -1,5 +1,5 @@
-* Home
-* Your first entry
+* [Home](Home)
+* [Your first Entry](Your-first-Entry)
   * Setup
   * Simple Entry
   * Extending the Example
