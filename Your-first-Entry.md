@@ -134,4 +134,26 @@ Allows us to enable the caller for main campaign, if not provided it will assume
 "arcade_calls": ["Hello call 1 random", "Hello call 2 random"]
 ```
 
+Let's get back to the caller, similar to how we can set the name and the description, we can set the name and the call's transcript:
+```JSON
+"caller_name": "Caller Name Here",
+"caller_transcript": "Caller Text Here: Hello, I need help!",
+```
+(Note, the transcript will automatically be adjusted to the clip's length, so no need to adjust the audio)
 
+And again, we can set the audio and the image of the caller:
+```JSON
+"caller_image_name": "caller_image.jpg",
+"caller_audio_clip_name": "caller_audio.mp3"
+```
+
+Now let us see a more advanced caller and how to maybe test it.
+The caller has a random chance to replace the actual caller, we can adjust the chance to a higher one, we can set it to 100% (1.0) for example:
+```JSON
+"caller_chance": 1.0
+```
+
+To make it more immersive and less annoying, the custom caller will only be able to replace once and never again. This might not be what we want and can get in the way of testing. We set to instead not save over game restarts (Like the phobia section, we can provide either true or false (Default: false)): 
+```JSON
+"allow_calling_again_over_restarts": true
+```
