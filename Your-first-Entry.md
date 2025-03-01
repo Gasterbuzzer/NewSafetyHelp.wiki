@@ -210,4 +210,4 @@ With a nice hat added, it look like this:
 
 And that covers all the features! \
 If you want to read what each tags does in a quick overview, then check out the documentation.  \
-Have fun 
+Have fun creating your new Monsters!
