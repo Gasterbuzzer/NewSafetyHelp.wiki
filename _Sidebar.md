@@ -1,7 +1,7 @@
 * [Home](Home)
 * [Your first Entry](Your-first-Entry)
   * [Setup](Your-first-Entry#setup)
-  * [Simple Entry](Your-first-Entry#setup)
+  * [Simple Entry](Your-first-Entry#simple-entry)
   * [Extending the Example](Your-first-Entry#simple-entry)
   * [Advanced Features (Replacing an Entry)](Your-first-Entry#setup)
 * [Documentation](Documentation)
