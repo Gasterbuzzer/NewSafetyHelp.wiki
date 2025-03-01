@@ -181,3 +181,29 @@ The only DLC means the entry will only appear in the DLC, while include DLC mean
 This covers all the basic functionalities of the Mod, the next section will cover a more advanced topic of replacing an entry instead of adding a new one.
 
 ## Advanced Features
+
+In order to replace an entry, we can do it in two ways. Either we provide a monster ID and it will completely replace the entry or we only replace parts we provide.
+
+Each entry in the game has its own ID, if we know the ID or wish to provide our own ID, we can do that:
+```JSON
+"monster_id": 74
+```
+Note, you do not need to provide an ID for adding entries, it is automatically handled if not provided.
+If you provide the same ID as an existing entry, it will replace it with everything provided.
+
+Now, sometimes we only wish to update an entry instead of replacing the entire entry. We can do that by providing the replace entry tag:
+
+```JSON
+"replace_entry": true
+```
+If true, it will replace the entry with the provided name. So for example if we wish to replace the Animation entrys description:
+
+```JSON
+"monster_name": "Animation",
+"replace_entry": true,
+
+"monster_description": "No, no more entry for the Animation for you!"
+```
+
+This will result in (With a nice hat added):
+![image](https://github.com/user-attachments/assets/fa0e3dd7-877e-4950-9be1-fba7eb085603)
