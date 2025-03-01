@@ -157,3 +157,7 @@ To make it more immersive and less annoying, the custom caller will only be able
 ```JSON
 "allow_calling_again_over_restarts": true
 ```
+
+If we provide all valid lines, a caller could look like this now:
+![image](https://github.com/user-attachments/assets/b3698840-f38f-41a0-b575-424442690cfd)
+
