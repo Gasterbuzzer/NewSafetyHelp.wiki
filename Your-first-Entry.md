@@ -207,3 +207,6 @@ If true, it will replace the entry with the provided name. So for example if we 
 
 With a nice hat added, it look like this:
 ![image](https://github.com/user-attachments/assets/fa0e3dd7-877e-4950-9be1-fba7eb085603)
+
+And that covers all the features!
+If you want to read what each tags does in a quick overview, then check out the documentation.
