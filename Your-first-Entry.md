@@ -91,6 +91,10 @@ In the JSON file, the name of the file with its extension must be provided. This
 Excluding the audio and the image, you should see a new entry appear in the game that looks like this (Renamed to "Random Name" for example):
 ![image](https://github.com/user-attachments/assets/099a000a-adc0-4934-8073-08ec07b530b8)
 
+The game also supports some accessibility features that automatically hides any image that may contain a phobia. \
+It is best to also allow the game to do it for our entry if present. Every phobia is set to false by default, so no need to mention every single one. \
+Here is a list of all available phobias and how to enable them. They can hold either the value `true` or `false`, which is different to the strings (text) we previously had which required the double quotes, Booleans (true or false) do not require them.
+
 This should cover how a simple entry works, for the next section, let us expand it and use more features.
 
 ## Extending the Example
