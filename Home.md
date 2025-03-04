@@ -10,8 +10,10 @@
 
 This wiki contains the documentation of all features and how to apply them.
 
-The first section will handle how to create a simple entry for the game.
+The first section covers the basic installation, if not done yet.
 
-The other sections document all the available features for creating entries.
+The section afterward will explain how to create a simple entry for the game.
+
+Then you can find the documentation all the available features for creating entries.
 
 </div>
