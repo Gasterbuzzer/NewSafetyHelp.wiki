@@ -1,4 +1,5 @@
 * [Home](Home)
+* [Installation](Installation)
 * [Your first Entry](Your-first-Entry)
   * [Setup](Your-first-Entry#setup)
   * [Simple Entry](Your-first-Entry#simple-entry)
