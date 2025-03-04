@@ -14,6 +14,6 @@ The first section covers the basic installation, if not done yet.
 
 The section afterward will explain how to create a simple entry for the game.
 
-Then you can find the documentation all the available features for creating entries.
+Then you can find the documentation of all the available features for creating entries.
 
 </div>
