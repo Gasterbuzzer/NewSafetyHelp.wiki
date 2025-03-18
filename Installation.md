@@ -1,4 +1,4 @@
-![Installation](https://github.com/user-attachments/assets/95dfe6c3-a1f7-46e3-801a-ada864dd88d6)
+<img src="https://github.com/user-attachments/assets/95dfe6c3-a1f7-46e3-801a-ada864dd88d6" width="400">
 
 # How to Install:
 
