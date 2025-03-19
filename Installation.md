@@ -24,5 +24,7 @@ Alternative Download Page: ﻿[MelonLoader Releases](https://github.com/LavaGang
 3. Open up the UserData folder inside the game's directory (This can be found by pressing the folder symbol while having Home Safety Hotline selected in your MelonLoader installer. Or: Right mouse click the game in Steam with → Manage → Browse Local Files)
 
 4. There open up the NewSafetyHelp folder, here you can unzip the ZIP file. This should create a new folder, inside should be all the entries.
+
 4.1 Visual for Unzipping:
+
 ![Timeline1-ezgif com-optimize_OPTIMIZED_TURBO](https://github.com/user-attachments/assets/2c13f93c-3c83-47ac-a78c-b415d86f6962)
