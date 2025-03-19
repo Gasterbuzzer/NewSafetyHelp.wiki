@@ -2,7 +2,7 @@
 <img src="https://github.com/user-attachments/assets/95dfe6c3-a1f7-46e3-801a-ada864dd88d6" width="400">
 </div> 
 
-# How to Install:
+# How to install NewSafetyHelp:
 
 1. Download MelonLoader (Automated Installer) from the official MelonLoader website: [MelonLoader Download](https://melonwiki.xyz/#/?id=requirements) \
 Alternative Download Page: ﻿[MelonLoader Releases](https://github.com/LavaGang/MelonLoader/releases/)
@@ -13,3 +13,16 @@ Alternative Download Page: ﻿[MelonLoader Releases](https://github.com/LavaGang
 (Alternatively: Right mouse click the game in Steam → Select Manage → Select Browse Local Files)
 
 4. Start your game and enjoy.
+
+
+# How to install custom entries:
+
+1. Install the base mod "New Safety Help". Make sure you have installed and run it at least once with it installed.
+
+2. Download the ZIP file for the entry.
+
+3. Open up the UserData folder inside the game's directory (This can be found by pressing the folder symbol while having Home Safety Hotline selected in your MelonLoader installer. Or: Right mouse click the game in Steam with → Manage → Browse Local Files)
+
+4. There open up the NewSafetyHelp folder, here you can unzip the ZIP file. This should create a new folder, inside should be all the entries.
+4.1 Visual for Unzipping:
+![Timeline1-ezgif com-optimize_OPTIMIZED_TURBO](https://github.com/user-attachments/assets/2c13f93c-3c83-47ac-a78c-b415d86f6962)
