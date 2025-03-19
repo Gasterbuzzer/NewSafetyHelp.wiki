@@ -48,7 +48,7 @@ Now that we have a simple file containing the basic structure of an entry, we ca
 
 As it can be seen, all options are separated by a line followed with a comma value. As it is required to follow the JSON Format (If interested: [JSON Tutorial](https://www.w3schools.com/js/js_json_intro.asp)) all texts (strings) must be contained inside two double quotes, while numbers do not use any double quotes.
 
-If you wish to add a new line or option, just append it below the lowest line and make sure that it stays between the curly brackets and that the previous line includes a comma to separate the lines. For now, ignore what it exactly means, but notice that the previous line now has a comma at the end followed by a new line:
+If you wish to add a new line or option, just append it below the lowest line and make sure that it stays between the curly brackets and that the previous line includes a comma to separate the lines. For now, ignore what exactly it means, but notice that the previous line now has a comma at the end followed by a new line:
 ```JSON
 {
 	"monster_name": "A monster name",
