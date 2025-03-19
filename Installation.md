@@ -26,5 +26,5 @@ Alternative Download Page: ﻿[MelonLoader Releases](https://github.com/LavaGang
 4. There open up the NewSafetyHelp folder, here you can unzip the ZIP file. This should create a new folder, inside should be all the entries.
 
 <div align="center"> 
-![Timeline1-ezgif com-optimize_OPTIMIZED_TURBO](https://github.com/user-attachments/assets/2c13f93c-3c83-47ac-a78c-b415d86f6962)
+<img src="https://github.com/user-attachments/assets/2c13f93c-3c83-47ac-a78c-b415d86f6962">
 </div> 
