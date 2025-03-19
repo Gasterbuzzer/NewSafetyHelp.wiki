@@ -93,7 +93,7 @@ In the JSON file, the name of the file with its extension must be provided. This
 Excluding the audio and the image, you should see a new entry appear in the game that looks like this (Renamed to "Random Name" for example):
 ![image](https://github.com/user-attachments/assets/099a000a-adc0-4934-8073-08ec07b530b8)
 
-Now an extra section we have glossed over is the `access_level`, this allows us to set when the entry is allowed to be accessed. By default, it is 0, which means it can be accessed at any time, no matter the current day. Just note that it caps out at 5 since there are no more than 6 days. \
+Now an extra section we have glossed over is the `access_level`, this allows us to set when the entry is allowed to be accessed. Since some entries need a specific day to be accessed, perhaps you may also want your entry to only be accessed on a specific day. By default, it is 0, which means it can be accessed at any time, no matter the current day. Just note that it caps out at 5 since there are no more than 6 days. \
 You can provide it like this:
 
 ```JSON
