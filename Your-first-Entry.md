@@ -162,9 +162,9 @@ The caller has a random chance to replace the actual caller, we can adjust the c
 "caller_chance": 1.0
 ```
 
-To make it more immersive and less annoying, the custom caller will only be able to replace once and never again. This might not be what we want and can get in the way of testing. We set to instead not save over game restarts (Like the phobia section, we can provide either true or false (Default: false)): 
+To make it more immersive and less annoying, the custom caller can be set to only be able to appear once and never again. We can set it to instead to save over game restarts. (Like the phobia section, we can provide either true or false (Default: false)): 
 ```JSON
-"allow_calling_again_over_restarts": true
+"allow_calling_again_over_restarts": false
 ```
 
 If we provide all valid lines, a caller could look like this now:
