@@ -178,6 +178,15 @@ We can provide either one of these:
 ```
 The only DLC means the entry will only appear in the DLC, while include DLC means to also include it in the DLC.
 
+Since the original caller may call back after a being provided a wrong answer (Consequence Caller), you can also provide a caller profile that call. This works the same as it works for the normal caller other than not requiring to provide a chance:
+
+```JSON
+"consequence_caller_name": "Consequence Caller Name Here",
+"consequence_caller_transcript": "ConsequenceCaller Text Here: Hello I need help!",
+"consequence_caller_image_name": "consequence_caller_image.jpg",
+"consequence_caller_audio_clip_name": "consequence_caller_audio.mp3"
+```
+
 This covers all the basic functionalities of the Mod, the next section will cover a more advanced topic of replacing an entry instead of adding a new one.
 
 ## Advanced Features (Replacing an Entry)
