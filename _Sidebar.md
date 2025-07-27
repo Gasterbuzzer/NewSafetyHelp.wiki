@@ -7,4 +7,5 @@
   * [Advanced Features (Replacing an Entry)](Your-first-Entry#advanced-features-replacing-an-entry)
 * [Your first Custom Campaign](Your-first-Custom-Campaign)
   * [Simple Custom Campaign](Your-first-Custom-Campaign#creating-the-custom-campaign)
+  * [Testing and Debugging](Your-first-Custom-Campaign#testing-and-debugging)
 * [Documentation](Documentation)
