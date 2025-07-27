@@ -14,7 +14,7 @@ A simple custom campaign should look like this (Don't forget the braces `{}`, co
 
 ```JSON
 {
-	custom_campaign_name: "Custom Campaign Name",
+	"custom_campaign_name": "Custom Campaign Name",
 
 	"monster_description": "A monster description",
 	"monster_portrait_image_name": "image_of_a_monster.png",
