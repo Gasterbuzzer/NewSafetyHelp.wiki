@@ -93,7 +93,7 @@ This could mean that you may be missing some caller after the current one. Just 
 
 If everything worked fine (no red errors) but it isn't working. Then don't hesitate to ask others or even me for help.
 
-## Custom Campaign more customizability
+## Custom Campaign Basic Features
 
 Just as the main campaign uses existing videos, emails and entries, we might wish to include or exclude them. \
 Per default, all emails and videos are removed, but not the entries. But if you wish to remove the default entries or include the emails and videos again, you can use the following options:
@@ -140,4 +140,4 @@ That would cover all the basic functionality to have a basic campaign. \
 The next section will cover more customization for the custom campaign, but it is not needed. \
 If you wish to learn how to add emails, callers, videos and attach your custom entries into the custom campaign instead, you can skip the next section.
 
-d
+## More custom campaign customizability
