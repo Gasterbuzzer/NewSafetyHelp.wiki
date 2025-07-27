@@ -140,7 +140,7 @@ That would cover all the basic functionality to have a basic campaign. \
 The next section will cover more customization for the custom campaign, but it is not needed. \
 If you wish to learn how to add emails, callers, videos and attach your custom entries into the custom campaign instead, you can skip the next section.
 
-## More custom campaign customizability
+## More custom campaign customization
 
 WIP
 
