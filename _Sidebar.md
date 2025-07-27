@@ -5,5 +5,5 @@
   * [Simple Entry](Your-first-Entry#simple-entry)
   * [Extending the Example](Your-first-Entry#extending-the-example)
   * [Advanced Features (Replacing an Entry)](Your-first-Entry#advanced-features-replacing-an-entry)
-* [Your first Custom Campaign](Your-first-Entry)
+* [Your first Custom Campaign](Your-first-Custom-Campaign)
 * [Documentation](Documentation)
