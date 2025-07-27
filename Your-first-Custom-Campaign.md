@@ -134,4 +134,4 @@ custom_campaign_end_cutscene_video_name: "cat_dancing.mp4",
 custom_campaign_gameover_cutscene_video_name: "cat_punching_you.mp4"
 ```
 
-All you have to do is provide the name and the file inside the same folder. If the video files are too large, or you wish to instead use a video, you can provide it with:
+All you have to do is provide the name and the file inside the same folder. As a recommendation, if you wish to share your mod, make sure your files aren't too large.
