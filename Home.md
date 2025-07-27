@@ -14,6 +14,8 @@ The first section covers the basic installation, if not done yet.
 
 The section afterward will explain how to create a simple entry for the game.
 
+And for the brave, there is a section on how to create an entire custom campaign.
+
 Then you can find the documentation of all the available features for creating entries.
 
 </div>
