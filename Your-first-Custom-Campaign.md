@@ -87,10 +87,21 @@ An example for this:
 
 <img width="1217" height="15" alt="image" src="https://github.com/user-attachments/assets/2793cec6-49d8-42aa-b7e3-c64466b48b06" /> 
 
-If you ever see your game stops working at some point, like after the 4th caller, and you don't see any errors or even warnings, it could be a silent fail. This could mean that you may be missing some caller after the current one. Just make sure you aren't forgetting something.
+If you ever see your game stops working at some point, like after the 4th caller, and you don't see any errors or even warnings, it could be a silent fail. 
+
+This could mean that you may be missing some caller after the current one. Just make sure you aren't forgetting something.
 
 If everything worked fine (no red errors) but it isn't working. Then don't hesitate to ask others or even me for help.
 
 ## Custom Campaign more customizability
 
+Just as the main campaign uses existing videos, emails and entries, we might wish to include or exclude them. \
+Per default, all emails and videos are removed, but not the entries. But if you wish to remove the default entries or include the emails and videos again, you can use the following options:
 
+```JSON
+"custom_campaign_remove_main_entries": true 
+"remove_default_emails": false
+"disable_main_campaign_videos": false
+```
+
+d
