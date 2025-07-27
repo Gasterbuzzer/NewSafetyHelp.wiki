@@ -31,3 +31,22 @@ This defines the minimum to create a custom campaign. The first line:
 ```
 
 Is the internal name of the campaign. It is best to not reuse the same internal name as others, as this could lead to mix-ups. This is also the name that entries, videos, emails, and callers will need to be associated with the correct custom campaign.
+
+The line:
+
+```JSON
+"custom_campaign_desktop_name": "Campaign Desktop Name"
+```
+
+Provides the name that is shown on the desktop, if you wish to have a name similar to an existing custom campaign, provide it here, as it won't interfere.
+
+The remaining lines:
+```JSON
+        "custom_campaign_icon_image_name": "campaign_desktop_icon.png",
+
+	"custom_campaign_days": 5
+```
+The first line defines the icon that shows up on the desktop to switch into your custom campaign.
+And the second line defines how long your campaign should go for. Please be aware, that this merely a way for the game to be able to save your progress, so you don't need to use all the days, but if you are going to have more days than provided in the file, it will not be able to save your custom campaign progress.
+
+
