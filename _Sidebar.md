@@ -9,5 +9,5 @@
   * [Simple Custom Campaign](Your-first-Custom-Campaign#creating-the-custom-campaign)
   * [Testing and Debugging](Your-first-Custom-Campaign#testing-and-debugging)
   * [Basic Features](Your-first-Custom-Campaign#custom-campaign-basic-features)
-  * [Extra customization](Your-first-Custom-Campaign#more-custom-campaign-customizability)
+  * [Extra customization](Your-first-Custom-Campaign#more-custom-campaign-customization)
 * [Documentation](Documentation)
