@@ -73,3 +73,8 @@ If you are testing the different calls, it is helpful to be able to skip the wai
 ```JSON
 "always_show_skip_call_wait_time": true
 ```
+
+Now, if your custom campaign or any attached things do not work, always be sure to check the console for any errors. An example of a syntax problem in your file is:
+<img width="830" height="15" alt="image" src="https://github.com/user-attachments/assets/5f0c8c0c-e609-4d0f-947d-070774e46349" />
+
+As you can see, the mod was unable of reading a file. This could be due to a comma or quotation mark missing. So make sure to look for any red errors in the console if things do not work.
