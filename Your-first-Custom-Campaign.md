@@ -76,6 +76,16 @@ If you are testing the different calls, it is helpful to be able to skip the wai
 
 Now, if your custom campaign or any attached things do not work, always be sure to check the console for any errors. An example of a syntax problem in your file is:
 
-<img width="830" height="15" alt="image" src="https://github.com/user-attachments/assets/5f0c8c0c-e609-4d0f-947d-070774e46349" /> \
+<img width="830" height="15" alt="image" src="https://github.com/user-attachments/assets/5f0c8c0c-e609-4d0f-947d-070774e46349" />
+
 
 As you can see, the mod was unable of reading a file. This could be due to a comma or quotation mark missing. So make sure to look for any red errors in the console if things do not work.
+
+Another type of `error` are warnings. These tell you that something is missing or wrongly provided. These don't necessarily mean that something is wrong, but that something could go wrong or unexpected if not fixed. An example is providing a conflicting option, such as having a warning caller (A caller calls if you get too many answers wrong) and wanting the warning caller to also be a normal caller at the same time. \
+An example for this:
+
+<img width="1217" height="15" alt="image" src="https://github.com/user-attachments/assets/2793cec6-49d8-42aa-b7e3-c64466b48b06" /> 
+
+
+If everything worked fine (no red errors), then don't hesitate to contact me and I can take a look at it.
+
