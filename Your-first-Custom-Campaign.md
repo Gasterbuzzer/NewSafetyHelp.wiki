@@ -141,3 +141,25 @@ The next section will cover more customization for the custom campaign, but it i
 If you wish to learn how to add emails, callers, videos and attach your custom entries into the custom campaign instead, you can skip the next section.
 
 ## More custom campaign customizability
+
+WIP
+
+## Adding your first caller
+
+WIP
+
+## Warning and Game Over Caller
+
+WIP
+
+## Add your custom monsters into the campaign
+
+WIP
+
+## Add custom emails into the campaign
+
+WIP
+
+## Add custom videos into the campaign
+
+WIP
