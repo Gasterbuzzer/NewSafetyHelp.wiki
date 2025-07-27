@@ -129,9 +129,9 @@ After this, now lets see the perhaps more interesting option. Ending videos!
 One can now provide a video to play instead of the default after either a game over or normal game ending.
 
 ```JSON
-custom_campaign_end_cutscene_video_name: "cat_dancing.mp4",
+"custom_campaign_end_cutscene_video_name": "cat_dancing.mp4",
 
-custom_campaign_gameover_cutscene_video_name: "cat_punching_you.mp4"
+"custom_campaign_gameover_cutscene_video_name": "cat_punching_you.mp4"
 ```
 
 All you have to do is provide the name and the file inside the same folder. As a recommendation, if you wish to share your mod, make sure your files aren't too large.
