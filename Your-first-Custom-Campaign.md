@@ -53,3 +53,6 @@ If everything worked correct, then you should be able to see this on the desktop
 
 <img width="271" height="229" alt="image" src="https://github.com/user-attachments/assets/4b7eccc4-c965-45ee-9e7c-61514b48c8c9" />
 
+## Testing and Debugging
+
+A
