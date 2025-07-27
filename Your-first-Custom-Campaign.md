@@ -104,4 +104,25 @@ Per default, all emails and videos are removed, but not the entries. But if you 
 "disable_main_campaign_videos": false
 ```
 
-d
+In the main campaign, if you get too many answers you get a warning call and if you continue getting answers wrong, then you get a game over screen.
+You may want to adjust the threshold or set how many callers must happen until a warning appears.
+
+For adjusting the game over and warning threshold you can use:
+
+```JSON
+"custom_campaign_gameover_threshold": 60
+"custom_campaign_warning_threshold": 60
+```
+
+The default is 60. Which means that if you have less than or equal to 60 % of calls wrong, it will then trigger a warning and if it is the end of the day it will also trigger the game over.
+
+To set how many calls with entries attached are required until a warning can appear, one must do it in the following way:
+
+```JSON
+"custom_campaign_threshold_amount": [3, 2, 3, 4, 5, 7] 
+```
+
+The first number in the list is for the first day, the second number is for the second day, etc… \
+So if your campaign has 5 days, you would need to pass 5 numbers in the list. As an example, the first number “3” means that for the warning to appear, one must see at least 3 callers with entries. This does not mean you need to get 3 wrong, but the 3 can be a mixture of correct and wrongly answered callers. What matters is the warning threshold we provided before. If the 3 callers are the only callers, and we get 2 wrong and 1 correct, it will cause the warning caller to trigger (at 60% threshold) after the third caller.
+
+
