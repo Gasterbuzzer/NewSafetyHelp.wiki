@@ -8,4 +8,5 @@
 * [Your first Custom Campaign](Your-first-Custom-Campaign)
   * [Simple Custom Campaign](Your-first-Custom-Campaign#creating-the-custom-campaign)
   * [Testing and Debugging](Your-first-Custom-Campaign#testing-and-debugging)
+  * [More Customization](Your-first-Custom-Campaign#custom-campaign-more-customizability)
 * [Documentation](Documentation)
