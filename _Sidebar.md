@@ -6,5 +6,5 @@
   * [Extending the Example](Your-first-Entry#extending-the-example)
   * [Advanced Features (Replacing an Entry)](Your-first-Entry#advanced-features-replacing-an-entry)
 * [Your first Custom Campaign](Your-first-Custom-Campaign)
-  * [Simple Custom Campaign](Your-first-Custom-Campaign#Simple)
+  * [Simple Custom Campaign](Your-first-Custom-Campaign#creating-the-custom-campaign)
 * [Documentation](Documentation)
