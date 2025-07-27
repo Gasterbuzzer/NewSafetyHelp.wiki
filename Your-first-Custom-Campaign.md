@@ -23,3 +23,11 @@ A simple custom campaign should look like this (Don't forget the braces `{}`, co
 	"custom_campaign_days": 5
 }
 ```
+
+This defines the minimum to create a custom campaign. The first line: 
+
+```JSON
+"custom_campaign_name": "Custom Campaign Name"
+```
+
+Is the internal name of the campaign. It is best to not reuse the same internal name as others, as this could lead to mix-ups. This is also the name that entries, videos, emails, and callers will need to be associated with the correct custom campaign.
