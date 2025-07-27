@@ -1,1 +1,7 @@
-dawdawdwa
+# Your first Custom Campaign
+
+This following section will cover all the basics on how to create a custom campaign for **NewSafetyHelp**.
+Please be aware, that this will require some basic entry creation knowledge. 
+So, if you haven't made your first entry yet, be sure to check it out.
+
+## Setup
