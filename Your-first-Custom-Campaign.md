@@ -56,3 +56,20 @@ If everything worked correct, then you should be able to see this on the desktop
 ## Testing and Debugging
 
 Before learning how to add things to the custom campaign, it's best to learn some options to make testing easier. And how to identify problems.\
+First, how to always enable some default programs on the desktop.  
+
+```JSON
+"entry_browser_always_active": true
+"scorecard_always_active": true
+"artbook_always_active": true
+"arcade_always_active": true
+```
+
+These will make the programs always be unlocked while in the custom campaign. This may be helpful if you wish to see your scorecard or all entries.\
+If you enable the entry browser, you see all your custom entries without needing to start a day.
+
+If you are testing the different calls, it is helpful to be able to skip the waiting time. As such, you can use the following option:
+
+```JSON
+"always_show_skip_call_wait_time": true
+```
