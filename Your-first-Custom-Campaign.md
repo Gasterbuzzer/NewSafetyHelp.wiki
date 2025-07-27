@@ -9,3 +9,7 @@ So, if you haven't made your first entry yet, be sure to check it out first.
 
 We will first see how the custom campaign is defined and then how to add entries, calls, emails and videos to it. \
 Similar to how we created a simple entry, we also have to create a `.json` file in a folder. This will contain the options and settings for your custom campaign.
+
+A simple custom campaign should look like this:
+
+`dawdwad`
