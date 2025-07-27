@@ -46,7 +46,7 @@ The remaining lines:
 
 	"custom_campaign_days": 5
 ```
-The first line defines the icon that shows up on the desktop to switch into your custom campaign.
-And the second line defines how long your campaign should go for. Please be aware, that this merely a way for the game to be able to save your progress, so you don't need to use all the days, but if you are going to have more days than provided in the file, it will not be able to save your custom campaign progress.
+The first line defines the icon that shows up on the desktop to switch into your custom campaign.\
+And the second line defines how long your campaign should go for. Please be aware that this merely a way for the game to be able to save your progress, so you don't need to use all the days. However, if you are going to have more days than provided in the file, it will not be able to save your custom campaign progress.
 
 
