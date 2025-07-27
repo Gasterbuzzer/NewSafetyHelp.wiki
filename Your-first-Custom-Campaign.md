@@ -86,6 +86,7 @@ An example for this:
 
 <img width="1217" height="15" alt="image" src="https://github.com/user-attachments/assets/2793cec6-49d8-42aa-b7e3-c64466b48b06" /> 
 
+If you ever see your game stops working at some point, like after the 4th caller, and you don't see any errors or even warnings, it could be a silent fail. This could mean that you may be missing some caller after the current one. Just make sure you aren't forgetting something.
 
 If everything worked fine (no red errors), then don't hesitate to contact me and I can take a look at it.
 
