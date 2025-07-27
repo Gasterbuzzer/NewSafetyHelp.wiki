@@ -125,4 +125,13 @@ To set how many calls with entries attached are required until a warning can app
 The first number in the list is for the first day, the second number is for the second day, etc… \
 So if your campaign has 5 days, you would need to pass 5 numbers in the list. As an example, the first number “3” means that for the warning to appear, one must see at least 3 callers with entries. This does not mean you need to get 3 wrong, but the 3 can be a mixture of correct and wrongly answered callers. What matters is the warning threshold we provided before. If the 3 callers are the only callers, and we get 2 wrong and 1 correct, it will cause the warning caller to trigger (at 60% threshold) after the third caller.
 
+After this, now lets see the perhaps more interesting option. Ending videos!
+One can now provide a video to play instead of the default after either a game over or normal game ending.
 
+```JSON
+custom_campaign_end_cutscene_video_name: "cat_dancing.mp4",
+
+custom_campaign_gameover_cutscene_video_name: "cat_punching_you.mp4"
+```
+
+All you have to do is provide the name and the file inside the same folder. If the video files are too large, or you wish to instead use a video, you can provide it with:
