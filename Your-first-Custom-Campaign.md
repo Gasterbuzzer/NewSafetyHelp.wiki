@@ -88,4 +88,4 @@ An example for this:
 
 If you ever see your game stops working at some point, like after the 4th caller, and you don't see any errors or even warnings, it could be a silent fail. This could mean that you may be missing some caller after the current one. Just make sure you aren't forgetting something.
 
-If everything worked fine (no red errors) but still is not working, then don't hesitate to ask others or even me for help.
+If everything worked fine (no red errors) but it isn't working. Then don't hesitate to ask others or even me for help.
