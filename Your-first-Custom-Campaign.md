@@ -55,4 +55,4 @@ If everything worked correct, then you should be able to see this on the desktop
 
 ## Testing and Debugging
 
-A
+Before learning how to add things to the custom campaign, it's best to learn some options to make testing easier. And how to identify problems.\
