@@ -173,6 +173,15 @@ After using these options, you may get a result similar to:
 
 <img width="348" height="79" alt="image" src="https://github.com/user-attachments/assets/1a53cbfe-040a-45a2-ac05-f936e2fbe52c" />
 
+You can also provide options to change the desktop loading screen. \
+
+```JSON
+"custom_campaign_loading_desktop_text1": ["First Text loading", "First Text loading.", "First Text loading..", "First Text loading..."],
+"custom_campaign_loading_desktop_text2": ["Second Text loading", "Second Text loading\nSecond Text loading 2"]
+```
+
+The loading screen will loop through the first list. In this example, I added three dots to simulate it loading. The second text list contains the second part of the loading screen, showing the computer start up and login. In this case, I only provided a dummy text. \
+Note: **Any text** in the game you can provide uses [Rich Text Markup](https://docs.unity3d.com/Packages/com.unity.ugui@3.0/manual/StyledText.html), so if you wish to customize it even further, use them at your hearts content!
 
 ## Adding your first caller
 
