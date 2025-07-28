@@ -191,6 +191,11 @@ A more simple option is the username on desktop screen:
 "desktop_username_text": "Different_Username"
 ```
 
+<img width="270" height="93" alt="image" src="https://github.com/user-attachments/assets/f25e2970-6243-4334-86e8-151a9605022a" />
+
+As the name suggests, it just changes the username to a different one. Fancy.
+
+
 ## Adding your first caller
 
 WIP
