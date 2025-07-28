@@ -195,6 +195,23 @@ A more simple option is the username on desktop screen:
 
 As the name suggests, it just changes the username to a different one. Fancy.
 
+Now for a "more" fun part. How to modify the desktop background. The background is split into two parts, first the logo shown on top and the actual background. I will first show how to change the background first.
+
+The background in the main game is changed every day and even has a custom one for finishing the game. You can provide the different backgrounds for each day with:
+
+```JSON
+"custom_campaign_desktop_backgrounds": ["firstDayBackground.png", "secondDayBackground.png", "lastThirdDayBackground.png"],
+"custom_campaign_desktop_game_finished_background": "IWONTHEGAMEimage.jpg",
+
+"disable_green_color_on_desktop": true
+```
+
+Similar to how we provided option on how to change the different day names. Each image in the list correspond to their corresponding day. If you wish to have a background for multiple days, just provide the same image. \
+The second option as the name suggests is the background shown after beating your campaign.
+
+Now for the third option. It it used to disable the green color filter over your image. If you wish to show your image in its pure color, use this option. But if you wish to keep the CRT style of coloring, you can leave it on by not providing it.
+
+d
 
 ## Adding your first caller
 
