@@ -228,7 +228,9 @@ The first option `custom_desktop_logo_name` provides the image for the logo. The
 
 If you set your background and logo to your hearts content, you should see a result similar to this (or not similar):
 
+<div align="center"> 
 <img width="1903" height="1435" alt="image" src="https://github.com/user-attachments/assets/7bb8470d-1836-4de8-b735-4cb35fb71589" />
+</div> 
 
 d
 
