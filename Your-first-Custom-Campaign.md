@@ -142,7 +142,32 @@ If you wish to learn how to add emails, callers, videos and attach your custom e
 
 ## More custom campaign customization
 
-WIP
+To fit your theme better, one may want to change more than just the campaign parts. \
+First, let's see how to modify the days and the date.
+
+Here is an example to show different type of days when loading into the main game. These will show up to their corresponding day based on order. The first item in the list corresponds to the first day, the second item for the second day, etc. 
+
+```JSON
+"custom_campaign_days_names": ["First Day", "Second Day", "Third Day", "Fourth Day", "Last Day"]
+```
+
+It is best to have one for each day to avoid any non-fitting days.
+
+Now, you might also be interested on how to change the day on the desktop. To do so, provide the following:
+
+```JSON
+"start_year": 1987
+"start_month": 11
+"start_day": 15
+```
+
+With these 3 options, you can set the start date to any preferred day. Please note, due to how the game is coded, that the first day is 1 day after the start day. So if you wish your game to start on the 15th, provide your start day as the 14th instead.
+
+Some may have noticed that the used date format is from the date and time notation in the United States. So if you prefer the European date format, you can use the following option:
+
+```JSON
+use_europe_date_format: true
+```
 
 ## Adding your first caller
 
