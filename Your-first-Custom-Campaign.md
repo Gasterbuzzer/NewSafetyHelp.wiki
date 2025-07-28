@@ -211,6 +211,25 @@ The second option as the name suggests is the background shown after beating you
 
 Now for the third option. It it used to disable the green color filter over your image. If you wish to show your image in its pure color, use this option. But if you wish to keep the CRT style of coloring, you can leave it on by not providing it.
 
+Let us talk about the logo now. Per default it shows the Home Safety Hotline logo in the middle of your screen. If you don't care about the logo or do not want it, you can simply disable it with:
+
+```JSON
+"disable_desktop_logo": true
+```
+
+If however you do wish to use it and even modify it, you can use the following options:
+
+```JSON
+"custom_desktop_logo_name": "weird_cat.png"
+"custom_desktop_logo_transparency": 0.2627
+```
+
+The first option `custom_desktop_logo_name` provides the image for the logo. The second option `custom_desktop_logo_transparency` is used to define how transparent the logo is suppose to be. Per default it is set to `0.2627`. So if you wish it less transparent, provide a higher number and if you want it more transparent, provide a lower number.
+
+If you set your background and logo to your hearts content, you should see a result similar to this (or not similar):
+
+<img width="1903" height="1435" alt="image" src="https://github.com/user-attachments/assets/7bb8470d-1836-4de8-b735-4cb35fb71589" />
+
 d
 
 ## Adding your first caller
