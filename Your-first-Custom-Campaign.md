@@ -232,7 +232,14 @@ If you set your background and logo to your hearts content, you should see a res
 <img width=75% height=75% alt="image" src="https://github.com/user-attachments/assets/7bb8470d-1836-4de8-b735-4cb35fb71589" />
 </div> 
 
-d
+Now as you can see the image, you can also change the main games logo and text to a different one with:
+
+```JSON
+"rename_main_game_desktop_icon": "John Safety Hotline"
+"main_game_desktop_icon_path": "pizza_cat.png"
+```
+
+And that covered all the custom campaign options. Next up, if you haven't read it yet, is how to add custom callers to your custom campaign, so that you can finally test and see it work.
 
 ## Adding your first caller
 
