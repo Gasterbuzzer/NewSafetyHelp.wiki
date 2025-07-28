@@ -169,6 +169,10 @@ Some may have noticed that the used date format is from the date and time notati
 "use_europe_date_format": true
 ```
 
+After using these options, you may get a result similar to:
+<img width="348" height="79" alt="image" src="https://github.com/user-attachments/assets/1a53cbfe-040a-45a2-ac05-f936e2fbe52c" />
+
+
 ## Adding your first caller
 
 WIP
