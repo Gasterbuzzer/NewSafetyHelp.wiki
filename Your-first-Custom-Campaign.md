@@ -166,7 +166,7 @@ With these 3 options, you can set the start date to any preferred day. Please no
 Some may have noticed that the used date format is from the date and time notation in the United States. So if you prefer the European date format, you can use the following option:
 
 ```JSON
-use_europe_date_format: true
+"use_europe_date_format": true
 ```
 
 ## Adding your first caller
