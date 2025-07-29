@@ -257,10 +257,10 @@ Every custom caller in a custom campaign needs the following form:
 
 The first three lines should be familiar if you have created a custom entry before. The last two are however new. \
 The line `custom_campaign_attached` allows you to provide a name for the custom caller to be attached to (This refers to the internal name and not the desktop name). \
-The option `order_in_campaign` is to set the order it should appear in. If it is the first caller, you provide a 0. If the caller is the second, you provide the number 1, up until your n'th caller which will have the order `n - 1`. Make sure you don't forgett to start at 0! And also don't forget to include all numbers without any gaps, so, if you provide caller 0 and caller 2, you also need to provide caller 1 or else it won't work. \
+The option `order_in_campaign` is to set the order it should appear in. If it is the first caller, you provide a 0. If the caller is the second, you provide the number 1, up until your n'th caller which will have the order `n - 1`. Make sure you don't forget to start at 0! And also don't forget to include all numbers without any gaps, so, if you provide caller 0 and caller 2, you also need to provide caller 1 or else it won't work. \
 
 The current caller we defined above is called a **dynamic caller**, since it does not do anything other than provide its transcript and go away. \
-Callers that have a monster / entry attachted, are not dynamic callers. 
+Callers that have a monster / entry attached, are not dynamic callers. 
 
 Now there is something **important** to know! **The last caller of your campaign should be a dynamic caller! If not, the game will not end your campaign! That means don't provide a monster / entry for the last caller.**
 
@@ -274,7 +274,7 @@ To provide a monster / entry to be asked by the custom caller, you need to provi
 "custom_caller_monster_id": 34
 ```
 
-The first option is the recommended way to have it ask for that monster. If however you want to instead use id's, you can use them. But be aware, that this ID is meant for testing. \
+The first option is the recommended way to have it ask for that monster. If however you want to instead use id's, you can use them. But be aware, that this ID is meant for testing. Please be aware that due to how the game is made, that you can not loose on the first day. This may change if there is enough interest to be able to loose on the first day, then don't be afraid to scream at me to implement it.
 
 Now for a few interesting options.
 
@@ -287,6 +287,7 @@ The first option `custom_caller_downed_network` downs the "network". Which basic
 
 Second option is an option you can use to increase the tier of the player in the campaign. That means that if your entries have a higher unlock requirement, you can use it to unlock it for them. How you use this, is up to you to decide, but I recommend doing it like the main game at the beginning of the day with a dynamic caller.
 
+Now after adding a few caller you may be interested in how to end the day after a caller (or else it will go through each caller in the first day).
 
 ## Warning and Game Over Caller
 
