@@ -243,6 +243,8 @@ And that covered all the custom campaign options. Next up, if you haven't read i
 
 ## Adding your first caller
 
+Now after you have created your custom campaign it's time to add callers to it. For this, create a new file (`newCaller.json`) and call it whatever you wish. Just be know that each custom caller must have their own file. 
+
 Every custom caller in a custom campaign needs the following form:
 
 ```JSON
