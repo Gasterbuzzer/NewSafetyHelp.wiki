@@ -249,6 +249,7 @@ Every custom caller in a custom campaign needs the following form:
 "custom_caller_name": "John Safety",
 "custom_caller_transcript": "This doesn't seem to be safe. But I trust your judgement.",
 "custom_caller_image_name": "john.png",
+"custom_caller_audio_clip_name": "john_crying.mp3",
 
 "custom_campaign_attached": "Name of custom campaign here",
 "order_in_campaign": 23
@@ -257,6 +258,28 @@ Every custom caller in a custom campaign needs the following form:
 The first three lines should be familiar if you have created a custom entry before. The last two are however new. \
 The line `custom_campaign_attached` allows you to provide a name for the custom caller to be attached to (This refers to the internal name and not the desktop name). \
 The option `order_in_campaign` is to set the order it should appear in. If it is the first caller, you provide a 0. If the caller is the second, you provide the number 1, up until your n'th caller which will have the order `n - 1`. Make sure you don't forgett to start at 0! And also don't forget to include all numbers without any gaps, so, if you provide caller 0 and caller 2, you also need to provide caller 1 or else it won't work. \
+
+The current caller we defined above is called a **dynamic caller**, since it does not do anything other than provide its transcript and go away. \
+Callers that have a monster / entry attachted, are not dynamic callers. To provide a monster / entry to be asked by the custom caller, you need to provide any of the following:
+
+```JSON
+"custom_caller_monster_name": "Pizza Cat",
+
+"custom_caller_monster_id": 34
+```
+
+The first option is the recommended way to have it ask for that monster. If however you want to instead use id's, you can use them. But be aware, that this ID is meant for testing. \
+
+Now for a few interesting options.
+
+```JSON
+"custom_caller_downed_network": true
+"custom_caller_increases_tier": true
+```
+
+The first option `custom_caller_downed_network` downs the "network". Which basically means that the player can not access the entries as if the internet was gone. This should be familiar if you have played the main campaign.
+
+Second option is an option you can use to increase the tier of the player in the campaign. That means that if your entries have a higher unlock requirement, you can use it to unlock it for them. How you use this, is up to you to decide, but I recommend doing it like the main game at the beginning of the day with a dynamic caller.
 
 
 
