@@ -298,10 +298,14 @@ If set to `true`, it will end the day afterwards. Any caller defined afterwards 
 Now an extra option that many will probably will use are consequence callers (Different from warning calls!), which basically are the second call which only happen if the player got it wrong. So, if the player said its an "Ant" and not your custom monster "Ant Queen", then you use this option to tell the game that the current call should only play if the caller if the order / ID `n` (For example: 23) was wrong. You can provide it in the consequence caller by:
 
 ```JSON
-custom_caller_consequence_caller_id: 23
+"custom_caller_consequence_caller_id": 23
 ```
 
 Which says "this caller should only happen if I choose wrongly for caller 23".
+
+After you have succesfully defined your custom caller, you should see something like this:
+
+<img width="1442" height="625" alt="image" src="https://github.com/user-attachments/assets/cd6bfa4f-e188-4a50-a795-978391eeb5a0" />
 
 Now this is a lot and you might be wondering if it possible to replace callers in the main campaign. The answer is yes and no. You can provide the option:
 
