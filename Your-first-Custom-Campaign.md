@@ -396,4 +396,9 @@ Adding custom emails is done the same way as adding a new custom caller, by crea
 
 ## Add custom videos into the campaign
 
-WIP
+```JSON
+video_desktop_name: ""
+custom_campaign_attached: ""
+video_unlock_day: 1
+video_file_name: ""
+```
