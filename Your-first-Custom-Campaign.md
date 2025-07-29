@@ -355,6 +355,16 @@ And that is all for custom callers! The next section will shortly cover on how t
 
 This is a small section about attaching your custom monster / entry to the custom campaign. If you haven't yet, check out [how to create a custom entry](Your-first-Entry)!
 
+Now after you have created your entry, all you have to do is add the following line:
+
+```JSON
+"attached_custom_campaign_name" : "Name of custom campaign"
+```
+
+With this line you attach the entry to the custom campaign. Meaning that it won't be available for the main campaign. Please note if you didn't see the caller section, is that the name of the custom campaign is the internal name and not the desktop name.
+
+And that is all, now the entry / monster will be available in the custom campaign. And last two sections will cover on how to add custom emails and videos to the custom campaign.
+
 ## Add custom emails into the campaign
 
 WIP
