@@ -248,13 +248,15 @@ Now after you have created your custom campaign it's time to add callers to it. 
 Every custom caller in a custom campaign needs the following form:
 
 ```JSON
-"custom_caller_name": "John Safety",
-"custom_caller_transcript": "This doesn't seem to be safe. But I trust your judgement.",
-"custom_caller_image_name": "john.png",
-"custom_caller_audio_clip_name": "john_crying.mp3",
+{
+  "custom_caller_name": "John Safety",
+  "custom_caller_transcript": "This doesn't seem to be safe. But I trust your judgement.",
+  "custom_caller_image_name": "john.png",
+  "custom_caller_audio_clip_name": "john_crying.mp3",
 
-"custom_campaign_attached": "Name of custom campaign here",
-"order_in_campaign": 23
+  "custom_campaign_attached": "Name of custom campaign here",
+  "order_in_campaign": 23
+}
 ```
 
 The first three lines should be familiar if you have created a custom entry before. The last two are however new. \
@@ -371,10 +373,12 @@ Adding custom emails is done the same way as adding a new custom caller, by crea
 
 
 ```JSON
-"email_subject": "Title of the email here",
-"email_custom_campaign_name": "Name of the campaign the email belongs to",
-"email_sender": "Sender of the email",
-"email_body": "Text that inside the email using any rich text markup features."
+{
+  "email_subject": "Title of the email here",
+  "email_custom_campaign_name": "Name of the campaign the email belongs to",
+  "email_sender": "Sender of the email",
+  "email_body": "Text that inside the email using any rich text markup features."
+}
 ```
 
 ```JSON
