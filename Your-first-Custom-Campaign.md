@@ -367,7 +367,19 @@ And that is all, now the entry / monster will be available in the custom campaig
 
 ## Add custom emails into the campaign
 
-WIP
+Adding custom emails is done the same way as adding a new custom caller, by creating a new file. You create a new file and add these basic required lines first:
+
+
+```JSON
+"email_subject": "Title of the email here",
+"email_custom_campaign_name": "Name of the campaign the email belongs to",
+"email_sender": "Sender of the email",
+"email_body": "Text that inside the email using any rich text markup features."
+```
+
+```JSON
+"email_in_main_campaign": false
+```
 
 ## Add custom videos into the campaign
 
