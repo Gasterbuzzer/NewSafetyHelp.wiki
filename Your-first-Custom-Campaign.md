@@ -353,7 +353,7 @@ And that is all for custom callers! The next section will shortly cover on how t
 
 ## Add your custom monsters into the campaign
 
-WIP
+This is a small section about attaching your custom monster / entry to the custom campaign. If you haven't yet, check out how to create a custom entry!
 
 ## Add custom emails into the campaign
 
