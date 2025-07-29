@@ -13,4 +13,6 @@
   * [Adding a custom caller](Your-first-Custom-Campaign#adding-your-first-caller)
   * [Warning and Game Over Caller](Your-first-Custom-Campaign#warning-and-game-over-caller)
   * [Adding custom entries](Your-first-Custom-Campaign#add-your-custom-monsters-into-the-campaign)
+  * [Adding custom emails](Your-first-Custom-Campaign#add-custom-emails-into-the-campaign)
+  * [Adding custom videos](Your-first-Custom-Campaign#add-custom-videos-into-the-campaign)
 * [Documentation](Documentation)
