@@ -381,6 +381,15 @@ Adding custom emails is done the same way as adding a new custom caller, by crea
 "email_in_main_campaign": false
 ```
 
+```JSON
+"email_unlock_day": 2,
+"email_unlock_threshold": 90
+```
+
+```JSON
+"email_image": "cat.png"
+```
+
 ## Add custom videos into the campaign
 
 WIP
