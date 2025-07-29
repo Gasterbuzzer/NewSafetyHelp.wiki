@@ -318,7 +318,7 @@ That covers all the basics for a custom caller. The next section will show you h
 
 ## Warning and Game Over Caller
 
-d
+A warning caller is
 
 ## Add your custom monsters into the campaign
 
