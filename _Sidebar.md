@@ -11,4 +11,5 @@
   * [Basic Features](Your-first-Custom-Campaign#custom-campaign-basic-features)
   * [Extra customization](Your-first-Custom-Campaign#more-custom-campaign-customization)
   * [Adding a custom caller](Your-first-Custom-Campaign#adding-your-first-caller)
+  * [Warning and Game Over Caller](Your-first-Custom-Campaign#ga)
 * [Documentation](Documentation)
