@@ -243,7 +243,22 @@ And that covered all the custom campaign options. Next up, if you haven't read i
 
 ## Adding your first caller
 
-WIP
+Every custom caller in a custom campaign needs the following form:
+
+```JSON
+"custom_caller_name": "John Safety",
+"custom_caller_transcript": "This doesn't seem to be safe. But I trust your judgement.",
+"custom_caller_image_name": "john.png",
+
+"custom_campaign_attached": "Name of custom campaign here",
+"order_in_campaign": 23
+```
+
+The first three lines should be familiar if you have created a custom entry before. The last two are however new. \
+The line `custom_campaign_attached` allows you to provide a name for the custom caller to be attached to (This refers to the internal name and not the desktop name). \
+The option `order_in_campaign` is to set the order it should appear in. If it is the first caller, you provide a 0. If the caller is the second, you provide the number 1, up until your n'th caller which will have the order `n - 1`. Make sure you don't forgett to start at 0! And also don't forget to include all numbers without any gaps, so, if you provide caller 0 and caller 2, you also need to provide caller 1 or else it won't work. \
+
+
 
 ## Warning and Game Over Caller
 
