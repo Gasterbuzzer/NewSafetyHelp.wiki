@@ -322,6 +322,21 @@ That covers all the basics for a custom caller. The next section will show you h
 
 A warning caller is a caller that happens after the accuraccy drops below the warning threshold provided in the custom campaign. (It also requires a number of non-dynamic callers to happen before the warning call happens, so if you want different values, provide them in your custom campaign file).
 
+To define a warning caller, one must only need to create a normal custom caller (without attachting a monster or entry to it, as it wouldn't fit) and add the following line:
+
+```JSON
+"is_warning_caller": true,
+```
+
+The line is always required to define the caller as a warning caller and not a normal caller. As such providing an order is not needed.
+Now, if you only provide like above it will replace all warning callers, but if you wish different warning callers for different days you can provide the following line as well:
+
+```JSON
+"warning_caller_day": 2
+```
+
+Which will make the warning caller only appear on the second (2) day. That means you can have multiple warning callers for each day and even one warning caller for all days except the ones you provided. It will always prioritize the warning callers with the day provided over general warning callers.
+
 ## Add your custom monsters into the campaign
 
 WIP
