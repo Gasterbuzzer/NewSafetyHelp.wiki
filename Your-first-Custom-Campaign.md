@@ -318,7 +318,7 @@ That covers all the basics for a custom caller. The next section will show you h
 
 ## Warning and Game Over Caller
 
-A warning caller is
+A warning caller is a caller that happens after the accuraccy drops below the warning threshold provided in the custom campaign. (It also requires a number of non-dynamic callers to happen before the warning call happens, so if you want different values, provide them in your custom campaign file).
 
 ## Add your custom monsters into the campaign
 
