@@ -369,30 +369,48 @@ And that is all, now the entry / monster will be available in the custom campaig
 
 ## Add custom emails into the campaign
 
-Adding custom emails is done the same way as adding a new custom caller, by creating a new file. You create a new file and add these basic required lines first:
+Emails in the game appear every day or are unlocked by reaching a certain score in the campaign. 
 
+Adding custom emails is done the same way as adding a new custom caller, by creating a new file. You create a new file and add these basic required lines first:
 
 ```JSON
 {
   "email_subject": "Title of the email here",
-  "email_custom_campaign_name": "Name of the campaign the email belongs to",
   "email_sender": "Sender of the email",
-  "email_body": "Text that inside the email using any rich text markup features."
+  "email_body": "Text that inside the email using any rich text markup features.",
+
+  "email_custom_campaign_name": "Name of the campaign the email belongs to"
 }
 ```
+
+The first three lines define the emails subject, sender and body. These terms should be familiar if you have written an email before. To attach the email to the custom campaign, one must only add the line `email_custom_campaign_name` which adds the email to custom campaign. \
+Right now the mail is unlocked by default with no unlock condition. To change that you can provide the following lines:
+
+```JSON
+"email_unlock_day": 2,
+
+"email_unlock_threshold": 90
+```
+
+With the option `email_unlock_day` you can specify on which day the email gets unlocked. And if you combine it with the option `email_unlock_threshold`, you can specify at what score from the previous day the email gets unlocked. So if you had a score of 80% and you set the threshold to 90, you will not unlock the email and it won't show up. This similar to how the coupons are made in the main game.
+
+Now, as you know, you can have a single image at the end of the email show up. You can provide a image for the custom email with:
+
+```JSON
+"email_image": "image_at_the_end_of_the_email.png"
+```
+
+If you provided everything correctly, you should see an email like the following appear:
+
+<img width="1841" height="1265" alt="image" src="https://github.com/user-attachments/assets/be11dfcf-e6ef-49fe-bef0-2142b22edbbd" />
+
+Now, as you may want to know or not, you can change emails in the main campaign (disabled by default) as well with the following line:
 
 ```JSON
 "email_in_main_campaign": false
 ```
 
-```JSON
-"email_unlock_day": 2,
-"email_unlock_threshold": 90
-```
-
-```JSON
-"email_image": "cat.png"
-```
+And that covers the small section. The next last section will show you how to add videos on the desktop.
 
 ## Add custom videos into the campaign
 
