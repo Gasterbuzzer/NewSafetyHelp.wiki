@@ -1,14 +1,14 @@
 # Your first Custom Campaign
 
 This following section will cover all the basics on how to create a custom campaign for **NewSafetyHelp**.\
-Please be aware, that this will require some [basic entry creation](Your-first-Entry) knowledge. \
+Please be aware that this will require some [basic entry creation](Your-first-Entry) knowledge. \
 I will be skipping the syntax and [installation](Installation) in this custom campaign part. \
 This section will not cover creating custom entries / monsters, but will tell you how to attach it to a custom campaign. \
 So, if you haven't made your first entry yet, be sure to check it out first. 
 
 ## Creating the custom campaign
 
-We will first see how the custom campaign is defined and then how to add entries, calls, emails and videos to it. \
+We will first see how the custom campaign is defined and then how to add entries, calls, emails, and videos to it. \
 Similar to how we created a simple entry, we also have to create a `.json` file in a folder. This will contain the options and settings for your custom campaign.
 
 A simple custom campaign should look like this (Don't forget the braces `{}`, commas `,`, the quotation marks `""` and the colon `:`):
@@ -39,7 +39,7 @@ The line:
 "custom_campaign_desktop_name": "Campaign Desktop Name"
 ```
 
-Provides the name that is shown on the desktop, if you wish to have a name similar to an existing custom campaign, provide it here, as it won't interfere.
+Provides the name that is shown on the desktop; if you wish to have a name similar to an existing custom campaign, provide it here, as it won't interfere.
 
 The remaining lines:
 ```JSON
@@ -48,9 +48,9 @@ The remaining lines:
 "custom_campaign_days": 5
 ```
 The first line defines the icon that shows up on the desktop to switch into your custom campaign.\
-And the second line defines how long your campaign should go for. Please be aware that this merely a way for the game to be able to save your progress, so you don't need to use all the days. However, if you are going to have more days than provided in the file, it will not be able to save your custom campaign progress.
+And the second line defines how long your campaign should go for. Please be aware that this is merely a way for the game to be able to save your progress, so you don't need to use all the days. However, if you are going to have more days than provided in the file, it will not be able to save your custom campaign progress.
 
-If everything worked correct, then you should be able to see this on the desktop when you start the game:
+If everything worked correctly, then you should be able to see this on the desktop when you start the game:
 
 <img width="271" height="229" alt="image" src="https://github.com/user-attachments/assets/4b7eccc4-c965-45ee-9e7c-61514b48c8c9" />
 
@@ -80,22 +80,22 @@ Now, if your custom campaign or any attached things do not work, always be sure 
 <img width="830" height="15" alt="image" src="https://github.com/user-attachments/assets/5f0c8c0c-e609-4d0f-947d-070774e46349" />
 
 
-As you can see, the mod was unable of reading a file. This could be due to a comma or quotation mark missing. So make sure to look for any red errors in the console if things do not work.
+As you can see, the mod was unable of reading the provided JSON file. This could be due to a comma or quotation mark missing. So make sure to look for any red errors in the console if things do not work.
 
 Another type of `error` are warnings. These tell you that something is missing or wrongly provided. These don't necessarily mean that something is wrong, but that something could go wrong or unexpected if not fixed. An example is providing a conflicting option, such as having a warning caller (A caller calls if you get too many answers wrong) and wanting the warning caller to also be a normal caller at the same time. \
 An example for this:
 
 <img width="1217" height="15" alt="image" src="https://github.com/user-attachments/assets/2793cec6-49d8-42aa-b7e3-c64466b48b06" /> 
 
-If you ever see your game stops working at some point, like after the 4th caller, and you don't see any errors or even warnings, it could be a silent fail. 
+If you ever see your game stop working at some point, like after the 4th caller, and you don't see any errors or even warnings, it could be a silent fail. 
 
-This could mean that you may be missing some caller after the current one. Just make sure you aren't forgetting something.
+This could mean that you may be missing a caller after the current one. Just make sure you aren't forgetting something.
 
 If everything worked fine (no red errors) but it isn't working. Then don't hesitate to ask others or even me for help.
 
 ## Custom Campaign Basic Features
 
-Just as the main campaign uses existing videos, emails and entries, we might wish to include or exclude them. \
+Just as the main campaign uses existing videos, emails, and entries, we might wish to include or exclude them. \
 Per default, all emails and videos are removed, but not the entries. But if you wish to remove the default entries or include the emails and videos again, you can use the following options:
 
 ```JSON
@@ -104,7 +104,7 @@ Per default, all emails and videos are removed, but not the entries. But if you 
 "disable_main_campaign_videos": false
 ```
 
-In the main campaign, if you get too many answers you get a warning call and if you continue getting answers wrong, then you get a game over screen.
+In the main campaign, if you get too many answers wrong, you get a warning call, and if you continue getting answers wrong, then you get a game over screen. \
 You may want to adjust the threshold or set how many callers must happen until a warning appears.
 
 For adjusting the game over and warning threshold, you can use:
@@ -114,7 +114,7 @@ For adjusting the game over and warning threshold, you can use:
 "custom_campaign_warning_threshold": 60
 ```
 
-The default is 60. Which means that if you have less than or equal to 60 % of calls wrong, it will then trigger a warning and if it is the end of the day it will also trigger the game over.
+The default is 60. Which means that if you have less than or equal to 60 % of calls wrong, it will then trigger a warning, and if it is the end of the day it will also trigger the game over.
 
 To set how many calls with entries attached are required until a warning can appear, one must do it in the following way:
 
@@ -138,7 +138,7 @@ All you have to do is provide the name and the file inside the same folder. As a
 
 That would cover all the basic functionality to have a basic campaign. \
 The next section will cover more customization for the custom campaign, but it is not needed. \
-If you wish to learn how to add emails, callers, videos and attach your custom entries into the custom campaign instead, you can skip the next section.
+If you wish to learn how to add emails, callers, and videos. And also learn how to attach your custom entries into the custom campaign instead; you can skip the next section.
 
 ## More custom campaign customization
 
