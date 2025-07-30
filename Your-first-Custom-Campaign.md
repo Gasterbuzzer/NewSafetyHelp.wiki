@@ -142,10 +142,10 @@ If you wish to learn how to add emails, callers, and videos. And also learn how 
 
 ## More custom campaign customization
 
-To fit your theme better, one may want to change more than just the campaign parts. \
+To fit your theme better, you may want to change more than just the campaign parts. \
 First, let's see how to modify the days and the date.
 
-Here is an example to show different type of days when loading into the main game. These will show up to their corresponding day based on order. The first item in the list corresponds to the first day, the second item for the second day, etc. 
+Here is an example to show different types of days when loading into the main game. These will show up on their corresponding day based on order. The first item in the list corresponds to the first day, the second item to the second day, etc. 
 
 ```JSON
 "custom_campaign_days_names": ["First Day", "Second Day", "Third Day", "Fourth Day", "Last Day"]
@@ -153,7 +153,7 @@ Here is an example to show different type of days when loading into the main gam
 
 It is best to have one for each day to avoid any non-fitting days.
 
-Now, you might also be interested on how to change the day on the desktop. To do so, provide the following:
+Now, you might also be interested in how to change the day on the desktop. To do so, provide the following:
 
 ```JSON
 "start_year": 1987
@@ -183,9 +183,9 @@ You can also provide options to change the desktop loading screen. \
 ![Desktop](https://github.com/user-attachments/assets/93191dc6-2179-44b3-92d0-7a81563fc972)
 
 The loading screen will loop through the first list. In this example, I added three dots to simulate it loading. The second text list contains the second part of the loading screen, showing the computer start up and login. In this case, I only provided a dummy text. \
-Note: **Any text** in the game you can provide uses [Rich Text Markup](https://docs.unity3d.com/Packages/com.unity.ugui@3.0/manual/StyledText.html), so if you wish to customize it even further, use them at your hearts content!
+Note: **Any text** in the game you can provide uses [Rich Text Markup](https://docs.unity3d.com/Packages/com.unity.ugui@3.0/manual/StyledText.html), so if you wish to customize it even further, use it at your hearts content!
 
-A more simple option is the username on desktop screen:
+A simpler option is the username on the desktop screen:
 
 ```JSON
 "desktop_username_text": "Different_Username"
@@ -195,7 +195,7 @@ A more simple option is the username on desktop screen:
 
 As the name suggests, it just changes the username to a different one. Fancy.
 
-Now for a "more" fun part. How to modify the desktop background. The background is split into two parts, first the logo shown on top and the actual background. I will first show how to change the background first.
+Now for a "more" fun part. How to modify the desktop background. The background is split into two parts: first the logo shown on top, and the actual background. I will first show how to change the background first.
 
 The background in the main game is changed every day and even has a custom one for finishing the game. You can provide the different backgrounds for each day with:
 
@@ -206,10 +206,10 @@ The background in the main game is changed every day and even has a custom one f
 "disable_green_color_on_desktop": true
 ```
 
-Similar to how we provided option on how to change the different day names. Each image in the list correspond to their corresponding day. If you wish to have a background for multiple days, just provide the same image. \
+Similar to how we provided option on how to change the different day names. Each image in the list corresponds to its corresponding day. If you wish to have a background for multiple days, just provide the same image. \
 The second option as the name suggests is the background shown after beating your campaign.
 
-Now for the third option. It it used to disable the green color filter over your image. If you wish to show your image in its pure color, use this option. But if you wish to keep the CRT style of coloring, you can leave it on by not providing it.
+Now for the third option. It is used to disable the green color filter over your image. If you wish to show your image in its pure color, use this option. But if you wish to keep the CRT style of coloring, you can leave it on by not providing it.
 
 Let us talk about the logo now. Per default it shows the Home Safety Hotline logo in the middle of your screen. If you don't care about the logo or do not want it, you can simply disable it with:
 
@@ -217,7 +217,7 @@ Let us talk about the logo now. Per default it shows the Home Safety Hotline log
 "disable_desktop_logo": true
 ```
 
-If however you do wish to use it and even modify it, you can use the following options:
+If however, you do wish to use it and even modify it, you can use the following options:
 
 ```JSON
 "custom_desktop_logo_name": "weird_cat.png"
@@ -232,14 +232,14 @@ If you set your background and logo to your hearts content, you should see a res
 <img width=75% height=75% alt="image" src="https://github.com/user-attachments/assets/7bb8470d-1836-4de8-b735-4cb35fb71589" />
 </div> 
 
-Now as you can see the image, you can also change the main games logo and text to a different one with:
+Now, as you can see in the image, you can also change the main game's logo and text to a different one with:
 
 ```JSON
 "rename_main_game_desktop_icon": "John Safety Hotline"
 "main_game_desktop_icon_path": "pizza_cat.png"
 ```
 
-And that covered all the custom campaign options. Next up, if you haven't read it yet, is how to add custom callers to your custom campaign, so that you can finally test and see it work.
+And that covered all the custom campaign options. Next up, if you haven't read it yet, is how to add custom callers to your custom campaign so that you can finally test and see it work.
 
 ## Adding your first caller
 
