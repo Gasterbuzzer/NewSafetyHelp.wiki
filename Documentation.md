@@ -1,4 +1,5 @@
-List of JSON Keys (All values are optional. (Optional) notes that you most likely don't need it, or that it is handled by the mod itself for you if not provided):
+List of JSON Keys (All values that are optional do not need to be added):
+
 
 ## Main Values
  - "monster_name" (Example: "TEST_NAME"): Name of the monster.
