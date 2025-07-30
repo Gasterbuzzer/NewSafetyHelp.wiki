@@ -366,7 +366,7 @@ Now after you have created your entry, all you have to do is add the following l
 
 With this line you attach the entry to the custom campaign. Meaning that it won't be available for the main campaign. Please note if you didn't see the caller section, is that the name of the custom campaign is the internal name and not the desktop name.
 
-And that is all, now the entry / monster will be available in the custom campaign. And last two sections will cover on how to add custom emails and videos to the custom campaign.
+And that is all. Now the entry / monster will be available in the custom campaign. And last two sections will cover on how to add custom emails and videos to the custom campaign.
 
 ## Add custom emails into the campaign
 
@@ -384,8 +384,8 @@ Adding custom emails is done the same way as adding a new custom caller, by crea
 }
 ```
 
-The first three lines define the emails subject, sender and body. These terms should be familiar if you have written an email before. To attach the email to the custom campaign, one must only add the line `email_custom_campaign_name` which adds the email to custom campaign. \
-Right now the mail is unlocked by default with no unlock condition. To change that you can provide the following lines:
+The first three lines define the email's subject, sender, and body. These terms should be familiar if you have written an email before. To attach the email to the custom campaign, one must only add the line `email_custom_campaign_name` which adds the email to the custom campaign. \
+Right now the mail is unlocked by default with no unlock condition. To change that, you can provide the following lines:
 
 ```JSON
 "email_unlock_day": 2,
@@ -393,9 +393,9 @@ Right now the mail is unlocked by default with no unlock condition. To change th
 "email_unlock_threshold": 90
 ```
 
-With the option `email_unlock_day` you can specify on which day the email gets unlocked. And if you combine it with the option `email_unlock_threshold`, you can specify at what score from the previous day the email gets unlocked. So if you had a score of 80% and you set the threshold to 90, you will not unlock the email and it won't show up. This similar to how the coupons are made in the main game.
+With the option `email_unlock_day` you can specify on which day the email gets unlocked. And if you combine it with the option `email_unlock_threshold`, you can specify at what score from the previous day the email gets unlocked. So if you had a score of 80% and you set the threshold to 90, you will not unlock the email, and it won't show up. This is similar to how the coupons are made in the main game.
 
-Now, as you know, you can have a single image at the end of the email show up. You can provide a image for the custom email with:
+Now, as you know, you can have a single image at the end of the email show up. You can provide an image for the custom email with:
 
 ```JSON
 "email_image": "image_at_the_end_of_the_email.png"
@@ -411,7 +411,7 @@ Now, as you may want to know or not, you can change emails in the main campaign 
 "email_in_main_campaign": false
 ```
 
-And that covers the small section. The next last section will show you how to add videos on the desktop.
+And that covers the small section. The next and last section will show you how to add videos on the desktop.
 
 ## Add custom videos into the campaign
 
@@ -423,9 +423,10 @@ Similar to creating a new custom email, we must create a new file to define a vi
 "custom_campaign_attached": "Name of the campaign",
 ```
 
-The first line defines the name of file as it should appear on the desktop, you can make it appear as if it was an actual file or name as you wish. \
+The first line defines the name of the file as it should appear on the desktop. \
+You can make it appear as if it were an actual file or name it as you wish. \
 The second line `video_file_name` defines the video file name. You might have already done the same for the custom campaign end cutscenes.
-The third line should be understood already, but it defines to what campaign to be attachted to.
+The third line should be understood already, but it defines to which campaign to be attachted to.
 
 Similar to emails, you may only want your video to appear on a specific day. You can do so with the following line:
 
@@ -440,6 +441,6 @@ After creating a video, it should appear on the desktop like so:
 And that should cover on how to add a custom videos to the custom campaign.
 
 And that is also everything there is for now! Let's hope you found it at least a bit useful and could learn how to create your own custom campaign. \
-If you want every option in a more clean matter, you can check the [documentation](Documentation) for a list of all used and available features. \
+If you want every option in a cleaner matter, you can check the [documentation](Documentation) for a list of all used and available features. \
 In any case, if you want a feature that isn't added yet, don't be afraid to ask! This isn't all there will be. \
-Anyways, have fun creating your campaigns!
+Anyway, have fun creating your campaigns!
