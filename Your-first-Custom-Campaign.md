@@ -402,7 +402,7 @@ Now, as you know, you can have a single image at the end of the email show up. Y
 
 If you provided everything correctly, you should see an email like the following appear:
 
-<img width="1841" height="1265" alt="image" src="https://github.com/user-attachments/assets/be11dfcf-e6ef-49fe-bef0-2142b22edbbd" />
+<img width=75% height=75% alt="image" src="https://github.com/user-attachments/assets/be11dfcf-e6ef-49fe-bef0-2142b22edbbd" />
 
 Now, as you may want to know or not, you can change emails in the main campaign (disabled by default) as well with the following line:
 
