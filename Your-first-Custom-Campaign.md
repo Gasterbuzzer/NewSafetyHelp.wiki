@@ -414,12 +414,31 @@ And that covers the small section. The next last section will show you how to ad
 
 ## Add custom videos into the campaign
 
+Similar to creating a new custom email, we must create a new file to define a video for the custom campaign with the at least these lines:
+
 ```JSON
-"video_desktop_name": "Name of the file on the desktop",
+"video_desktop_name": "Name of the video file on the desktop",
 "video_file_name": "video_name.mp4",
 "custom_campaign_attached": "Name of the campaign",
 ```
 
+The first line defines the name of file as it should appear on the desktop, you can make it appear as if it was an actual file or name as you wish. \
+The second line `video_file_name` defines the video file name. You might have already done the same for the custom campaign end cutscenes.
+The third line should be understood already, but it defines to what campaign to be attachted to.
+
+Similar to emails, you may only want your video to appear on a specific day. You can do so with the following line:
+
 ```JSON
 "video_unlock_day": 1
 ```
+
+After creating a video, it should appear on the desktop like so:
+
+<img width="219" height="199" alt="image" src="https://github.com/user-attachments/assets/ef244c3a-c0a2-41e4-86fe-87d33031bd0d" />
+
+And that should cover on how to add a custom videos to the custom campaign.
+
+And that is also everything there is for now! Let's hope you found it at least a bit useful and could learn how to create your own custom campaign. \
+If you want every option in a more clean matter, you can check the **documentation** for a list of all used and available features. \
+In any case, if you want a feature that isn't added yet, don't be afraid to ask! This isn't all there will be. \
+Anyways, have fun creating your campaigns!
