@@ -83,6 +83,12 @@ This is for main campaign consequence callers! For custom campaign, see how to a
 - "start_day" (Example: `15`): The day that will be displayed on the desktop date.
 - "use_europe_date_format" (Example: `true`) (Default: `false`): If to show the desktop date in the european date format.
 
+### Loading Settings
+
+- "custom_campaign_loading_desktop_text1" (Example: `["First Text loading", "First Text loading.", "First Text loading..", "First Text loading..."]`): Text shown when loading in. The first loops trough each text. So by adding a dot at the end, you can animate a loading text.
+- "custom_campaign_loading_desktop_text2" (Example: `["Second Text loading", "Second Text loading\nSecond Text loading 2"]`): This section of the loading screen just goes through each line displays that.
+
+
 
 # Custom Email Values
 
