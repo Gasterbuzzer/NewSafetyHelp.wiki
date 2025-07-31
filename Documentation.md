@@ -7,10 +7,10 @@ List of JSON Keys (All values that are optional do not need to be added):
  - "monster_description" (Example: "DESCRIPTION"): Description of the monster, allows special formatting.
  - "monster_portrait_image_name" (Example: "image.png"): Name of the image inside the same folder.
  - "monster_audio_clip_name" (Example: "sound.wav"): Name of the sound file inside the same folder.
- - "monster_id" (Optional) (INT (Examples: 0-9999)): ID for the monster, best to leave it empty and let the mod handle it for you. Mostly useful for replacing entries.
+ - "monster_id" (Optional) (INT (Examples: 0-99999)): ID for the monster, best to leave it empty and let the mod handle it for you. Mostly useful for replacing entries.
  - "access_level" (Examples (INT): 0-5): Which access level is needed when playing the main campaign (0 → No permissions needed).
- - "include_campaign" (Examples: true, false): If to include it in the main campaign. It replaces a random caller with a chance, if not provided it is 10%.
- - "attached_custom_campaign_name" (Example: "Name of custom campaign"): If to be included in a custom campaign. Only requires name to be provided.
+ - "include_campaign" (Examples: true, false): If to include it in the main campaign. 
+ - "attached_custom_campaign_name" (Example: "Name of custom campaign"): If to be included in a custom campaign. Only requires name to be provided. Will only show up in the custom campaign provided.
 
 ### Phobias
  - "spider_phobia" (Optional) (Examples: true, false): If to hide the image of the entry if spider phobia is enabled.
@@ -26,10 +26,10 @@ List of JSON Keys (All values that are optional do not need to be added):
  - "include_dlc" (Examples: true, false): If to **also** include in the DLC.
 
 ### Caller Arcade Mode Values (Values of the caller for the Entry)
- - "arcade_calls" (List) (Example: ["Hello, I have this problem...", "Hi, I think I have this problem..."]): List of text that appear when called in Arcade (Training) Mode.
+ - "arcade_calls" (List) (Example: ["Hello, I have this problem…", "Hi, I think I have this problem…"]): List of text that appear when called in Arcade (Training) Mode.
  - "caller_audio_clip_name" (Example: "sound.wav"): Audio played when called for this entry.
 
-### Caller Main Campaign Values (Values of the caller for the Entry) (Requires include_campaign to be true)
+### Caller Main Campaign Values (Values of the caller for the Entry)
  - "caller_audio_clip_name" (Example: "sound.wav"): Audio played when called for this entry.
  - "caller_name" (Example: "John Safety"): Name of the caller.
  - "caller_transcript" (Example: "Hello, I need help."): Transcript of the caller in text form.
