@@ -37,7 +37,7 @@ List of JSON Keys (All values that are optional do not need to be added):
  - "caller_chance" (Example: 0.3): Chance that this entry replaces the caller. Must be between 0.0 and 1.0. (Or equal) (Default 0.1). Requires to be included in the main campaign for it to work.
  - "allow_calling_again_over_restarts" (Example: true, false): If the call is allowed to happen again upon restarting the game. Default is true. If set to false, it would prevent you from getting that call again. (Setting this to true or not providing it, will reset previous save for it)
 
-### Consequence Main Campaign Values (Values of the caller for the entry after the player got it wrong) (Requires include_campaign to be true)
+### Consequence Main Campaign Values (Values of the caller for the entry after the player got it wrong) (Requires include_campaign to be true) (For custom campaign see how to add custom callers)
  - "consequence_caller_audio_clip_name" (Example: "sound.mp3"): Audio played when called for this entry after the player got it wrong.
  - "consequence_caller_name" (Example: "John Safety"): Name of the consequence caller.
  - "consequence_caller_transcript" (Example: "Hello, I need help."): Consequence transcript of the caller in text form.
