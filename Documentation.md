@@ -1,5 +1,6 @@
 List of JSON Keys (All values that are optional do not need to be added):
 
+# Custom Entry Values
 
 ## Main Values
  - "monster_name" (Example: "TEST_NAME"): Name of the monster.
