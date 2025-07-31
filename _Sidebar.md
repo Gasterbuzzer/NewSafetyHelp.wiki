@@ -16,3 +16,4 @@
   * [Adding custom emails](Your-first-Custom-Campaign#add-custom-emails-into-the-campaign)
   * [Adding custom videos](Your-first-Custom-Campaign#add-custom-videos-into-the-campaign)
 * [Documentation](Documentation)
+  * [Custom Entry](Documentation#custom-entry-values)
