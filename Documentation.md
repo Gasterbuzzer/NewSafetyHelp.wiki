@@ -60,15 +60,18 @@ This is for main campaign consequence callers! For custom campaign, see how to a
 - "custom_campaign_name" (Example: `"Custom Campaign Name"`): The internal name of the custom campaign.
 - "custom_campaign_days" (Example: `5`): Amount of days the custom campaign runs for. Recommended to use accurate values to avoid any errors or unexpected actions.
 - "custom_campaign_desktop_name" (Example: `"Custom Campaign\nDesktop Name"`): Name of custom campaign on the desktop. This option is purely cosmetic!
-- "custom_campaign_icon_image_name" (Example: `"cat.png"`): Image used for icon on the desktop.
+- "custom_campaign_icon_image_name" (Example: `"smug_cat.png"`): Image used for icon on the desktop.
 
 ### Thresholds for Warning and Game Over
 
 - "custom_campaign_gameover_threshold" (Default Value: `60`): Threshold when to trigger the game over screen at the end of the day. (Except first day)
 - "custom_campaign_warning_threshold" (Default Value: `60`): Threshold when to trigger a warning call. Do not forget, it happens after a certain caller. 
-- "custom_campaign_threshold_amount" (Example: `[3, 2, 3, 4, 5, 7]`):  This refers to the amount of monster / entry callers that need to have called before the warning call happnes. This does not include dynamic (non-entry callers) callers.
+- "custom_campaign_threshold_amount" (Example: `[3, 2, 3, 4, 5, 7]`):  This refers to the amount of monster / entry callers that need to have called before the warning call happens. This does not include dynamic (non-entry callers) callers.
 
+### Game Over and End Cutscenes
 
+- "custom_campaign_end_cutscene_video_name" (Example: `"cat_upset.mp4"`): Cutscene Video to show at the end. Meaning that they finished the campaign successfully.
+- "custom_campaign_gameover_cutscene_video_name" (Example: `"cat_upset.mp4"`): Cutscene video to show when the player loses. Meaning, when the player didn't have enough correct callers at the end of the day. This does not trigger at the first day.
 
 # Custom Email Values
 
