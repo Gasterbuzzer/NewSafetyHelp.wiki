@@ -366,6 +366,8 @@ Now after you have created your entry, all you have to do is add the following l
 
 With this line you attach the entry to the custom campaign. Meaning that it won't be available for the main campaign. Please note if you didn't see the caller section, is that the name of the custom campaign is the internal name and not the desktop name.
 
+A small tip for those interested: replacing an entry / monster is also possible in custom campaigns!
+
 And that is all. Now the entry / monster will be available in the custom campaign. And last two sections will cover on how to add custom emails and videos to the custom campaign.
 
 ## Add custom emails into the campaign
