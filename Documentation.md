@@ -8,7 +8,7 @@ List of JSON Keys (Not all values have to be used. Though some may):
  - "monster_portrait_image_name" (Example: `"image.png"`): Name of the image inside the same folder.
  - "monster_audio_clip_name" (Example: `"sound.wav"`): Name of the sound file inside the same folder.
  - "access_level" (Examples (INT): `0-5`): Which access level is needed when playing the main campaign (0 → No permissions needed).
- - "include_campaign" (Examples: `true, false`): If to include it in the main campaign. 
+ - "include_campaign" (Examples: `true, false`) (Default: `false`): If to include it in the main campaign. 
  - "attached_custom_campaign_name" (Example: `"Name of custom campaign"`): If to be included in a custom campaign. Only requires name to be provided. Will only show up in the custom campaign provided.
 
  - "monster_id" (Optional / Deprecated) (INT (Examples: `0-99999`)): ID for the monster, best to leave it empty and let the mod handle it for you. If the ID already exists, it will instead replace it. I do not recommend using this to replace unless you are replacing an entry in a complicated mater. Use the replace option in the advanced section instead!
