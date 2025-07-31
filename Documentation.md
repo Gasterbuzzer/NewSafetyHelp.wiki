@@ -90,10 +90,10 @@ This is for main campaign consequence callers! For custom campaign, see how to a
 
 ### Desktop Settings
 
-- "desktop_username_text": "Not fake Name"
+- "desktop_username_text" (Example: `"USER Bob"`): Username to show on the desktop.
 
-- "custom_campaign_desktop_backgrounds": ["firstDayBackground.png"]
-- "custom_campaign_desktop_game_finished_background": "cat.jpg"
+- "custom_campaign_desktop_backgrounds" (Example: `["firstDayBackground.png", "secondDayBackground.png"]`): Background to show for each different day. First image in the list is for the first day, second image for the second day and so on.
+- "custom_campaign_desktop_game_finished_background" (Example: `"cat.jpg"`):
 - "disable_green_color_on_desktop": true
 
 - "disable_desktop_logo": true
