@@ -61,6 +61,7 @@ This is for main campaign consequence callers! For custom campaign, see how to a
 - "custom_campaign_days" (Example: `5`): Amount of days the custom campaign runs for. Recommended to use accurate values to avoid any errors or unexpected actions.
 - "custom_campaign_desktop_name" (Example: `"Custom Campaign\nDesktop Name"`): Name of custom campaign on the desktop. This option is purely cosmetic!
 - "custom_campaign_icon_image_name" (Example: `"smug_cat.png"`): Image used for icon on the desktop.
+- "custom_campaign_remove_main_entries" (Example: `true`) (Default: `false`): Removes all default entries / monsters from the custom campaign.
 
 ### Thresholds for Warning and Game Over
 
