@@ -45,3 +45,9 @@ List of JSON Keys (All values that are optional do not need to be added):
 
 ### Special Values
  - "replace_entry" (Examples: true, false): Replace Entry instead of adding it.
+
+# Custom Campaign Values
+
+# Custom Email Values
+
+# Custom Video Values
