@@ -34,7 +34,7 @@ List of JSON Keys (All values that are optional do not need to be added):
  - "caller_name" (Example: "John Safety"): Name of the caller.
  - "caller_transcript" (Example: "Hello, I need help."): Transcript of the caller in text form.
  - "caller_image_name" (Example: "image.png"): Name of the image for the caller inside the same folder.
- - "caller_chance" (Example: 0.3): Chance that this entry replaces the caller. Must be between 0.0 and 1.0. (Or equal) (Default 0.1)
+ - "caller_chance" (Example: 0.3): Chance that this entry replaces the caller. Must be between 0.0 and 1.0. (Or equal) (Default 0.1). Requires to be included in the main campaign for it to work.
  - "allow_calling_again_over_restarts" (Example: true, false): If the call is allowed to happen again upon restarting the game. Default is true. If set to false, it would prevent you from getting that call again. (Setting this to true or not providing it, will reset previous save for it)
 
 ### Consequence Main Campaign Values (Values of the caller for the entry after the player got it wrong) (Requires include_campaign to be true)
@@ -43,7 +43,7 @@ List of JSON Keys (All values that are optional do not need to be added):
  - "consequence_caller_transcript" (Example: "Hello, I need help."): Consequence transcript of the caller in text form.
  - "consequence_caller_image_name" (Example: "image.png"): Name of the image for the consequence caller inside the same folder.
 
-### Special Values
+### Advanced Values
  - "replace_entry" (Examples: true, false): Replace Entry instead of adding it.
 
 # Custom Campaign Values
