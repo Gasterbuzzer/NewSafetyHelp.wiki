@@ -93,8 +93,8 @@ This is for main campaign consequence callers! For custom campaign, see how to a
 - "desktop_username_text" (Example: `"USER Bob"`): Username to show on the desktop.
 
 - "custom_campaign_desktop_backgrounds" (Example: `["firstDayBackground.png", "secondDayBackground.png"]`): Background to show for each different day. First image in the list is for the first day, second image for the second day and so on.
-- "custom_campaign_desktop_game_finished_background" (Example: `"cat.jpg"`):
-- "disable_green_color_on_desktop": true
+- "custom_campaign_desktop_game_finished_background" (Example: `"cat.jpg"`): When the player beats the game, they get a custom background. You can provide that banner with this option.
+- "disable_green_color_on_desktop" (Default: `false`): Disables the green tint on the background if set true.
 
 - "disable_desktop_logo": true
 - "custom_desktop_logo_name": "cat.jpg"
