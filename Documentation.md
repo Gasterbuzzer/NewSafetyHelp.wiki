@@ -81,7 +81,8 @@ This is for main campaign consequence callers! For custom campaign, see how to a
 - "start_year" (Example: `1997`): The year that will be displayed on the desktop date.
 - "start_month": (Example: `12`): The month that will be displayed on the desktop date.
 - "start_day" (Example: `15`): The day that will be displayed on the desktop date.
-- "use_europe_date_format" (Example: `true`) (Default: `false`): 
+- "use_europe_date_format" (Example: `true`) (Default: `false`): If to show the desktop date in the european date format.
+
 
 # Custom Email Values
 
