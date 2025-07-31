@@ -96,12 +96,12 @@ This is for main campaign consequence callers! For custom campaign, see how to a
 - "custom_campaign_desktop_game_finished_background" (Example: `"cat.jpg"`): When the player beats the game, they get a custom background. You can provide that banner with this option.
 - "disable_green_color_on_desktop" (Default: `false`): Disables the green tint on the background if set true.
 
-- "disable_desktop_logo": true
-- "custom_desktop_logo_name": "cat.jpg"
-- "custom_desktop_logo_transparency": 0.2627
+- "disable_desktop_logo" (Default: `false`): Disables the logo on top of the background on desktop.
+- "custom_desktop_logo_name" (Example: `"cat.jpg"`): If you wish to change the logo with an image, you can use this option.
+- "custom_desktop_logo_transparency" (Default: `0.2627`): Allows you to set the transparency of the logo. Higher values mean less transparency, and lower values mean more transparency.
 
-- "rename_main_game_desktop_icon": "John Safety Hotline"
-- "main_game_desktop_icon_path": "cat.jpg"
+- "rename_main_game_desktop_icon" (Example: `"John Safety Hotline"`): Renames the main game program to a different name.
+- "main_game_desktop_icon_path" (Example: `"cat.jpg"`): Allows you to change the image of the main program on the desktop.
 
 
 # Custom Email Values
