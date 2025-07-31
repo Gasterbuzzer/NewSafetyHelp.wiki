@@ -88,6 +88,20 @@ This is for main campaign consequence callers! For custom campaign, see how to a
 - "custom_campaign_loading_desktop_text1" (Example: `["First Text loading", "First Text loading.", "First Text loading..", "First Text loading..."]`): Text shown when loading in. The first loops trough each text. So by adding a dot at the end, you can animate a loading text.
 - "custom_campaign_loading_desktop_text2" (Example: `["Second Text loading", "Second Text loading\nSecond Text loading 2"]`): This section of the loading screen just goes through each line displays that.
 
+### Desktop Settings
+
+- "desktop_username_text": "Not fake Name"
+
+- "custom_campaign_desktop_backgrounds": ["firstDayBackground.png"]
+- "custom_campaign_desktop_game_finished_background": "cat.jpg"
+- "disable_green_color_on_desktop": true
+
+- "disable_desktop_logo": true
+- "custom_desktop_logo_name": "cat.jpg"
+- "custom_desktop_logo_transparency": 0.2627
+
+- "rename_main_game_desktop_icon": "John Safety Hotline"
+- "main_game_desktop_icon_path": "cat.jpg"
 
 
 # Custom Email Values
