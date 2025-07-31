@@ -62,6 +62,13 @@ This is for main campaign consequence callers! For custom campaign, see how to a
 - "custom_campaign_desktop_name" (Example: `"Custom Campaign\nDesktop Name"`): Name of custom campaign on the desktop. This option is purely cosmetic!
 - "custom_campaign_icon_image_name" (Example: `"cat.png"`): Image used for icon on the desktop.
 
+### Thresholds for Warning and Game Over
+
+- "custom_campaign_gameover_threshold" (Default Value: `60`): Threshold when to trigger the game over screen at the end of the day. (Except first day)
+- "custom_campaign_warning_threshold" (Default Value: `60`): Threshold when to trigger a warning call. Do not forget, it happens after a certain caller. 
+- "custom_campaign_threshold_amount" (Example: `[3, 2, 3, 4, 5, 7]`):  This refers to the amount of monster / entry callers that need to have called before the warning call happnes. This does not include dynamic (non-entry callers) callers.
+
+
 
 # Custom Email Values
 
