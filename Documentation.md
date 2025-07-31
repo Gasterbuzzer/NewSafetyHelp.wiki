@@ -14,17 +14,17 @@ List of JSON Keys (Not all values have to be used. Though some may):
  - "monster_id" (Optional / Deprecated) (INT (Examples: `0-99999`)): ID for the monster, best to leave it empty and let the mod handle it for you. If the ID already exists, it will instead replace it. I do not recommend using this to replace unless you are replacing an entry in a complicated mater. Use the replace option in the advanced section instead!
 
 ### Phobias
- - "spider_phobia" (Optional) (Examples: `true, false`): If to hide the image of the entry if spider phobia is enabled.
- - "darkness_phobia" (Optional) (Examples: `true, false`): If to hide the image of the entry if darkness phobia is enabled.
- - "dog_phobia" (Optional) (Examples: `true, false`): If to hide the image of the entry if dog phobia is enabled.
- - "holes_phobia" (Optional) (Examples: `true, false`): If to hide the image of the entry if holes phobia is enabled.
- - "insect_phobia" (Optional) (Examples: `true, false`): If to hide the image of the entry if insect phobia is enabled.
- - "watching_phobia" (Optional) (Examples: `true, false`): If to hide the image of the entry if watching phobia is enabled.
- - "tight_space_phobia" (Optional) (Examples: `true, false`): If to hide the image of the entry if tight spaces phobia is enabled.
+ - "spider_phobia" (Optional) (Examples: `true, false`) (Default: `false`): If to hide the image of the entry if spider phobia is enabled.
+ - "darkness_phobia" (Optional) (Examples: `true, false`) (Default: `false`): If to hide the image of the entry if darkness phobia is enabled.
+ - "dog_phobia" (Optional) (Examples: `true, false`) (Default: `false`): If to hide the image of the entry if dog phobia is enabled.
+ - "holes_phobia" (Optional) (Examples: `true, false`) (Default: `false`): If to hide the image of the entry if holes phobia is enabled.
+ - "insect_phobia" (Optional) (Examples: `true, false`) (Default: `false`): If to hide the image of the entry if insect phobia is enabled.
+ - "watching_phobia" (Optional) (Examples: `true, false`) (Default: `false`): If to hide the image of the entry if watching phobia is enabled.
+ - "tight_space_phobia" (Optional) (Examples: `true, false`) (Default: `false`): If to hide the image of the entry if tight spaces phobia is enabled.
 
 ### DLC: Seasonal Worker
- - "only_dlc" (Examples: `true, false`): If to only show in the DLC.
- - "include_dlc" (Examples: `true, false`): If to **also** include in the DLC.
+ - "only_dlc" (Examples: `true, false`) (Default: `false`): If to only show in the DLC.
+ - "include_dlc" (Examples: `true, false`) (Default: `false`): If to **also** include in the DLC.
 
 ### Caller Arcade Mode Values (Values of the caller for the Entry)
  - "arcade_calls" (List) (Example: `["Hello, I have this problem…", "Hi, I think I have this problem…"]`): List of text that appear when called in Arcade (Training) Mode.
@@ -38,8 +38,8 @@ This is for main campaign callers! For custom campaign, see how to add custom ca
  - "caller_name" (Example: `"John Safety"`): Name of the caller.
  - "caller_transcript" (Example: `"Hello, I need help."`): Transcript of the caller in text form.
  - "caller_image_name" (Example: `"image.png"`): Name of the image for the caller inside the same folder.
- - "caller_chance" (Example: `0.3`): Chance that this entry replaces the caller. Must be between 0.0 and 1.0. (Or equal) (Default 0.1). Requires to be included in the main campaign for it to work.
- - "allow_calling_again_over_restarts" (Example: `true, false`): If the call is allowed to happen again upon restarting the game. Default is true. If set to false, it would prevent you from getting that call again. (Setting this to true or not providing it, will reset previous save for it)
+ - "caller_chance" (Example: `0.3`) (Default `0.1`): Chance that this entry replaces the caller. Must be between 0.0 and 1.0. (Or equal). Requires to be included in the main campaign for it to work.
+ - "allow_calling_again_over_restarts" (Default: `true`) (Example: `true, false`): If the call is allowed to happen again upon restarting the game. Default is true. If set to false, it would prevent you from getting that call again. (Setting this to true or not providing it, will reset previous save for it)
 
 ### Consequence Main Campaign Values (Values of the caller for the entry after the player got it wrong) (Requires include_campaign to be true) 
 
@@ -51,7 +51,7 @@ This is for main campaign consequence callers! For custom campaign, see how to a
  - "consequence_caller_image_name" (Example: `"image.png"`): Name of the image for the consequence caller inside the same folder.
 
 ### Advanced Values
- - "replace_entry" (Examples: `true, false`): Replace an entry / monster instead of adding it. (Also works in custom campaigns)
+ - "replace_entry" (Examples: `true, false`) (Default: `false`): Replace an entry / monster instead of adding it. (Also works in custom campaigns)
 
 # Custom Campaign Values
 
@@ -72,6 +72,16 @@ This is for main campaign consequence callers! For custom campaign, see how to a
 
 - "custom_campaign_end_cutscene_video_name" (Example: `"cat_upset.mp4"`): Cutscene Video to show at the end. Meaning that they finished the campaign successfully.
 - "custom_campaign_gameover_cutscene_video_name" (Example: `"cat_upset.mp4"`): Cutscene video to show when the player loses. Meaning, when the player didn't have enough correct callers at the end of the day. This does not trigger at the first day.
+
+### Day Customization
+
+
+- "custom_campaign_days_names" (Example: `["Monday", "Second Day", ..., "Last Day]`): A list of names for the different days. These get shown at the beginning of each day.
+
+- "start_year" (Example: `1997`): The year that will be displayed on the desktop date.
+- "start_month": (Example: `12`): The month that will be displayed on the desktop date.
+- "start_day" (Example: `15`): The day that will be displayed on the desktop date.
+- "use_europe_date_format" (Example: `true`) (Default: `false`): 
 
 # Custom Email Values
 
