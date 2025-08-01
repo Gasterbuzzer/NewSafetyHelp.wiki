@@ -160,4 +160,29 @@ This is for main campaign consequence callers! For custom campaign, see how to a
 
 # Custom Email Values
 
+### Main Values
+
+- "email_subject": ""
+- "email_custom_campaign_name": ""
+- "email_sender": ""
+- "email_body": ""
+
+- "email_unlock_day": 2
+- "email_unlock_threshold": 90
+
+### Image
+
+- "email_image": "cat.png"
+
+### Advanced
+
+- "email_in_main_campaign" (Default: `false`): 
+
 # Custom Video Values
+
+### Main Values
+
+- "video_desktop_name": ""
+- "custom_campaign_attached": ""
+- "video_unlock_day": 1
+- "video_file_name": ""
