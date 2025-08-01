@@ -1,4 +1,7 @@
-List of JSON Keys (Not all values have to be used. Though some may):
+List of JSON Keys (Not all values have to be used. Though some may)
+If you do not know how to use a specific option, check out its corresponding guide.
+
+
 
 # Custom Entry Values
 
@@ -132,27 +135,28 @@ This is for main campaign consequence callers! For custom campaign, see how to a
 
 ### More options
 
-custom_caller_monster_name: "Pizza Cat" // if this caller has an entry attached to it. To be asked for.
-custom_caller_monster_id: 34 // Should only be used in main campaign unless you can guarantee that it will bind correctly.
+- "custom_caller_monster_name" (Example: `"Pizza Cat"`): If this caller has an entry attached to it. Meaning it will ask for help finding out the issue.
 
-custom_caller_downed_network: true
-custom_caller_increases_tier: true // If to increase the tier when called. Works only in custom campaign?
+- "custom_caller_downed_network" (Default: `false`): Disables the viewing of entries while the caller asks (downed network).
+- "custom_caller_increases_tier" (Default: `false`): If to increase the tier when called. Works only in custom campaign.
 
-custom_caller_last_caller_day: true // Only works in custom campaign
+- "custom_caller_last_caller_day" (Default: `false`): If this caller was the last one for the day. Only works in custom campaign.
 
-custom_caller_consequence_caller_id: 23 // if this caller is a consequence caller, use the id that it was caused by. If that was correct, this will be skipped.
+- "custom_caller_consequence_caller_id" (Example: `23`): If this caller is a consequence caller (If the original caller was given the wrong answer), then provide the ID of the original caller. Will only trigger if the original caller was given the wrong answer, else it will be skipped.
 
 ### Warning and Game Over
 
-is_warning_caller: true
-warning_caller_day: 5
+- "is_warning_caller" (Default: `false`): If this caller is a warning caller.
+- "warning_caller_day" (Example: `5`): If provided it will only use this warning caller for the provided day. If not provided it will happen on each day (with exception of being overriden by warning callers with a day provided).
 
-is_gameover_caller: true
-gameover_caller_day: 1
+- "is_gameover_caller" (Default: `false`): If this caller should replace the game over caller.
+- "gameover_caller_day" (Example: `1`): Similar to how warning caller day is provided. If the game over happens a specific day (except the first day), this caller will appear for this day. If you do not provide this option, then this caller will appear for each day except if it already has a game over for this day.
 
 ### Advanced
 
-include_in_main_campaign: false // If it is part of the main campaign or custom campaign
+- "include_in_main_campaign" (Default: `false`): If it is part of the main campaign. Cannot be in custom campaign if set to `true`.
+
+- "custom_caller_monster_id" (Example: 34): ID of the monster to be attachted to. Avoid using if possible. Should only be used in main campaign unless you can guarantee that it will bind correctly.
 
 # Custom Email Values
 
