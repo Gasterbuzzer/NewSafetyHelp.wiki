@@ -12,9 +12,11 @@ If you do not know how to use a specific option, check out its corresponding gui
  - "monster_audio_clip_name" (Example: `"sound.wav"`): Name of the sound file inside the same folder.
  - "access_level" (Examples (INT): `0-5`): Which access level is needed when playing the main campaign (0 → No permissions needed).
  - "include_campaign" (Examples: `true, false`) (Default: `false`): If to include it in the main campaign. 
- - "attached_custom_campaign_name" (Example: `"Name of custom campaign"`): If to be included in a custom campaign. Only requires name to be provided. Will only show up in the custom campaign provided.
+ - "attached_custom_campaign_name" (Example: `"Name of custom campaign"`): If to be included in a custom campaign. Only requires a name to be provided. Will only show up in the custom campaign provided.
 
- - "monster_id" (Optional / Deprecated) (INT (Examples: `0-99999`)): ID for the monster, best to leave it empty and let the mod handle it for you. If the ID already exists, it will instead replace it. I do not recommend using this to replace unless you are replacing an entry in a complicated mater. Use the replace option in the advanced section instead!
+### Advanced
+
+ - "monster_id" (Optional / Deprecated) (INT (Examples: `0-99999`)): ID for the monster. It is best to leave it empty and let the mod handle it for you. If the ID already exists, it will instead replace it. I do not recommend using this to replace it unless you are replacing an entry in a complicated matter. Use the replace option in the advanced section instead!
 
 ### Phobias
  - "spider_phobia" (Optional) (Examples: `true, false`) (Default: `false`): If to hide the image of the entry if spider phobia is enabled.
@@ -33,16 +35,16 @@ If you do not know how to use a specific option, check out its corresponding gui
  - "arcade_calls" (List) (Example: `["Hello, I have this problem…", "Hi, I think I have this problem…"]`): List of text that appear when called in Arcade (Training) Mode.
  - "caller_audio_clip_name" (Example: `"sound.wav"`): Audio played when called for this entry.
 
-### Caller Main Campaign Values (Values of the caller for the Entry) (Requires include_campaign to be true) 
+### Caller Main Campaign Values (Values of the caller for the entry) (Requires include_campaign to be true) 
 
-This is for main campaign callers! For custom campaign, see how to add custom callers.
+This is for main campaign callers! For custom campaigns, see how to add custom callers.
 
  - "caller_audio_clip_name" (Example: `"sound.wav"`): Audio played when called for this entry.
  - "caller_name" (Example: `"John Safety"`): Name of the caller.
  - "caller_transcript" (Example: `"Hello, I need help."`): Transcript of the caller in text form.
  - "caller_image_name" (Example: `"image.png"`): Name of the image for the caller inside the same folder.
  - "caller_chance" (Example: `0.3`) (Default `0.1`): Chance that this entry replaces the caller. Must be between 0.0 and 1.0. (Or equal). Requires to be included in the main campaign for it to work.
- - "allow_calling_again_over_restarts" (Default: `true`) (Example: `true, false`): If the call is allowed to happen again upon restarting the game. Default is true. If set to false, it would prevent you from getting that call again. (Setting this to true or not providing it, will reset previous save for it)
+ - "allow_calling_again_over_restarts" (Default: `true`) (Example: `true, false`): If the call is allowed to happen again upon restarting the game. The default is true. If set to false, it would prevent you from getting that call again. (Setting this to true or not providing the option will reset the previous save for it)
 
 ### Consequence Main Campaign Values (Values of the caller for the entry after the player got it wrong) (Requires include_campaign to be true) 
 
