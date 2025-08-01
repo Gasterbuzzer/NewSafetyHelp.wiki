@@ -167,7 +167,7 @@ This is for main campaign consequence callers! For custom campaign, see how to a
 - "email_subject" (Example: `"VERY IMPORTANT EMAIL SUBJECT"`): Subject of the email. (Title of the email)
 - "email_custom_campaign_name" (Example: `"Custom Campaign Name"`): Name of the custom campaign to belong to.
 - "email_sender" (Example: `"Car Dealership"`): Name of the sender of the email.
-- "email_body" (Example: `"We have been trying to reach you for your cars extended waranty..."`): Text contained in the email.
+- "email_body" (Example: `"We have been trying to reach you for your cars extended waranty..."`): Main text contained in the email.
 
 - "email_unlock_day" (Example: `2`): Day this email appears in the inbox.
 - "email_unlock_threshold" (Example: `90`): If you wish to make the email unlock only if they unlocked at least a certain score on the previous day. 90 means 90% correct.
@@ -184,7 +184,7 @@ This is for main campaign consequence callers! For custom campaign, see how to a
 
 ### Main Values
 
-- "video_desktop_name" (Example: `"dangerous_video"`): Name of the video on the desktop. This is not the actual video file!
+- "video_desktop_name" (Example: `"dangerous_video"`): Name of the video on the desktop. This is not the actual video file! (Cosmetic only)
 - "video_file_name" (Example: `"video_file.mp4"`): The video file name. This is what gets played.
 - "custom_campaign_attached" (Example: `"Name of the custom campaign"`): Name of the custom campaign to be included in.
 - "video_unlock_day" (Example: `1`): When this video gets unlocked.
