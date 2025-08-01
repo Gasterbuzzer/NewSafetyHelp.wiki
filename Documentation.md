@@ -106,8 +106,17 @@ This is for main campaign consequence callers! For custom campaign, see how to a
 
 ### Removing existing main campaign emails and videos
 
-- "remove_default_emails" (Default: `false`): Removes all the main campaign emails from appearing in the custom campaign.
-- "disable_main_campaign_videos" (Default: `false`): Removes all main campaign videos from appearing in the custom campaign.
+- "remove_default_emails" (Default: `true`): Removes all the main campaign emails from appearing in the custom campaign.
+- "disable_main_campaign_videos" (Default: `true`): Removes all main campaign videos from appearing in the custom campaign.
+
+### Helper Options for testing in custom campaign
+
+- "entry_browser_always_active" (Default: `false`):
+- "scorecard_always_active" (Default: `false`): 
+- "artbook_always_active" (Default: `false`):
+- "arcade_always_active" (Default: `false`):
+
+- "always_show_skip_call_wait_time" (Default: `false`): 
 
 # Custom Email Values
 
