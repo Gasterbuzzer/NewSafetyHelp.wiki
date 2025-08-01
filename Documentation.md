@@ -111,12 +111,12 @@ This is for main campaign consequence callers! For custom campaign, see how to a
 
 ### Helper Options for testing in custom campaign
 
-- "entry_browser_always_active" (Default: `false`):
-- "scorecard_always_active" (Default: `false`): 
-- "artbook_always_active" (Default: `false`):
-- "arcade_always_active" (Default: `false`):
+- "entry_browser_always_active" (Default: `false`): Enables the entry browser on the desktop to always be accessible.
+- "scorecard_always_active" (Default: `false`): Enables the scorecard to be always usable on the desktop.
+- "artbook_always_active" (Default: `false`): Enables the artbook to be always accessible.
+- "arcade_always_active" (Default: `false`): Enables the arcade to be always accessible.
 
-- "always_show_skip_call_wait_time" (Default: `false`): 
+- "always_show_skip_call_wait_time" (Default: `false`): Always enables the button to skip the call wait time.
 
 # Custom Caller in custom campaign
 
