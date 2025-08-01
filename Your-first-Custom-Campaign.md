@@ -11,7 +11,7 @@ So, if you haven't made your first entry yet, be sure to check it out first.
 We will first see how the custom campaign is defined and then how to add entries, calls, emails, and videos to it. \
 Similar to how we created a simple entry, we also have to create a `.json` file in a folder. This will contain the options and settings for your custom campaign.
 
-A simple custom campaign should look like this (Don't forget the braces `{}`, commas `,`, the quotation marks `""` and the colon `:`):
+A simple custom campaign should look like this (Don't forget syntax containg: braces `{}`, commas `,`, the quotation marks `""` and the colon `:`):
 
 ```JSON
 {
@@ -25,7 +25,7 @@ A simple custom campaign should look like this (Don't forget the braces `{}`, co
 }
 ```
 
-This defines the minimum to create a custom campaign. The first line: 
+The above JSON file defines the minimum to create a custom campaign. The first line: 
 
 ```JSON
 "custom_campaign_name": "Custom Campaign Name"
@@ -41,23 +41,25 @@ The line:
 
 Provides the name that is shown on the desktop; if you wish to have a name similar to an existing custom campaign, provide it here, as it won't interfere.
 
-The remaining lines:
+For the remaining lines:
+
 ```JSON
 "custom_campaign_icon_image_name": "campaign_desktop_icon.png",
 
 "custom_campaign_days": 5
 ```
-The first line defines the icon that shows up on the desktop to switch into your custom campaign.\
-And the second line defines how long your campaign should go for. Please be aware that this is merely a way for the game to be able to save your progress, so you don't need to use all the days. However, if you are going to have more days than provided in the file, it will not be able to save your custom campaign progress.
 
-If everything worked correctly, then you should be able to see this on the desktop when you start the game:
+The first line defines the icon that shows up on the desktop to switch into your custom campaign.\
+And the second line defines how long your campaign should go for. Please be aware that this is merely a way for the game to be able to save your progress, so you don't need to use all the provided days. However, if you are going to have more days than provided in the file, it will not be able to save your custom campaign progress.
+
+If everything worked correctly, then you should be able to see this when you go to the desktop screen:
 
 <img width="271" height="229" alt="image" src="https://github.com/user-attachments/assets/4b7eccc4-c965-45ee-9e7c-61514b48c8c9" />
 
 ## Testing and Debugging
 
-Before learning how to add things to the custom campaign, it's best to learn some options to make testing easier. And how to identify problems.\
-First, how to always enable some default programs on the desktop.  
+Before learning how to add things to the custom campaign, it's best to learn some options to make testing and working easier. And how to identify problems.\
+First, let us see how to always enable some default programs on the desktop.  
 
 ```JSON
 "entry_browser_always_active": true
@@ -66,7 +68,7 @@ First, how to always enable some default programs on the desktop.
 "arcade_always_active": true
 ```
 
-These will make the programs always be unlocked while in the custom campaign. This may be helpful if you wish to see your scorecard or all entries.\
+These will make the provided programs always be unlocked while in the custom campaign. This may be helpful if you wish to see your scorecard or all entries.\
 If you enable the entry browser, you see all your custom entries without needing to start a day.
 
 If you are testing the different calls, it is helpful to be able to skip the waiting time. As such, you can use the following option:
@@ -82,12 +84,12 @@ Now, if your custom campaign or any attached things do not work, always be sure 
 
 As you can see, the mod was unable of reading the provided JSON file. This could be due to a comma or quotation mark missing. So make sure to look for any red errors in the console if things do not work.
 
-Another type of `error` are warnings. These tell you that something is missing or wrongly provided. These don't necessarily mean that something is wrong, but that something could go wrong or unexpected if not fixed. An example is providing a conflicting option, such as having a warning caller (A caller calls if you get too many answers wrong) and wanting the warning caller to also be a normal caller at the same time. \
+Another type of `error` are warnings. These tell you that something is missing or wrongly provided. These don't necessarily mean that something is wrong, but that something could go wrong or unexpected if not fixed. An example is providing a conflicting option, such as having a warning caller (A caller that call the player if you get too many answers wrong) and wanting the warning caller to also be a normal caller at the same time. \
 An example for this:
 
 <img width="1217" height="15" alt="image" src="https://github.com/user-attachments/assets/2793cec6-49d8-42aa-b7e3-c64466b48b06" /> 
 
-If you ever see your game stop working at some point, like after the 4th caller, and you don't see any errors or even warnings, it could be a silent fail. 
+If you ever see your game stop working at some point, like after the 4th caller, and you don't see any errors or even warnings, it could be a silent fail (Meaning it fails but doesn't inform you). 
 
 This could mean that you may be missing a caller after the current one. Just make sure you aren't forgetting something.
 
