@@ -2,6 +2,8 @@ List of JSON Keys (Not all values have to be used. Though some may) \
 If you do not know how to use a specific option, check out its corresponding guide.
 
 
+***
+
 
 # Custom Entry Values
 
