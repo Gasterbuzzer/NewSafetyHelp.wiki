@@ -189,3 +189,5 @@ This is for main campaign consequence callers! For custom campaign, see how to a
 
 
 ***
+
+That covers all the JSON values. If you have any questions or something is unclear, do not be afraid to ask!
