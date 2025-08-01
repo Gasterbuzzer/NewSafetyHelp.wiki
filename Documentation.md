@@ -9,7 +9,7 @@ If you do not know how to use a specific option, check out its corresponding gui
  - "monster_name" (Example: `"TEST_NAME"`): Name of the monster.
  - "monster_description" (Example: `"DESCRIPTION"`): Description of the monster, allows special formatting.
  - "monster_portrait_image_name" (Example: `"image.png"`): Name of the image inside the same folder.
- - "monster_audio_clip_name" (Example: `"sound.wav"`): Name of the sound file inside the same folder.
+ - "monster_audio_clip_name" (Example: `"sound.wav"`): Name of the audio clip file inside the same folder.
  - "access_level" (Examples (INT): `0-5`): Which access level is needed when playing the main campaign (0 → No permissions needed).
  - "include_campaign" (Examples: `true, false`) (Default: `false`): If to include it in the main campaign. 
  - "attached_custom_campaign_name" (Example: `"Name of custom campaign"`): If to be included in a custom campaign. Only requires a name to be provided. Will only show up in the custom campaign provided.
@@ -32,7 +32,7 @@ If you do not know how to use a specific option, check out its corresponding gui
  - "include_dlc" (Examples: `true, false`) (Default: `false`): If to **also** include in the DLC.
 
 ### Caller Arcade Mode Values (Values of the caller for the Entry)
- - "arcade_calls" (List) (Example: `["Hello, I have this problem…", "Hi, I think I have this problem…"]`): List of text that appear when called in Arcade (Training) Mode.
+ - "arcade_calls" (List) (Example: `["Hello, I have this problem…", "Hi, I think I have this problem…"]`): Texts that appear when called in Arcade (Training) Mode. Will choose a random one from the list.
  - "caller_audio_clip_name" (Example: `"sound.wav"`): Audio played when called for this entry.
 
 ### Caller Main Campaign Values (Values of the caller for the entry) (Requires include_campaign to be true) 
@@ -43,8 +43,8 @@ This is for main campaign callers! For custom campaigns, see how to add custom c
  - "caller_name" (Example: `"John Safety"`): Name of the caller.
  - "caller_transcript" (Example: `"Hello, I need help."`): Transcript of the caller in text form.
  - "caller_image_name" (Example: `"image.png"`): Name of the image for the caller inside the same folder.
- - "caller_chance" (Example: `0.3`) (Default `0.1`): Chance that this entry replaces the caller. Must be between 0.0 and 1.0. (Or equal). Requires to be included in the main campaign for it to work.
- - "allow_calling_again_over_restarts" (Default: `true`) (Example: `true, false`): If the call is allowed to happen again upon restarting the game. The default is true. If set to false, it would prevent you from getting that call again. (Setting this to true or not providing the option will reset the previous save for it)
+ - "caller_chance" (Example: `0.3`) (Default `0.1`): Chance that this entry replaces the caller. Must be between `0.0` and `1.0`. (Or equal). Requires to be included in the main campaign for it to work.
+ - "allow_calling_again_over_restarts" (Default: `true`) (Example: `true, false`): If the call is allowed to happen again upon restarting the game. The default is `true`. If set to `false`, it would prevent you from getting that call again (Setting this to `true` or not providing the option will reset the previous save for it).
 
 ### Consequence Main Campaign Values (Values of the caller for the entry after the player got it wrong) (Requires include_campaign to be true) 
 
@@ -52,7 +52,7 @@ This is for main campaign consequence callers! For custom campaign, see how to a
 
  - "consequence_caller_audio_clip_name" (Example: `"sound.mp3"`): Audio played when called for this entry after the player got it wrong.
  - "consequence_caller_name" (Example: `"John Safety"`): Name of the consequence caller.
- - "consequence_caller_transcript" (Example: `"Hello, I need help."`): Consequence transcript of the caller in text form.
+ - "consequence_caller_transcript" (Example: `"Hello, I need help."`): Consequence caller transcript in text form.
  - "consequence_caller_image_name" (Example: `"image.png"`): Name of the image for the consequence caller inside the same folder.
 
 ### Advanced Values
@@ -62,8 +62,8 @@ This is for main campaign consequence callers! For custom campaign, see how to a
 
 ### Main Values
 
-- "custom_campaign_name" (Example: `"Custom Campaign Name"`): The internal name of the custom campaign.
-- "custom_campaign_days" (Example: `5`): Amount of days the custom campaign runs for. Recommended to use accurate values to avoid any errors or unexpected actions.
+- "custom_campaign_name" (Example: `"Custom Campaign Name"`): The internal name of the custom campaign. Must be unique.
+- "custom_campaign_days" (Example: `5`): Amount of days the custom campaign runs for. Do not provide less days than actually used.
 - "custom_campaign_desktop_name" (Example: `"Custom Campaign\nDesktop Name"`): Name of custom campaign on the desktop. This option is purely cosmetic!
 - "custom_campaign_icon_image_name" (Example: `"smug_cat.png"`): Image used for icon on the desktop.
 - "custom_campaign_remove_main_entries" (Example: `true`) (Default: `false`): Removes all default entries / monsters from the custom campaign.
@@ -71,13 +71,13 @@ This is for main campaign consequence callers! For custom campaign, see how to a
 ### Thresholds for Warning and Game Over
 
 - "custom_campaign_gameover_threshold" (Default Value: `60`): Threshold for when to trigger the game over screen at the end of the day. (Except the first day)
-- "custom_campaign_warning_threshold" (Default Value: `60`): Threshold for when to trigger a warning call. Do not forget, it happens after a certain caller. 
+- "custom_campaign_warning_threshold" (Default Value: `60`): Threshold for when to trigger a warning call. As a reminder: it happens after a certain caller. 
 - "custom_campaign_threshold_amount" (Example: `[3, 2, 3, 4, 5, 7]`):  This refers to the amount of monster / entry callers that need to have called before the warning call happens. This does not include dynamic (non-entry) callers.
 
 ### Game Over and End Cutscenes
 
-- "custom_campaign_end_cutscene_video_name" (Example: `"cat_upset.mp4"`): Cutscene video to show at the end. Meaning that they finished the campaign successfully.
-- "custom_campaign_gameover_cutscene_video_name" (Example: `"cat_upset.mp4"`): Cutscene video to show when the player loses. Meaning, when the player didn't have enough correct callers at the end of the day. This does not trigger on the first day.
+- "custom_campaign_end_cutscene_video_name" (Example: `"cat_upset.mp4"`): Cutscene video to show at the end of the campaign. Meaning that they finished the campaign successfully.
+- "custom_campaign_gameover_cutscene_video_name" (Example: `"cat_upset.mp4"`): Cutscene video to show when the player loses in the campaign. Meaning, when the player didn't have enough correct callers at the end of the day. This does not trigger on the first day.
 
 ### Day Customization
 
@@ -91,15 +91,15 @@ This is for main campaign consequence callers! For custom campaign, see how to a
 
 ### Loading Settings
 
-- "custom_campaign_loading_desktop_text1" (Example: `["First Text loading", "First Text loading.", "First Text loading..", "First Text loading..."]`): Text shown when loading in. The game loops through each text. So by adding a dot at the end, you can animate loading text.
-- "custom_campaign_loading_desktop_text2" (Example: `["Second Text loading", "Second Text loading\nSecond Text loading 2"]`): This section of the loading screen just goes through each line and displays that.
+- "custom_campaign_loading_desktop_text1" (Example: `["First Text loading", "First Text loading.", "First Text loading..", "First Text loading..."]`): Text shown when loading into the desktop. The game loops through each text in the list. So by adding a dot at the end, you can animate loading text.
+- "custom_campaign_loading_desktop_text2" (Example: `["Second Text loading", "Second Text loading\nSecond Text loading 2"]`): This section of the loading screen just goes through each line and displays that (It does not loop).
 
 ### Desktop Settings
 
 - "desktop_username_text" (Example: `"USER Bob"`): Username to show on the desktop.
 
 - "custom_campaign_desktop_backgrounds" (Example: `["firstDayBackground.png", "secondDayBackground.png"]`): Background to show for each different day. The first image in the list is for the first day, the second image for the second day, and so on.
-- "custom_campaign_desktop_game_finished_background" (Example: `"cat.jpg"`): When the player beats the game, they get a custom background. You can provide that banner with this option.
+- "custom_campaign_desktop_game_finished_background" (Example: `"cat.jpg"`): When the player beats the game, they get to see a custom background. You can provide that banner with this option.
 - "disable_green_color_on_desktop" (Default: `false`): Disables the green tint on the background if set to true.
 
 - "disable_desktop_logo" (Default: `false`): Disables the logo on top of the background on desktop.
@@ -121,7 +121,7 @@ This is for main campaign consequence callers! For custom campaign, see how to a
 - "artbook_always_active" (Default: `false`): Enables the art book to be always accessible.
 - "arcade_always_active" (Default: `false`): Enables the arcade to be always accessible.
 
-- "always_show_skip_call_wait_time" (Default: `false`): Always enables the button to skip the call wait time.
+- "always_show_skip_call_wait_time" (Default: `false`): Always enables the button which skips the call wait time.
 
 # Custom Caller in custom campaign
 
@@ -133,26 +133,26 @@ This is for main campaign consequence callers! For custom campaign, see how to a
 - "custom_caller_audio_clip_name" (Example: `"music.mp3"`): Audio of the caller.
 
 - "custom_campaign_attached" (Example: `"Name of custom campaign"`): Name of the custom campaign it should be attached to.
-- "order_in_campaign" (Example: `0` or `32`): This defines the order the caller should appear in the campaign. (Please be aware it starts at 0).
+- "order_in_campaign" (Example: `0` or `32`): This defines the order the caller should appear in the campaign. (Please be aware that it starts at 0).
 
 ### More options
 
-- "custom_caller_monster_name" (Example: `"Pizza Cat"`): If this caller has an entry attached to it. Meaning it will ask for help finding out the issue.
+- "custom_caller_monster_name" (Example: `"Pizza Cat"`): If this caller has an entry attached to it. Meaning it will ask for an answer.
 
-- "custom_caller_downed_network" (Default: `false`): Disables the viewing of entries while the caller asks (downed network).
-- "custom_caller_increases_tier" (Default: `false`): If to increase the tier when called. Works only in custom campaign.
+- "custom_caller_downed_network" (Default: `false`): Disables the viewing of entries while the caller is active (downed network).
+- "custom_caller_increases_tier" (Default: `false`): If to increase the tier when called. Only works in custom campaign.
 
 - "custom_caller_last_caller_day" (Default: `false`): If this caller was the last one for the day. Only works in custom campaign.
 
-- "custom_caller_consequence_caller_id" (Example: `23`): If this caller is a consequence caller (If the original caller was given the wrong answer), then provide the ID of the original caller. It will only trigger if the original caller was given the wrong answer. Otherwise it will be skipped.
+- "custom_caller_consequence_caller_id" (Example: `23`): If this caller is a consequence caller (If the original caller was given the wrong answer, then this current caller is the consequence caller). You only need to provide the ID of the original caller. It will only trigger if the original caller was given the wrong answer. Otherwise the this caller will be skipped.
 
 ### Warning and Game Over
 
-- "is_warning_caller" (Default: `false`): If this caller is a warning caller.
-- "warning_caller_day" (Example: `5`): If provided, it will only use this warning caller for the provided day. If not provided, it will happen on each day (except being overridden by warning callers with a day provided).
+- "is_warning_caller" (Default: `false`): If this caller is a warning caller (Replaces the default warning caller).
+- "warning_caller_day" (Example: `5`): If provided, it will only use this warning caller for the provided day. If not provided, it will happen on each day (except it gets overridden by warning callers with a day provided).
 
-- "is_gameover_caller" (Default: `false`): If this caller should replace the game over caller.
-- "gameover_caller_day" (Example: `1`): Similar to how warning caller day is provided. If the game over happens on a specific day (except the first day), this caller will appear for this day. If you do not provide this option, then this caller will appear for each day except if it already has a game over for this day.
+- "is_gameover_caller" (Default: `false`): If this caller should replace the default game over caller.
+- "gameover_caller_day" (Example: `1`): Similar to how warning caller day is provided. If the game over should happen on a specific day (except the first day), this caller will appear for the provided day. If you do not provide this option, then this caller will appear for each day except if it already has a game over for that day.
 
 ### Advanced
 
