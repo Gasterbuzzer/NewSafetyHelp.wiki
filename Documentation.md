@@ -147,7 +147,7 @@ This is for main campaign consequence callers! For custom campaign, see how to a
 ### Warning and Game Over
 
 - "is_warning_caller" (Default: `false`): If this caller is a warning caller.
-- "warning_caller_day" (Example: `5`): If provided it will only use this warning caller for the provided day. If not provided it will happen on each day (with exception of being overriden by warning callers with a day provided).
+- "warning_caller_day" (Example: `5`): If provided it will only use this warning caller for the provided day. If not provided it will happen on each day (with exception of being overridden by warning callers with a day provided).
 
 - "is_gameover_caller" (Default: `false`): If this caller should replace the game over caller.
 - "gameover_caller_day" (Example: `1`): Similar to how warning caller day is provided. If the game over happens a specific day (except the first day), this caller will appear for this day. If you do not provide this option, then this caller will appear for each day except if it already has a game over for this day.
@@ -156,7 +156,7 @@ This is for main campaign consequence callers! For custom campaign, see how to a
 
 - "include_in_main_campaign" (Default: `false`): If it is part of the main campaign. Cannot be in custom campaign if set to `true`.
 
-- "custom_caller_monster_id" (Example: 34): ID of the monster to be attachted to. Avoid using if possible. Should only be used in main campaign unless you can guarantee that it will bind correctly.
+- "custom_caller_monster_id" (Example: `34`): ID of the monster to be attached to. Avoid using if possible. Should only be used in main campaign unless you can guarantee that it will bind correctly.
 
 # Custom Email Values
 
