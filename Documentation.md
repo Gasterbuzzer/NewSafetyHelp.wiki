@@ -65,14 +65,14 @@ This is for main campaign consequence callers! For custom campaign, see how to a
 
 ### Thresholds for Warning and Game Over
 
-- "custom_campaign_gameover_threshold" (Default Value: `60`): Threshold when to trigger the game over screen at the end of the day. (Except first day)
-- "custom_campaign_warning_threshold" (Default Value: `60`): Threshold when to trigger a warning call. Do not forget, it happens after a certain caller. 
-- "custom_campaign_threshold_amount" (Example: `[3, 2, 3, 4, 5, 7]`):  This refers to the amount of monster / entry callers that need to have called before the warning call happens. This does not include dynamic (non-entry callers) callers.
+- "custom_campaign_gameover_threshold" (Default Value: `60`): Threshold for when to trigger the game over screen at the end of the day. (Except the first day)
+- "custom_campaign_warning_threshold" (Default Value: `60`): Threshold for when to trigger a warning call. Do not forget, it happens after a certain caller. 
+- "custom_campaign_threshold_amount" (Example: `[3, 2, 3, 4, 5, 7]`):  This refers to the amount of monster / entry callers that need to have called before the warning call happens. This does not include dynamic (non-entry) callers.
 
 ### Game Over and End Cutscenes
 
-- "custom_campaign_end_cutscene_video_name" (Example: `"cat_upset.mp4"`): Cutscene Video to show at the end. Meaning that they finished the campaign successfully.
-- "custom_campaign_gameover_cutscene_video_name" (Example: `"cat_upset.mp4"`): Cutscene video to show when the player loses. Meaning, when the player didn't have enough correct callers at the end of the day. This does not trigger at the first day.
+- "custom_campaign_end_cutscene_video_name" (Example: `"cat_upset.mp4"`): Cutscene video to show at the end. Meaning that they finished the campaign successfully.
+- "custom_campaign_gameover_cutscene_video_name" (Example: `"cat_upset.mp4"`): Cutscene video to show when the player loses. Meaning, when the player didn't have enough correct callers at the end of the day. This does not trigger on the first day.
 
 ### Day Customization
 
@@ -82,20 +82,20 @@ This is for main campaign consequence callers! For custom campaign, see how to a
 - "start_year" (Example: `1997`): The year that will be displayed on the desktop date.
 - "start_month": (Example: `12`): The month that will be displayed on the desktop date.
 - "start_day" (Example: `15`): The day that will be displayed on the desktop date.
-- "use_europe_date_format" (Example: `true`) (Default: `false`): If to show the desktop date in the european date format.
+- "use_europe_date_format" (Example: `true`) (Default: `false`): If to show the desktop date in the European date format.
 
 ### Loading Settings
 
-- "custom_campaign_loading_desktop_text1" (Example: `["First Text loading", "First Text loading.", "First Text loading..", "First Text loading..."]`): Text shown when loading in. The first loops trough each text. So by adding a dot at the end, you can animate a loading text.
-- "custom_campaign_loading_desktop_text2" (Example: `["Second Text loading", "Second Text loading\nSecond Text loading 2"]`): This section of the loading screen just goes through each line displays that.
+- "custom_campaign_loading_desktop_text1" (Example: `["First Text loading", "First Text loading.", "First Text loading..", "First Text loading..."]`): Text shown when loading in. The game loops through each text. So by adding a dot at the end, you can animate loading text.
+- "custom_campaign_loading_desktop_text2" (Example: `["Second Text loading", "Second Text loading\nSecond Text loading 2"]`): This section of the loading screen just goes through each line and displays that.
 
 ### Desktop Settings
 
 - "desktop_username_text" (Example: `"USER Bob"`): Username to show on the desktop.
 
-- "custom_campaign_desktop_backgrounds" (Example: `["firstDayBackground.png", "secondDayBackground.png"]`): Background to show for each different day. First image in the list is for the first day, second image for the second day and so on.
+- "custom_campaign_desktop_backgrounds" (Example: `["firstDayBackground.png", "secondDayBackground.png"]`): Background to show for each different day. The first image in the list is for the first day, the second image for the second day, and so on.
 - "custom_campaign_desktop_game_finished_background" (Example: `"cat.jpg"`): When the player beats the game, they get a custom background. You can provide that banner with this option.
-- "disable_green_color_on_desktop" (Default: `false`): Disables the green tint on the background if set true.
+- "disable_green_color_on_desktop" (Default: `false`): Disables the green tint on the background if set to true.
 
 - "disable_desktop_logo" (Default: `false`): Disables the logo on top of the background on desktop.
 - "custom_desktop_logo_name" (Example: `"cat.jpg"`): If you wish to change the logo with an image, you can use this option.
@@ -109,11 +109,11 @@ This is for main campaign consequence callers! For custom campaign, see how to a
 - "remove_default_emails" (Default: `true`): Removes all the main campaign emails from appearing in the custom campaign.
 - "disable_main_campaign_videos" (Default: `true`): Removes all main campaign videos from appearing in the custom campaign.
 
-### Helper Options for testing in custom campaign
+### Helper Options for Testing in Custom Campaign
 
 - "entry_browser_always_active" (Default: `false`): Enables the entry browser on the desktop to always be accessible.
 - "scorecard_always_active" (Default: `false`): Enables the scorecard to be always usable on the desktop.
-- "artbook_always_active" (Default: `false`): Enables the artbook to be always accessible.
+- "artbook_always_active" (Default: `false`): Enables the art book to be always accessible.
 - "arcade_always_active" (Default: `false`): Enables the arcade to be always accessible.
 
 - "always_show_skip_call_wait_time" (Default: `false`): Always enables the button to skip the call wait time.
