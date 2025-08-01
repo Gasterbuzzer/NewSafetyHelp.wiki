@@ -172,7 +172,7 @@ This is for main campaign consequence callers! For custom campaign, see how to a
 
 ### Image
 
-- "email_image" (Example: "`parrot`.png"):
+- "email_image" (Example: `"parrot.png"`):
 
 ### Advanced
 
@@ -182,7 +182,10 @@ This is for main campaign consequence callers! For custom campaign, see how to a
 
 ### Main Values
 
-- "video_desktop_name": ""
-- "custom_campaign_attached": ""
-- "video_unlock_day": 1
-- "video_file_name": ""
+- "video_desktop_name" (Example: `"dangerous_video"`):
+- "video_file_name" (Example: "video_file.mp4"): 
+- "custom_campaign_attached" (Example: `"Name of the custom campaign"`): 
+- "video_unlock_day" (Example: `1`):
+
+
+***
