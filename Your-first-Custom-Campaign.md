@@ -148,7 +148,7 @@ If you wish to learn how to add emails, callers, and videos. And also learn how 
 ## More custom campaign customization
 
 To fit your theme better, you may want to change more than just the campaign parts. \
-First, let's see how to modify the days and the date.
+First, let's see how to modify the campaign days and the desktop date.
 
 Here is an example to show different types of days when loading into the main game. These will show up on their corresponding day based on order. The first item in the list corresponds to the first day, the second item to the second day, etc. 
 
@@ -156,7 +156,7 @@ Here is an example to show different types of days when loading into the main ga
 "custom_campaign_days_names": ["First Day", "Second Day", "Third Day", "Fourth Day", "Last Day"]
 ```
 
-It is best to have one for each day to avoid any non-fitting days.
+It is best to have one element for each day to avoid any non-fitting days.
 
 Now, you might also be interested in how to change the day on the desktop. To do so, provide the following:
 
@@ -168,7 +168,7 @@ Now, you might also be interested in how to change the day on the desktop. To do
 
 With these 3 options, you can set the start date to any preferred day. Please note, due to how the game is coded, that the first day is 1 day after the start day. So if you wish your game to start on the 15th, provide your start day as the 14th instead.
 
-Some may have noticed that the used date format is from the date and time notation in the United States. So if you prefer the European date format, you can use the following option:
+Some may have noticed that the date format is from the United States. So if you prefer the European date format instead, you can use the following option:
 
 ```JSON
 "use_europe_date_format": true
@@ -187,7 +187,7 @@ You can also provide options to change the desktop loading screen. \
 
 ![Desktop](https://github.com/user-attachments/assets/93191dc6-2179-44b3-92d0-7a81563fc972)
 
-The loading screen will loop through the first list. In this example, I added three dots to simulate it loading. The second text list contains the second part of the loading screen, showing the computer start up and login. In this case, I only provided a dummy text. \
+The loading screen will loop through the first list. In this example, I added three dots to simulate it loading. The second option contains the second part of the loading screen, showing the computer start up and login. In this case, I only provided a dummy text. \
 Note: **Any text** in the game you can provide uses [Rich Text Markup](https://docs.unity3d.com/Packages/com.unity.ugui@3.0/manual/StyledText.html), so if you wish to customize it even further, use it at your hearts content!
 
 A simpler option is the username on the desktop screen:
@@ -214,7 +214,7 @@ The background in the main game is changed every day and even has a custom one f
 Similar to how we provided option on how to change the different day names. Each image in the list corresponds to its corresponding day. If you wish to have a background for multiple days, just provide the same image. \
 The second option as the name suggests is the background shown after beating your campaign.
 
-Now for the third option. It is used to disable the green color filter over your image. If you wish to show your image in its pure color, use this option. But if you wish to keep the CRT style of coloring, you can leave it on by not providing it.
+Now for the third option. It is used to disable the green color filter over your image. If you wish to show your image in its pure color, use this option. But if you wish to keep the green CRT style of coloring, you can leave it on by not providing it.
 
 Let us talk about the logo now. Per default it shows the Home Safety Hotline logo in the middle of your screen. If you don't care about the logo or do not want it, you can simply disable it with:
 
@@ -244,11 +244,11 @@ Now, as you can see in the image, you can also change the main game's logo and t
 "main_game_desktop_icon_path": "pizza_cat.png"
 ```
 
-And that covered all the custom campaign options. Next up, if you haven't read it yet, is how to add custom callers to your custom campaign so that you can finally test and see it work.
+And that covers all the custom campaign options. Next up is how to add custom callers to your custom campaign so that you can finally test and see it work.
 
 ## Adding your first caller
 
-Now after you have created your custom campaign it's time to add callers to it. For this, create a new file (`newCaller.json`) and call it whatever you wish. Just be know that each custom caller must have their own file. 
+Now after you have created your custom campaign it's time to add callers to it. For this, create a new JSON file (`newCaller.json`) and call it whatever you wish. Just be know that each custom caller must have their own file. 
 
 Every custom caller in a custom campaign needs the following form:
 
@@ -269,7 +269,7 @@ The line `custom_campaign_attached` allows you to provide a name for the custom 
 The option `order_in_campaign` is to set the order it should appear in. If it is the first caller, you provide a 0. If the caller is the second, you provide the number 1, up until your n'th caller which will have the order `n - 1`. Make sure you don't forget to start at 0! And also don't forget to include all numbers without any gaps, so if you provide caller 0 and caller 2, you also need to provide caller 1, or else it won't work.
 
 The current caller we defined above is called a **dynamic caller**, since it does not do anything other than provide its transcript and go away. \
-Callers that have a monster / entry attached are not dynamic callers. 
+Callers that have a monster / entry attached are not dynamic callers. This may be helpful if you ever get an error.
 
 Now there is something **important** to know! **The last caller of your campaign should be a dynamic caller! If not, the game will not end your campaign! That means don't provide a monster / entry for the last caller.**
 
@@ -283,7 +283,7 @@ To provide a monster / entry to be asked by the custom caller, you need to provi
 "custom_caller_monster_id": 34
 ```
 
-The first option is the recommended way to have it ask for that monster. If, however, you want to instead use IDs, you can use them. But be aware that this ID is meant for testing. Please be aware that due to how the game is made, that you can not loose on the first day. This may change if there is enough interest to be able to lose on the first day; then don't be afraid to scream at me to implement it.
+The first option is the recommended way to have it ask for that monster. If, however, you want to instead use IDs, you can use them. But be aware that this ID is meant for testing. Be aware that due to how the game is made, you can not loose on the first day. This may change if there is enough interest to be able to lose on the first day; If you want this, don't be afraid to scream at me to implement it.
 
 Now for a few interesting options.
 
@@ -302,9 +302,9 @@ Now, after adding a few callers, you may be interested in how to end the day aft
 "custom_caller_last_caller_day": true
 ```
 
-If set to `true`, it will end the day afterward. Any caller defined afterward starts on the next day.
+If set to `true`, it will end the day afterward. Any caller defined afterward will appear on the next day.
 
-Now an extra option that many will probably will use are consequence callers (Different from warning calls!), which basically are the second call which only happen if the player got it wrong. So, if the player said it's an "Ant" and not your custom monster "Ant Queen", then you use this option to tell the game that the current call should only play if the caller if the order / ID `n` (For example: 23) was wrong. You can provide it in the consequence caller by:
+Now an extra option that many will probably will use are consequence callers (Different from warning calls!), which basically are a special call which only happen if the player got a an answer wrong. So, if the player said it's an "Ant" even though your custom monster "Ant Queen" was the correct answer. Then you can use this option to tell the game that the current caller should only play if the answer for a previous caller (For example for the caller ID: 23) was wrong. You can provide it in the consequence caller by:
 
 ```JSON
 "custom_caller_consequence_caller_id": 23
