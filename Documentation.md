@@ -120,6 +120,40 @@ This is for main campaign consequence callers! For custom campaign, see how to a
 
 # Custom Caller in custom campaign
 
+### Main Values
+
+- "custom_caller_name" (Example: `"Bob"`): Name of the custom caller.
+- "custom_caller_transcript" (Example: `"This is the safety of all home hotlines."`): Transcript of the caller.
+- "custom_caller_image_name" (Example: "`dog.png"`): Image of the caller.
+- "custom_caller_audio_clip_name" (Example: `"music.mp3"`): Audio of the caller.
+
+- "custom_campaign_attached" (Example: `"Name of custom campaign"`): Name of the custom campaign it should be attached to.
+- "order_in_campaign" (Example: `0` or `32`): This defines the order the caller should appear in the campaign. (Please be aware it starts at 0).
+
+### More options
+
+custom_caller_monster_name: "Pizza Cat" // if this caller has an entry attached to it. To be asked for.
+custom_caller_monster_id: 34 // Should only be used in main campaign unless you can guarantee that it will bind correctly.
+
+custom_caller_downed_network: true
+custom_caller_increases_tier: true // If to increase the tier when called. Works only in custom campaign?
+
+custom_caller_last_caller_day: true // Only works in custom campaign
+
+custom_caller_consequence_caller_id: 23 // if this caller is a consequence caller, use the id that it was caused by. If that was correct, this will be skipped.
+
+### Warning and Game Over
+
+is_warning_caller: true
+warning_caller_day: 5
+
+is_gameover_caller: true
+gameover_caller_day: 1
+
+### Advanced
+
+include_in_main_campaign: false // If it is part of the main campaign or custom campaign
+
 # Custom Email Values
 
 # Custom Video Values
