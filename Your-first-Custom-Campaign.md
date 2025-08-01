@@ -378,9 +378,9 @@ And that is all. Now the entry / monster will be available in the custom campaig
 
 ## Add custom emails into the campaign
 
-Emails in the game appear every day or are unlocked by reaching a certain score in the campaign. 
+Emails in the game appear on certain days or are unlocked by reaching a certain score in the campaign. 
 
-Adding custom emails is done the same way as adding a new custom caller, by creating a new file. You create a new file and add these basic required lines first:
+Adding custom emails is done the same way as adding a new custom caller. You create a new file and add these required lines first:
 
 ```JSON
 {
@@ -401,7 +401,7 @@ Right now the mail is unlocked by default with no unlock condition. To change th
 "email_unlock_threshold": 90
 ```
 
-With the option `email_unlock_day` you can specify on which day the email gets unlocked. And if you combine it with the option `email_unlock_threshold`, you can specify at what score from the previous day the email gets unlocked. So if you had a score of 80% and you set the threshold to 90, you will not unlock the email, and it won't show up. This is similar to how the coupons are made in the main game.
+With the option `email_unlock_day` you can specify on which day the email gets unlocked. And if you combine it with the option `email_unlock_threshold`, you can specify at what score from the previous day the email gets unlocked. So if you had a score of 80% and you set the threshold to 90, you will not unlock the email, and it won't show up. This is similar to how the coupons are made in the main campaign.
 
 Now, as you know, you can have a single image at the end of the email show up. You can provide an image for the custom email with:
 
@@ -413,13 +413,13 @@ If you provided everything correctly, you should see an email like the following
 
 <img width=75% height=75% alt="image" src="https://github.com/user-attachments/assets/be11dfcf-e6ef-49fe-bef0-2142b22edbbd" />
 
-Now, as you may want to know or not, you can change emails in the main campaign (disabled by default) as well with the following line:
+For those advanced, you can change emails in the main campaign (disabled by default) as well with the following line:
 
 ```JSON
 "email_in_main_campaign": false
 ```
 
-And that covers the small section. The next and last section will show you how to add videos on the desktop.
+And that covers this small section. The next and last section will show you how to add videos on the desktop.
 
 ## Add custom videos into the campaign
 
