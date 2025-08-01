@@ -183,7 +183,7 @@ This is for main campaign consequence callers! For custom campaign, see how to a
 ### Main Values
 
 - "video_desktop_name" (Example: `"dangerous_video"`): Name of the video on the desktop. This is not the actual video file!
-- "video_file_name" (Example: "video_file.mp4"): The video file name. This is what gets played.
+- "video_file_name" (Example: `"video_file.mp4"`): The video file name. This is what gets played.
 - "custom_campaign_attached" (Example: `"Name of the custom campaign"`): Name of the custom campaign to be included in.
 - "video_unlock_day" (Example: `1`): When this video gets unlocked.
 
