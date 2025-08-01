@@ -343,9 +343,10 @@ Now, if you only provide the above, it will replace all warning callers, but if 
 "warning_caller_day": 2
 ```
 
-Which will make the warning caller only appear on the second (2) day. That means you can have multiple warning callers for each day and even one warning caller for all days except the ones you provided. It will always prioritize the warning callers with the day provided over general warning callers.
+Which will make the warning caller only appear on the second (2) day. That means you can have multiple warning callers for each different day and even one warning caller for all days except the ones you provided. It will always prioritize the warning callers with a day provided over general warning callers.
 
-That's all for warning callers. Another option is to convert your caller to game-over callers. These trigger when the player loses the game (can happen on each day except the first day).
+That's all for warning callers. \
+Another option is to convert your caller to game-over callers. These trigger when the player loses the game (can happen on each day except the first day).
 
 It uses the lines:
 
