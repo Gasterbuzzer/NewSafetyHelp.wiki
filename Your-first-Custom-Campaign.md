@@ -423,7 +423,7 @@ And that covers this small section. The next and last section will show you how 
 
 ## Add custom videos into the campaign
 
-Similar to creating a new custom email, we must create a new file to define a video for the custom campaign with the at least these lines:
+Similar to creating a custom emails, we must create a new file to define a video for the custom campaign. You need to provide the following lines:
 
 ```JSON
 "video_desktop_name": "Name of the video file on the desktop",
@@ -449,6 +449,6 @@ After creating a video, it should appear on the desktop like so:
 And that should cover on how to add a custom videos to the custom campaign.
 
 And that is also everything there is for now! Let's hope you found it at least a bit useful and could learn how to create your own custom campaign. \
-If you want every option in a cleaner matter, you can check the [documentation](Documentation) for a list of all used and available features. \
+If you want every option displayed in a cleaner matter, you can check the [documentation](Documentation) for a list of all used and available features. \
 In any case, if you want a feature that isn't added yet, don't be afraid to ask! This isn't all there will be. \
 Anyway, have fun creating your campaigns!
