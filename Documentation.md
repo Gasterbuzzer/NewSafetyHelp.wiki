@@ -162,17 +162,17 @@ This is for main campaign consequence callers! For custom campaign, see how to a
 
 ### Main Values
 
-- "email_subject": ""
-- "email_custom_campaign_name": ""
-- "email_sender": ""
-- "email_body": ""
+- "email_subject" (Example: `"VERY IMPORTANT EMAIL SUBJECT"`):
+- "email_custom_campaign_name" (Example: `"Custom Campaign Name"`): 
+- "email_sender" (Example: `"Car Dealership"`): 
+- "email_body" (Example: `"We have been trying to reach you for your cars extended waranty..."`):
 
-- "email_unlock_day": 2
-- "email_unlock_threshold": 90
+- "email_unlock_day" (Example: `2`):
+- "email_unlock_threshold" (Example: `90`):
 
 ### Image
 
-- "email_image": "cat.png"
+- "email_image" (Example: "`parrot`.png"):
 
 ### Advanced
 
