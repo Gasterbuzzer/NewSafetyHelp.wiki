@@ -104,6 +104,10 @@ This is for main campaign consequence callers! For custom campaign, see how to a
 - "rename_main_game_desktop_icon" (Example: `"John Safety Hotline"`): Renames the main game program to a different name.
 - "main_game_desktop_icon_path" (Example: `"cat.jpg"`): Allows you to change the image of the main program on the desktop.
 
+### Removing existing main campaign emails and videos
+
+- "remove_default_emails" (Default: `false`): Removes all the main campaign emails from appearing in the custom campaign.
+- "disable_main_campaign_videos" (Default: `false`): Removes all main campaign videos from appearing in the custom campaign.
 
 # Custom Email Values
 
