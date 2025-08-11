@@ -120,6 +120,7 @@ This should cover how a simple entry works, for the next section, let us expand 
 ## Extending the Example
 
 We can not only create a new entry and be happy to see it, but we can even make a caller for it. \
+Please be aware, that the following caller sections are for the **main game only**! Custom Campaigns use different files for callers. This is because custom campaings add new callers and not replace callers. So use the following section if you wish to use it in the main campaign! \
 A custom caller will replace a main campaign caller with a certain chance (By default: 10% = 0.1).
 
 For this, we add this new example section into our JSON. It must be in the same JSON file for it to be associated to the same entry.
@@ -178,7 +179,7 @@ We can provide either one of these:
 ```
 The only DLC means the entry will only appear in the DLC, while include DLC means to also include it in the DLC.
 
-Since the original caller may call back after a being provided a wrong answer (Consequence Caller), you can also provide a caller profile that call. This works the same as it works for the normal caller other than not requiring to provide a chance:
+Since the original caller may call back after a being provided a wrong answer (Consequence Caller), you can also provide a caller profile that call. Again, this is for the main campaign and not custom campaigns. This works the same as it works for the normal caller other than not requiring to provide a chance:
 
 ```JSON
 "consequence_caller_name": "Consequence Caller Name Here",
