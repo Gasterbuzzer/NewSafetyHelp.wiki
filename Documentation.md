@@ -81,7 +81,6 @@ This is for main campaign consequence callers! For custom campaign, see how to a
 
 ### Day Customization
 
-
 - "custom_campaign_days_names" (Example: `["Monday", "Second Day", ..., "Last Day]`): A list of names for the different days. These get shown at the beginning of each day.
 
 - "start_year" (Example: `1997`): The year that will be displayed on the desktop date.
@@ -113,6 +112,7 @@ This is for main campaign consequence callers! For custom campaign, see how to a
 
 - "remove_default_emails" (Default: `true`): Removes all the main campaign emails from appearing in the custom campaign.
 - "disable_main_campaign_videos" (Default: `true`): Removes all main campaign videos from appearing in the custom campaign.
+- "custom_campaign_empty_main_entries_permission" (Default: `false`): Makes all main campaign entries be unlocked by default.
 
 ### Helper Options for Testing in Custom Campaign
 
