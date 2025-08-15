@@ -109,6 +109,12 @@ Per default, all emails and videos are removed, but not the entries. But if you 
 "disable_main_campaign_videos": false
 ```
 
+You can also make all default entries instead be unlocked on day 1 with the following option:
+
+```JSON
+"custom_campaign_empty_main_entries_permission": true
+```
+
 In the main campaign, if you get too many answers wrong, you get a warning call, and if you continue getting answers wrong, then you get a game over screen. \
 You may want to adjust the threshold or set how many callers must happen until a warning appears.
 
