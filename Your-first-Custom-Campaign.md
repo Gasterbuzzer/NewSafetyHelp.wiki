@@ -380,6 +380,23 @@ With this line you attach the entry to the custom campaign. Meaning that it won'
 
 A small tip for those interested: replacing an entry / monster is also possible in custom campaigns!
 
+You can use the replace feature to delete an entry from the campaign. (This means you remove only a single entry instead of multiple).
+You delete an entry with the following lines as an example:
+
+```JSON
+{
+	"monster_name": "Bees",
+	"attached_custom_campaign_name" : "Custom Campaign Name",
+
+
+	"replace_entry": true,
+	"delete_entry": true
+
+}
+```
+
+The line `"delete_entry": true` in combination with the line `"replace_entry": true` causes the entry 'Bees' (`"monster_name": "Bees"`) to be deleted from the custom campaign. Please note that the `replace_entry` flag is required if you wish to delete an entry.
+
 And that is all. Now the entry / monster will be available in the custom campaign. And last two sections will cover on how to add custom emails and videos to the custom campaign.
 
 ## Add custom emails into the campaign
