@@ -57,6 +57,7 @@ This is for main campaign consequence callers! For custom campaign, see how to a
 
 ### Advanced Values
  - "replace_entry" (Examples: `true, false`) (Default: `false`): Replace an entry / monster instead of adding it. (Also works in custom campaigns)
+ - "delete_entry" (Examples: `true, false`) (Default: `false`): Deletes an entry from a custom campaign. (Requires "replace_entry" to be set to `true`)
 
 # Custom Campaign Values
 
