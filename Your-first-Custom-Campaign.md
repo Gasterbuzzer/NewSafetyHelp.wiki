@@ -391,7 +391,6 @@ You delete an entry with the following lines as an example:
 
 	"replace_entry": true,
 	"delete_entry": true
-
 }
 ```
 
