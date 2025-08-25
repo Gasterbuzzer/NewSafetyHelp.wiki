@@ -15,13 +15,13 @@ A simple custom campaign should look like this (Don't forget syntax containg: br
 
 ```JSON
 {
-	"custom_campaign_name": "Custom Campaign Name",
+        "custom_campaign_name": "Custom Campaign Name",
 
         "custom_campaign_desktop_name": "Campaign Desktop Name",
 
         "custom_campaign_icon_image_name": "campaign_desktop_icon.png",
 
-	"custom_campaign_days": 5
+        "custom_campaign_days": 5
 }
 ```
 
