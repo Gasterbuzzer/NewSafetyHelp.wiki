@@ -114,6 +114,11 @@ This is for main campaign consequence callers! For custom campaign, see how to a
 - "remove_default_emails" (Default: `true`): Removes all the main campaign emails from appearing in the custom campaign.
 - "disable_main_campaign_videos" (Default: `true`): Removes all main campaign videos from appearing in the custom campaign.
 - "custom_campaign_empty_main_entries_permission" (Default: `false`): Makes all main campaign entries be unlocked by default.
+- "custom_campaign_show_new_tag_for_main_entries" (Default `false`): If to show the 'NEW' tag on entries from the main game when making the entries unlocked by default.
+
+### Music in custom campaigns
+
+- "always_randomize_music" (Default `true`): If to always use random music in custom campaigns. If disabled, it will use the main game's logic for choosing the music for a specific day.
 
 ### Helper Options for Testing in Custom Campaign
 
