@@ -478,6 +478,23 @@ After creating a video, it should appear on the desktop like so:
 
 And that should cover on how to add a custom videos to the custom campaign.
 
+## Add custom music to your campaign
+
+Adding custom music is done the same way as the previous sections:
+
+```JSON
+{
+	"custom_campaign_attached": "Custom Campaign Name",
+	"music_audio_clip_name": "MusicClip1.wav",
+	
+	"unlock_day": 0
+}
+```
+
+The first 2 lines should be easy to understand. The first line provides the custom campaign to be attached to, and the second line provides the audio clip to be heard.
+
+The third line is a bit more complicated but similarly known. It sets when the music is allowed to play. By default any music is allowed to play from the first day. If you increase the unlock days to any higher day, it will only play starting from that day, not any time before.
+
 ## Advanced Settings
 
 This small section is meant for more complicated features that may not be needed. So you can skip this section and not miss anything major.
