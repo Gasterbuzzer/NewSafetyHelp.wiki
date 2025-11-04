@@ -478,6 +478,28 @@ After creating a video, it should appear on the desktop like so:
 
 And that should cover on how to add a custom videos to the custom campaign.
 
+## Advanced Settings
+
+This small section is meant for more complicated features that may not be needed. So you can skip this section and not miss anything major.
+
+Testing can be the most exhausting point of it all, so having to sit through the starting computer screen can take up much of your time.
+You can actually skip the initial cutscene entirely. This option is a bit different, however and as such may be a bit more difficult to find.
+
+If you navigate from your games folder to _UserData_, you should be able to see a file named _MelonPreferences.cfg_:
+
+<img width="687" height="131" alt="image" src="https://github.com/user-attachments/assets/188654db-e070-421e-97a8-b0d28a74a307" />
+
+Inside this file, you should be able to find the line: 
+
+```JSON
+[MainModSettings]
+SkipComputerScene = false
+```
+
+Here simply change the `false` to `true` and now you won't have to watch the initial scene every time.
+
+## Final words
+
 And that is also everything there is for now! Let's hope you found it at least a bit useful and could learn how to create your own custom campaign. \
 If you want every option displayed in a cleaner matter, you can check the [documentation](Documentation) for a list of all used and available features. \
 In any case, if you want a feature that isn't added yet, don't be afraid to ask! This isn't all there will be. \
