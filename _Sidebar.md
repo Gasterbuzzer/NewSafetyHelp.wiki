@@ -15,6 +15,8 @@
   * [Adding custom entries](Your-first-Custom-Campaign#add-your-custom-monsters-into-the-campaign)
   * [Adding custom emails](Your-first-Custom-Campaign#add-custom-emails-into-the-campaign)
   * [Adding custom videos](Your-first-Custom-Campaign#add-custom-videos-into-the-campaign)
+  * [Adding custom music](Your-first-Custom-Campaign#add-custom-videos-into-the-campaign)
+  * [Advanced Settings](Your-first-Custom-Campaign#add-custom-videos-into-the-campaign)
 * [Documentation](Documentation)
   * [Custom Entry](Documentation#custom-entry-values)
   * [Custom Campaign](Documentation#custom-campaign-values)
