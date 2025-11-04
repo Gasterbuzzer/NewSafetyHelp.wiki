@@ -491,7 +491,7 @@ If you navigate from your games folder to _UserData_, you should be able to see 
 
 Inside this file, you should be able to find the line: 
 
-```JSON
+```CFG
 [MainModSettings]
 SkipComputerScene = false
 ```
