@@ -95,6 +95,14 @@ This could mean that you may be missing a caller after the current one. Just mak
 
 If everything worked fine (no red errors) but it isn't working. Then don't hesitate to ask others or even me for help.
 
+I know there are a lot of new things to learn. Don't worry, take your time. You don't need to know everything now, so feel free to try out and only return once you have some questions.
+
+Later you might find testing 80 different callers in your custom campaign a bit exhausting, especially if you don't remember all the answers. You can use the following option to make all your answers correct, even if you provided the wrong answer (Just don't forget to disable it for others later!):
+
+```JSON
+"skip_callers_correctly": true
+```
+
 ## Custom Campaign Basic Features
 
 Just as the main campaign uses existing videos, emails, and entries, we might wish to include or exclude them. \
