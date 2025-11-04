@@ -118,7 +118,7 @@ This is for main campaign consequence callers! For custom campaign, see how to a
 
 ### Music in custom campaigns
 
-- "remove_default_music" (Default `false`): If to remove the default music. This can be helpfull in adding your own music but removing the original music.
+- "remove_default_music" (Default `false`): If to remove the default music. This can be helpful in adding your own music but removing the original music.
 - "always_randomize_music" (Default `true`): If to always use random music in custom campaigns. If disabled, it will use the main game's logic for choosing the music for a specific day.
 
 ### Helper Options for Testing in Custom Campaign
@@ -204,7 +204,7 @@ This is for main campaign consequence callers! For custom campaign, see how to a
 
 - "custom_campaign_attached" (Example: `"Name of the custom campaign"`): Name of the custom campaign to be included in.
 - "music_audio_clip_name" (Example: `music.wav`): The music file name. This is what gets played.
-- "unlock_day" (Default: `0`) (Example: `1`): Music is allowed to play on any day. By providing a unlock day, this music can only play starting from that day onwards.
+- "unlock_day" (Default: `0`) (Example: `1`): Music is allowed to play on any day. By providing an unlock day, this music can only play starting from that day onwards.
 
 
 ***
