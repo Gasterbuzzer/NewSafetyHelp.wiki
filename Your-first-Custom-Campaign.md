@@ -123,6 +123,12 @@ You can also make all default entries instead be unlocked on day 1 with the foll
 "custom_campaign_empty_main_entries_permission": true
 ```
 
+And if you want to disable the default music, you can as well. Just make sure to add some later, or else you won't hear anything:
+
+```JSON
+"remove_default_music": true
+```
+
 In the main campaign, if you get too many answers wrong, you get a warning call, and if you continue getting answers wrong, then you get a game over screen. \
 You may want to adjust the threshold or set how many callers must happen until a warning appears.
 
