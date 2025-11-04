@@ -118,6 +118,7 @@ This is for main campaign consequence callers! For custom campaign, see how to a
 
 ### Music in custom campaigns
 
+- "remove_default_music" (Default `false`): If to remove the default music. This can be helpfull in adding your own music but removing the original music.
 - "always_randomize_music" (Default `true`): If to always use random music in custom campaigns. If disabled, it will use the main game's logic for choosing the music for a specific day.
 
 ### Helper Options for Testing in Custom Campaign
