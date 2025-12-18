@@ -22,7 +22,7 @@ Step inside the newly created folder and create a new text file: \
 ![NewTXT](https://github.com/user-attachments/assets/e5453d3d-df99-47b7-947d-6d4ecfaca030)
 
 If you have file extensions shown, replace the ".txt" to ".json" which is a format that NewSafetyHelp understands. A human-readable format. \
-If you cannot see the ".txt" either enable it under [Folder Options](https://support.microsoft.com/en-us/windows/file-explorer-in-windows-ef370130-1cca-9dc5-e0df-2f7416fe1cb1) (Recommended) or open the file and make sure to save it as a ".json" file by extending it to the end of the file. \
+If you cannot see the ".txt" either enable it under [Folder Options](https://support.microsoft.com/en-us/windows/common-file-name-extensions-in-windows-da4a4430-8e76-89c5-59f7-1cdbbc75cb01#id0ebf=windows_11) (Recommended) or open the file and make sure to save it as a ".json" file by extending it to the end of the file. \
 Incase its hidden for you, the image shows where you can disable hiding the file extension in Folder Options: \
 ![hiddenfolder](https://github.com/user-attachments/assets/aafef095-9bc7-413b-8045-14e6788f02f5)
 
