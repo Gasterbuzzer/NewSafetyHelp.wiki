@@ -15,7 +15,7 @@ Alternative Download Page: ﻿[MelonLoader Releases](https://github.com/LavaGang
 4. Start your game and enjoy.
 
 
-# How to install custom entries:
+# How to install custom entries and custom campaigns:
 
 1. Install the base mod "New Safety Help". Make sure you have installed and run it at least once with it installed.
 
