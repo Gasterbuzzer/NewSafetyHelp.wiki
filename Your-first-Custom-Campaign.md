@@ -503,6 +503,30 @@ The third line is a bit more complicated but similarly known. It sets when the m
 
 ## Add custom themes to your campaign
 
+One cool feature that you might want, are custom themes!
+
+Custom themes are very similar to in game themes. You can select them in the ingame settings or you can make them be the default theme for your campaign.
+
+Here is a simple theme for your custom campaign:
+
+```JSON
+{
+	"theme_custom_campaign_attached": "Quiet On Hallows Eve",
+	"theme_name": "Default Custom Campaign Theme",
+	
+	"title_bar_color": [0.5, 1, 1],
+	"menu_color": [0.325, 0.62, 0.263],
+	"main_window_color": [0.596, 0.263, 0.62],
+
+        "third_color": [0.62, 0.263, 0.263]
+}
+```
+
+The first two lines should be easy to understand, these define in which campaign to show your theme and the name of the theme.
+
+The three lines after the first two define the color and are the main part part of the theme. 
+To better understand each color, here is a small image describing each:
+
 ## Add custom modifiers to your campaign
 
 ## Advanced Settings
