@@ -511,14 +511,14 @@ Here is a simple theme for your custom campaign:
 
 ```JSON
 {
-"theme_custom_campaign_attached": "Quiet On Hallows Eve",
-"theme_name": "Default Custom Campaign Theme",
+   "theme_custom_campaign_attached": "Quiet On Hallows Eve",
+   "theme_name": "Default Custom Campaign Theme",
 	
-"title_bar_color": [0.5, 1, 1],
-"menu_color": [0.325, 0.62, 0.263],
-"main_window_color": [0.596, 0.263, 0.62],
+   "title_bar_color": [0.5, 1, 1],
+   "menu_color": [0.325, 0.62, 0.263],
+   "main_window_color": [0.596, 0.263, 0.62],
 
-"third_color": [0.62, 0.263, 0.263]
+   "third_color": [0.62, 0.263, 0.263]
 }
 ```
 
