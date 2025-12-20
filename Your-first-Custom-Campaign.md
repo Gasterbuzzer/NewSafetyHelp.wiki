@@ -503,11 +503,11 @@ The third line is a bit more complicated but similarly known. It sets when the m
 
 ## Add custom themes to your campaign
 
-One cool feature that you might want, are custom themes!
+One cool feature that you might want is custom themes!
 
-Custom themes are very similar to in game themes. You can select them in the ingame settings or you can make them be the default theme for your campaign.
+Custom themes are very similar to in-game themes. You can select them in the in-game settings, or you can make them be the default theme for your campaign.
 
-Here is a simple theme for your custom campaign, these are as all the other features contained in a separate JSON file:
+Here is a simple theme for your custom campaign. These are, as are all the other features, contained in a separate JSON file:
 
 ```JSON
 {
@@ -522,35 +522,35 @@ Here is a simple theme for your custom campaign, these are as all the other feat
 }
 ```
 
-The first two lines should be easy to understand, these define in which campaign to show your theme and the name of the theme.
+The first two lines should be easy to understand. These define in which campaign to show your theme and the name of the theme.
 
-The three lines after the first two define the color and are the main part part of the theme. 
+The three lines after the first two define the color and are the main part of the theme. 
 To better understand each color, here is a small image describing each:
 
 <img width="1870" height="1298" alt="WindowColors" src="https://github.com/user-attachments/assets/5ba6f815-9eac-477f-b7bb-8cd7d6f2b700" />
 
-Now, you might wonder what about `third_color`? I do not know. I have not found its use case. So if you find out what it does, please do write me.
+Now, you might wonder, what about `third_color`? I do not know. I have not found its use case. So if you find out what it does, please do write me.
 
-Let us continue with a few more options, that you might find interesting. One of these are "conditional themes", these themes override a certain theme but only on certain days. Might be interesting to use for maybe turning every menu option red on the last day for example. You can do so by adding these lines:
+Let us continue with a few more options that you might find interesting. One of these is "conditional themes". These themes override a certain theme, but only on certain days. For example, it might be appealing to use for turning every menu option red on the last day. You can do so by adding these lines:
 
 ```JSON
 "attached_to_theme": "Default Custom Campaign Theme",
 "unlock_day": [0, 1]
 ```
 
-The first option is to state that it should only override the theme called "Default Custom Campaign Theme". This to allow the user more freedom when chosing a theme and it not being forced upon the user. Though you may not want the user to change the theme, for that you can add the option inside your custom campaign option (Not in the theme file):
+The first option is to state that it should only override the theme called "Default Custom Campaign Theme". This is to allow the user more freedom when choosing a theme and it not being forced upon the user. Though you may not want the user to change the theme, for that you can add the option inside your custom campaign option (not in the theme file):
 
 ```JSON
 NOT DECIDED YET, COME BACK LATER!
 ```
 
-Now, if you are interested, you can also add your themes to the main campaign, please note, this will make it only appear in the main campaign!
+Now, if you are interested, you can also add your themes to the main campaign. Please note, this will make it only appear in the main campaign!
 
 ```JSON
 "theme_in_main_campaign": true
 ```
 
-That is all for custom themes, let us move to modifiers.
+That is all for custom themes. Let us move to modifiers.
 
 ## Add custom modifiers to your campaign
 
