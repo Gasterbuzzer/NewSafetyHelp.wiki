@@ -501,6 +501,10 @@ The first 2 lines should be easy to understand. The first line provides the cust
 
 The third line is a bit more complicated but similarly known. It sets when the music is allowed to play. By default any music is allowed to play from the first day. If you increase the unlock days to any higher day, it will only play starting from that day, not any time before.
 
+## Add custom themes to your campaign
+
+## Add custom modifiers to your campaign
+
 ## Advanced Settings
 
 This small section is meant for more complicated features that may not be needed. So you can skip this section and not miss anything major.
