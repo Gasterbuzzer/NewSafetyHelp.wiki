@@ -223,9 +223,20 @@ This is for main campaign consequence callers! For custom campaign, see how to a
 - "main_window_color" (Example: `[0.5, 1, 1]`): Color of the main window, usually the background of the window. It is in RGB (Red, Green, Blue) format. You can also append the A (Alpha) at the end.
 - "third_color" (Example: `[0.5, 1, 1]`): Unknown color option. I have no idea what it does, but here is the option if you figure it out. It is in RGB (Red, Green, Blue) format. You can also append the A (Alpha) at the end.
 
+### Conditional Theme
+
 - "unlock_day": (Example `[3, 4]`): If you want your theme to only appear on certain days, you can give a list of days. This requires the option below!
 - "attached_to_theme": (Example: "Default Custom Campaign Theme"): If you have a conditional theme, you must make sure it's attached to a general theme for fallback. This option lets you attach it to a named theme.
 
+# Custom Modifier Values
+
+### Main Values
+
+- "theme_custom_campaign_attached" (Example: `"Name of the custom campaign"`): Name of the custom campaign to be included in.
+
+### Conditional Modifier
+
+- "unlock_day": (Example `[3, 4]`): If you want your theme to only appear on certain days, you can give a list of days. This requires the option below!
 
 ***
 
