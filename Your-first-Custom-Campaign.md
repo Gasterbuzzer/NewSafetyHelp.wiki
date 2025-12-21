@@ -560,7 +560,16 @@ That is all for custom themes. Let us move to modifiers.
 
 ## Add custom modifiers to your campaign
 
-Modifiers allow you to modify certain aspects of the game. They can be applied globally or on certain days only. Please be aware that if you have a modifier that is active on one day, it will override any global modifiers.
+Modifiers allow you to modify certain aspects of the game. They can be applied globally or on certain days only. Please be aware that if you have a modifier that is active on one day, it will override any global modifiers. The simplest modifier you can make is:
+
+```JSON
+{
+	"modifier_custom_campaign_attached": "Campaign Name without any typos"
+}
+```
+
+Similar to the campaign options, you can provide most of these options in modifiers.
+Here are a few options. For all available options, please check the documentation.
 
 ## Advanced Settings
 
