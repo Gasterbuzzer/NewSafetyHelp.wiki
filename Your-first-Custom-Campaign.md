@@ -544,6 +544,12 @@ The first option is to state that it should only override the theme called "Defa
 "disable_theme_dropdown": true
 ```
 
+You can also set which theme is the default theme of your campaign with:
+
+```JSON
+"defaultTheme": "Default Custom Campaign Theme"
+```
+
 Now, if you are interested, you can also add your themes to the main campaign. Please note, this will make it only appear in the main campaign!
 
 ```JSON
