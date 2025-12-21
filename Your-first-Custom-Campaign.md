@@ -571,6 +571,25 @@ Modifiers allow you to modify certain aspects of the game. They can be applied g
 Similar to the campaign options, you can provide most of these options in modifiers.
 Here are a few options. For all available options, please check the documentation.
 
+```JSON
+{
+        "desktop_username_text": "Bob",
+        "desktop_logo_image_name": "test.png",
+        "desktop_background_color": [0, 0.5, 0.5],
+        "entry_browser_state": false
+}
+```
+
+The first line should already be known. It defines the username that is shown on the desktop. The second line defines the logo seen on the desktop over the background picture. The third option (NEW!) allows you to change the color of the background. The last line simply enables/disables the entry browser for that day. 
+
+Now, similar to the themes, you can set your modifiers to only appear on certain days. This can be done via:
+
+```JSON
+"unlock_day": [4, 5, 6]
+```
+
+Each day in the list means that the modifier will only work on that day. You can have multiple modifiers for each day. Just know that "general" modifiers (modifiers that don't have an unlock day provided) are overwritten by "conditional" modifiers (Modifiers that only appear on certain days). Overlapping modifiers are handled by the first that comes, so avoid any conflicts if possible.
+
 ## Advanced Settings
 
 This small section is meant for more complicated features that may not be needed. So you can skip this section and not miss anything major.
