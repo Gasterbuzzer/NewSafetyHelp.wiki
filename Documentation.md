@@ -234,23 +234,23 @@ This is for main campaign consequence callers! For custom campaign, see how to a
 
 - "modifier_custom_campaign_attached" (Example: `Name of the custom campaign`): Name of the custom campaign to be included in.
 
-### Values to modify
+### Values to modify (More options to be added soon!)
 
 - "desktop_username_text" (Example: `Bob`): Username shown on the desktop.
 - "rename_main_game_desktop_icon" (Example: `New main game desktop icon name`): The name of the game's icon on the desktop.
 - "main_game_desktop_icon_path" (Example: `cat.png`): Icon of the game on the desktop.
 - "desktop_backgrounds" (Example: `["cat.png", "dog.png"]`): Different desktop backgrounds. Will attempt to show the backgrounds in the same order as the unlock day if provided. If not, it will attempt to show it following the list.
-- "game_finished_desktop_background" (Example: `cat.png`): Image shown when the playe has beaten the game.
-- "disable_green_color_on_desktop" (Default: `false`): If to disable the green tint on the desktop background.
+- "game_finished_desktop_background" (Example: `cat.png`): Image shown when the player has beaten the game.
+- "disable_green_color_on_desktop" (Default: `false`): If you want to disable the green tint on the desktop background.
 - "desktop_background_color" (Example: `[0, 0.5, 0.5]`): A new option that allows setting the background tint to another color instead. It is in RGB (Red, Green, Blue) format. You can also append the A (Alpha) at the end.
 - "disable_desktop_logo"  (Default: `false`): If to disable the logo that hovers above the desktop background.
-- "desktop_logo_image_name"  (Example: `cat.png`): If to change the logo, that hovers above the desktop background, to a different image.
+- "desktop_logo_image_name"  (Example: `cat.png`): If you want to change the logo that hovers above the desktop background to a different image.
 - "desktop_logo_transparency" (Example: `0.2627`): Option to change the transparency of the logo. Note: This can also be done by setting the color.
-- "campaign_day_names"  (Example: `["First Day", "Second Day", "Funny name"]`): List of different name days that get shown at the beginning of a work day.
-- "entry_browser_state"  (Example: `false`): If to enable or disable the entry browser. Please note, setting it to false, will hide the icon on the desktop. This option is different from the custom campaign one.
-- "scorecard_state"  (Example: `true`): If to enable or disable scorecard. Please note, setting it to false, will hide the icon on the desktop. This option is different from the custom campaign one.
-- "artbook_state"  (Example: `false`): If to enable or disable artbook. Please note, setting it to false, will hide the icon on the desktop. This option is different from the custom campaign one.
-- "arcade_state"  (Example: `true`): If to enable or disable arcade. Please note, setting it to false, will hide the icon on the desktop. This option is different from the custom campaign one.
+- "campaign_day_names"  (Example: `["First Day", "Second Day", "Funny name"]`): List of different name days that get shown at the beginning of a workday.
+- "entry_browser_state"  (Example: `false`): If to enable or disable the entry browser. Please note, setting it to false will hide the icon on the desktop. This option is different from the custom campaign one.
+- "scorecard_state"  (Example: `true`): If to enable or disable scorecard. Please note, setting it to false will hide the icon on the desktop. This option is different from the custom campaign one.
+- "artbook_state"  (Example: `false`): If to enable or disable artbook. Please note, setting it to false will hide the icon on the desktop. This option is different from the custom campaign one.
+- "arcade_state"  (Example: `true`): If to enable or disable arcade. Please note, setting it to false will hide the icon on the desktop. This option is different from the custom campaign one.
 
 ### Conditional Modifier
 
