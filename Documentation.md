@@ -232,11 +232,15 @@ This is for main campaign consequence callers! For custom campaign, see how to a
 
 ### Main Values
 
-- "theme_custom_campaign_attached" (Example: `"Name of the custom campaign"`): Name of the custom campaign to be included in.
+- "modifier_custom_campaign_attached" (Example: `Name of the custom campaign`): Name of the custom campaign to be included in.
+
+### Values to modify
+
+- "desktop_username_text" (Example: `Name of the custom campaign`): Username shown on the desktop.
 
 ### Conditional Modifier
 
-- "unlock_day": (Example `[3, 4]`): If you want your theme to only appear on certain days, you can give a list of days. This requires the option below!
+- "unlock_day": (Example `[3, 4]`): If you want your modifier to only appear on certain days, you can give a list of days.
 
 ***
 
