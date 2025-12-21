@@ -541,7 +541,7 @@ Let us continue with a few more options that you might find interesting. One of 
 The first option is to state that it should only override the theme called "Default Custom Campaign Theme". This is to allow the user more freedom when choosing a theme and it not being forced upon the user. Though you may not want the user to change the theme, for that you can add the option inside your custom campaign option (not in the theme file):
 
 ```JSON
-NOT DECIDED YET, COME BACK LATER!
+"disable_theme_dropdown": true
 ```
 
 Now, if you are interested, you can also add your themes to the main campaign. Please note, this will make it only appear in the main campaign!
