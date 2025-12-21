@@ -516,7 +516,7 @@ Here is a simple theme for your custom campaign. These are, as are all the other
 	
    "title_bar_color": [0.5, 1, 1],
    "menu_color": [0.325, 0.62, 0.263],
-   "main_window_color": [0.596, 0.263, 0.62],
+   "main_window_color": [0.596, 0.263, 0.62, 0.5],
 
    "third_color": [0.62, 0.263, 0.263]
 }
@@ -524,7 +524,8 @@ Here is a simple theme for your custom campaign. These are, as are all the other
 
 The first two lines should be easy to understand. These define in which campaign to show your theme and the name of the theme.
 
-The three lines after the first two define the color and are the main part of the theme. 
+The three lines after the first two define the color and are the main part of the theme. Each element in the list (for example, `[0.325, 0.62, 0.263]`) represents one color. We use the format RGBA (Red, Green, Blue, Alpha). You can find many color pickers online to describe the color you want. The alpha value defines the transparency of the color. You don't need to provide the alpha value, but you can if you wish to use it.
+
 To better understand each color, here is a small image describing each:
 
 <img width="1870" height="1298" alt="WindowColors" src="https://github.com/user-attachments/assets/5ba6f815-9eac-477f-b7bb-8cd7d6f2b700" />
