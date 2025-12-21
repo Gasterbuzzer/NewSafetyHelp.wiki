@@ -246,6 +246,11 @@ This is for main campaign consequence callers! For custom campaign, see how to a
 - "disable_desktop_logo"  (Default: `false`): If to disable the logo that hovers above the desktop background.
 - "desktop_logo_image_name"  (Example: `cat.png`): If to change the logo, that hovers above the desktop background, to a different image.
 - "desktop_logo_transparency" (Example: `0.2627`): Option to change the transparency of the logo. Note: This can also be done by setting the color.
+- "campaign_day_names"  (Example: `["First Day", "Second Day", "Funny name"]`): List of different name days that get shown at the beginning of a work day.
+- "entry_browser_state"  (Example: `false`): If to enable or disable the entry browser. Please note, setting it to false, will hide the icon on the desktop. This option is different from the custom campaign one.
+- "scorecard_state"  (Example: `true`): If to enable or disable scorecard. Please note, setting it to false, will hide the icon on the desktop. This option is different from the custom campaign one.
+- "artbook_state"  (Example: `false`): If to enable or disable artbook. Please note, setting it to false, will hide the icon on the desktop. This option is different from the custom campaign one.
+- "arcade_state"  (Example: `true`): If to enable or disable arcade. Please note, setting it to false, will hide the icon on the desktop. This option is different from the custom campaign one.
 
 ### Conditional Modifier
 
