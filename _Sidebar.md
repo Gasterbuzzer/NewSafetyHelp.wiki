@@ -26,3 +26,4 @@
   * [Custom Email](Documentation#custom-email-values)
   * [Custom Video](Documentation#custom-video-values)
   * [Custom Music](Documentation#custom-music-values)
+  * [Custom Themes](Documentation#custom-theme-values)
