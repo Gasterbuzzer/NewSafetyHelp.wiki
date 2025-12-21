@@ -135,7 +135,7 @@ This is for main campaign consequence callers! For custom campaign, see how to a
 ### Themes and Modifiers in Custom Campaign
 
 - "disable_theme_dropdown" (Default: `false`): If to prohibit the user from changing the theme option.
-- "defaultTheme" (Example: ''): The default theme to apply automatically for the custom campaign. If this fails, try resetting the custom campaign or select it yourself manually in the settings menu.
+- "defaultTheme" (Example: `Name of the theme to be applied`): The default theme to apply automatically for the custom campaign. If this fails, try resetting the custom campaign or select it yourself manually in the settings menu.
 
 # Custom Caller in custom campaign
 
