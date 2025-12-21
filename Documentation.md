@@ -132,6 +132,11 @@ This is for main campaign consequence callers! For custom campaign, see how to a
 
 - "skip_callers_correctly" (Example: `true`) (Default: `false`): Makes all callers always be correct, even if the answer provided was wrong.
 
+### Themes and Modifiers in Custom Campaign
+
+- "disable_theme_dropdown" (Default: `false`): If to prohibit the user from changing the theme option.
+- "defaultTheme" (Example: ''): The default theme to apply automatically for the custom campaign. If this fails, try resetting the custom campaign or select it yourself manually in the settings menu.
+
 # Custom Caller in custom campaign
 
 ### Main Values
