@@ -236,7 +236,16 @@ This is for main campaign consequence callers! For custom campaign, see how to a
 
 ### Values to modify
 
-- "desktop_username_text" (Example: `Name of the custom campaign`): Username shown on the desktop.
+- "desktop_username_text" (Example: `Bob`): Username shown on the desktop.
+- "rename_main_game_desktop_icon" (Example: `New main game desktop icon name`): The name of the game's icon on the desktop.
+- "main_game_desktop_icon_path" (Example: `cat.png`): Icon of the game on the desktop.
+- "desktop_backgrounds" (Example: `["cat.png", "dog.png"]`): Different desktop backgrounds. Will attempt to show the backgrounds in the same order as the unlock day if provided. If not, it will attempt to show it following the list.
+- "game_finished_desktop_background" (Example: `cat.png`): Image shown when the playe has beaten the game.
+- "disable_green_color_on_desktop" (Default: `false`): If to disable the green tint on the desktop background.
+- "desktop_background_color" (Example: `[0, 0.5, 0.5]`): A new option that allows setting the background tint to another color instead. It is in RGB (Red, Green, Blue) format. You can also append the A (Alpha) at the end.
+- "disable_desktop_logo"  (Default: `false`): If to disable the logo that hovers above the desktop background.
+- "desktop_logo_image_name"  (Example: `cat.png`): If to change the logo, that hovers above the desktop background, to a different image.
+- "desktop_logo_transparency" (Example: `0.2627`): Option to change the transparency of the logo. Note: This can also be done by setting the color.
 
 ### Conditional Modifier
 
