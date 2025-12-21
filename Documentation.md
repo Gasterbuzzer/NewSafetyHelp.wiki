@@ -206,7 +206,7 @@ This is for main campaign consequence callers! For custom campaign, see how to a
 - "music_audio_clip_name" (Example: `music.wav`): The music file name. This is what gets played.
 - "unlock_day" (Default: `0`) (Example: `1`): Music is allowed to play on any day. By providing an unlock day, this music can only play starting from that day onwards.
 
-# Custom Themes Values
+# Custom Theme Values
 
 ### Main Values
 
