@@ -569,7 +569,7 @@ Modifiers allow you to modify certain aspects of the game. They can be applied g
 ```
 
 Similar to the campaign options, you can provide most of these options in modifiers.
-Here are a few options. For all available options, please check the documentation.
+Here are a few options. For all available options, please check the [documentation](https://github.com/Gasterbuzzer/NewSafetyHelp/wiki/Documentation).
 
 ```JSON
 {
