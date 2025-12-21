@@ -554,6 +554,8 @@ That is all for custom themes. Let us move to modifiers.
 
 ## Add custom modifiers to your campaign
 
+Modifiers allow you to modify certain aspects of the game. They can be applied globally or on certain days only. Please be aware that if you have a modifier that is active on one day, it will override any global modifiers.
+
 ## Advanced Settings
 
 This small section is meant for more complicated features that may not be needed. So you can skip this section and not miss anything major.
