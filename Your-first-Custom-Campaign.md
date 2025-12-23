@@ -518,14 +518,14 @@ Here is a simple theme for your custom campaign. These are, as are all the other
    "menu_color": [0.325, 0.62, 0.263],
    "main_window_color": [0.596, 0.263, 0.62, 0.5],
 
-   "entryFontColor": [0.62, 0.263, 0.263]
+   "entry_font_color": [0.62, 0.263, 0.263]
 }
 ```
 
 The first two lines should be easy to understand. These define in which campaign to show your theme and the name of the theme.
 
 The three lines after the first two define the color and are the main part of the theme. Each element in the list (for example, `[0.325, 0.62, 0.263]`) represents one color. We use the format RGBA (Red, Green, Blue, Alpha). You can find many color pickers online to describe the color you want. The alpha value defines the transparency of the color. You don't need to provide the alpha value, but you can if you wish to use it.
-The last color (entryFontColor) defines the color of the font for entries. This can be helpful so that you can read it better.
+The last color (`entry_font_color`) defines the color of the font for entries. This can be helpful so that you can read it better.
 
 To better understand each color, here is a small image describing each:
 
