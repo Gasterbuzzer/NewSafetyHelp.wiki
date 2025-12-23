@@ -219,9 +219,9 @@ This is for main campaign consequence callers! For custom campaign, see how to a
 - "theme_name" (Example: `Coolest Theme ever`): The name of the theme. Required for conditional themes.
 - "theme_in_main_campaign" (Default: `false`) (Example: `true`): If the theme should be in the **main campaign** only.
 - "title_bar_color" (Example: `[0.5, 1, 1]`): Color of the title bar. It is in RGB (Red, Green, Blue) format. You can also append the A (Alpha) at the end.
-- "menu_color" (Example: `[0.5, 1, 1]`): Color of the different menu options, such as buttons and text fields. It is in RGB (Red, Green, Blue) format. You can also append the A (Alpha) at the end.
-- "main_window_color" (Example: `[0.5, 1, 1]`): Color of the main window, usually the background of the window. It is in RGB (Red, Green, Blue) format. You can also append the A (Alpha) at the end.
-- "entry_font_color" (Example: `[0.5, 1, 1]`): Color for the entry text. This is the color of the text that you see when you see the entry list. It is in RGB (Red, Green, Blue) format. You can also append the A (Alpha) at the end.
+- "menu_color" (Example: `[0.5, 1, 1]`): Color of the different menu options, such as buttons and text fields. It is in RGB (Red, Green, Blue) format. You can also append the A (Alpha) at the end. (These can either be in 0-1 format (1 = 100% and 0 = 0%). Or they can be in 0-255 format (255 = 100% and 0 = 0%))
+- "main_window_color" (Example: `[255, 0, 125]`): Color of the main window, usually the background of the window. It is in RGB (Red, Green, Blue) format. You can also append the A (Alpha) at the end. (These can either be in 0-1 format (1 = 100% and 0 = 0%). Or they can be in 0-255 format (255 = 100% and 0 = 0%))
+- "entry_font_color" (Example: `[0.5, 1, 1]`): Color for the entry text. This is the color of the text that you see when you see the entry list. It is in RGB (Red, Green, Blue) format. You can also append the A (Alpha) at the end. (These can either be in 0-1 format (1 = 100% and 0 = 0%). Or they can be in 0-255 format (255 = 100% and 0 = 0%))
 
 ### Conditional Theme
 
