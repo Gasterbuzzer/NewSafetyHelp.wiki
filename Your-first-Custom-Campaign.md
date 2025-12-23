@@ -518,19 +518,18 @@ Here is a simple theme for your custom campaign. These are, as are all the other
    "menu_color": [0.325, 0.62, 0.263],
    "main_window_color": [0.596, 0.263, 0.62, 0.5],
 
-   "third_color": [0.62, 0.263, 0.263]
+   "entryFontColor": [0.62, 0.263, 0.263]
 }
 ```
 
 The first two lines should be easy to understand. These define in which campaign to show your theme and the name of the theme.
 
 The three lines after the first two define the color and are the main part of the theme. Each element in the list (for example, `[0.325, 0.62, 0.263]`) represents one color. We use the format RGBA (Red, Green, Blue, Alpha). You can find many color pickers online to describe the color you want. The alpha value defines the transparency of the color. You don't need to provide the alpha value, but you can if you wish to use it.
+The last color (entryFontColor) defines the color of the font for entries. This can be helpful so that you can read it better.
 
 To better understand each color, here is a small image describing each:
 
 <img width="1870" height="1298" alt="WindowColors" src="https://github.com/user-attachments/assets/5ba6f815-9eac-477f-b7bb-8cd7d6f2b700" />
-
-Now, you might wonder, what about `third_color`? I do not know. I have not found its use case. So if you find out what it does, please do write me.
 
 Let us continue with a few more options that you might find interesting. One of these is "conditional themes". These themes override a certain theme, but only on certain days. For example, it might be appealing to use for turning every menu option red on the last day. You can do so by adding these lines:
 
