@@ -590,6 +590,8 @@ Now, similar to the themes, you can set your modifiers to only appear on certain
 
 Each day in the list means that the modifier will only work on that day. You can have multiple modifiers for each day. Just know that "general" modifiers (modifiers that don't have an unlock day provided) are overwritten by "conditional" modifiers (Modifiers that only appear on certain days). Overlapping modifiers are handled by the first that comes, so avoid any conflicts if possible.
 
+Also be aware, I have not listed all options here, but if you go over to the list (next page), you will see that there are many options that you may be interested in.
+
 ## Advanced Settings
 
 This small section is meant for more complicated features that may not be needed. So you can skip this section and not miss anything major.
