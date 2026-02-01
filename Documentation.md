@@ -256,6 +256,20 @@ This is for main campaign consequence callers! For custom campaign, see how to a
 
 - "unlock_day": (Example `[3, 4]`): If you want your modifier to only appear on certain days, you can give a list of days.
 
+# Custom Ringtone Values
+
+### Main Values
+
+- "ringtone_audio_clip_name" (Example: `"evilRingtone.mp3"`): Audio file name of the ringtone to be played.
+- "custom_campaign_attached" (Example: `"Name of the custom campaign"`): Name of the custom campaign to be included in.
+- "unlock_day" (Example: `1`): When this ringtone gets unlocked. Please note it will play only on this day. If you don't want this, use the below option.
+- "only_play_on_unlock_day" (Default: `true`): If the ringtone is only supposed to play on the unlock day. If you want the ringtone to be for every day, either set the unlock day to 0 or set this value to false.
+
+### Extra Options
+
+- "is_glitched_version" (Default: `false`): If you wish to replace the glitched phone call ringtone.
+- "is_append_ringtone" (Default: `false`): If you wish this ringtone to instead be added as a possible candidate. Meaning it will be randomly chosen from all ringtones that have been set to "append".
+
 ***
 
 That covers all the JSON values. If you have any questions or something is unclear, do not be afraid to ask!
