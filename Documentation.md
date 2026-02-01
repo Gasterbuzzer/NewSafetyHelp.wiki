@@ -116,10 +116,11 @@ This is for main campaign consequence callers! For custom campaign, see how to a
 - "custom_campaign_empty_main_entries_permission" (Default: `false`): Makes all main campaign entries be unlocked by default.
 - "custom_campaign_show_new_tag_for_main_entries" (Default `false`): If to show the 'NEW' tag on entries from the main game when making the entries unlocked by default.
 
-### Music in custom campaigns
+### Music and Ringtone in custom campaigns
 
 - "remove_default_music" (Default `false`): If to remove the default music. This can be helpful in adding your own music but removing the original music.
 - "always_randomize_music" (Default `true`): If to always use random music in custom campaigns. If disabled, it will use the main game's logic for choosing the music for a specific day.
+- "do_not_account_default_ringtone" (Default `true`): If we have ringtones set to append (explanation in the ringtone section), it will per default not choose the default ringtone. But if set to false, it will also append the default ringtone.
 
 ### Helper Options for Testing in Custom Campaign
 
