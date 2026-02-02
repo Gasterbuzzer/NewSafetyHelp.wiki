@@ -28,5 +28,5 @@
   * [Custom Video](Documentation#custom-video-values)
   * [Custom Music](Documentation#custom-music-values)
   * [Custom Themes](Documentation#custom-theme-values)
-  * [Custom Modifier](Documentation#custom-modifier-values)
   * [Custom Ringtone](Documentation#custom-ringtone-values)
+  * [Custom Modifier](Documentation#custom-modifier-values)
