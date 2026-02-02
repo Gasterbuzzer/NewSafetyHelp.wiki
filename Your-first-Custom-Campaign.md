@@ -501,6 +501,45 @@ The first 2 lines should be easy to understand. The first line provides the cust
 
 The third line is a bit more complicated but similarly known. It sets when the music is allowed to play. By default any music is allowed to play from the first day. If you increase the unlock days to any higher day, it will only play starting from that day, not any time before.
 
+## Add custom ringtones to your campaign
+
+Adding ringtones is also quite simple. For a simple ringtone you can use the following basic structure:
+
+```JSON
+{
+	"custom_campaign_attached": "TESHSH",
+
+	"ringtone_audio_clip_name": "testRingtone.mp3",
+
+	"unlock_day": 0
+}
+```
+The first line defines the custom campaign this ringtone belongs to. The second line provides the audio clip to be played, and the last line defines when this ringtone is unlocked. Please note, if the unlock day is `0` then it will appear on every day. If it is set to any other number than 0, it will play only on the provided day. You can change that behavior with:
+
+```JSON
+	"only_play_on_unlock_day": false
+```
+
+If set to false, it will make sure the ringtone plays beginning from that day onward and not just that single day.
+
+If you wish to have a random ringtone for each day, you can also set the ringtone to be appended instead:
+
+```JSON
+	"is_append_ringtone": true
+```
+
+This will add the ringtone into a list, where one ringtone is picked randomly at the beginning of the day. If you also wish to have the default ringtone be able to appear, you can set the following option in your custom campaign JSON:
+
+```JSON
+	"do_not_account_default_ringtone": false
+```
+
+If you also wish to replace the "Network Down" ringtone, you can simply use the following option to replace the warped ringtone:
+
+```JSON
+	"is_glitched_version": true
+```
+
 ## Add custom themes to your campaign
 
 One cool feature that you might want is custom themes!
