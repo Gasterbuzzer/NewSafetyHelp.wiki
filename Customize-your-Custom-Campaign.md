@@ -354,6 +354,64 @@ Please note, this will make it only appear in the main campaign!
 
 That is all for custom themes. Let us move to modifiers.
 
+## Accuracy Caller
+
+An accuracy caller is a caller that is only allowed to call if they pass certain accuracies.
+To make a caller an accuracy caller, you can use the following option:
+
+```JSON
+"is_accuracy_caller": true
+```
+
+After you have done so, you can now also provide your criteria. 
+Please note, you can choose between having one or multiple criteria. For a single criterion, here is a simple check:
+
+```JSON
+"accuracy_required": 0.3,
+"use_total_accuracy": false,
+"accuracy_check_type": "geq"
+```
+
+The first line defines what accuracy we check against. In this case, `0.3` refers to 30%. \
+The second line defines if we wish to use the accuracy of the current day 
+or if we wish to consider the total accuracy of the entire campaign.
+The third and most important line defines what type of check we wish to perform. \
+The following types of checks exist:
+
+- `eq` : (Equal) The current accuracy must be equal to the provided (required) accuracy.
+- `neq` : (Not equal) The current accuracy must not be equal to the provided accuracy.
+- `geq` : (Greater than or equal) The current accuracy must be greater than or equal to the provided accuracy.
+- `leq` : (Less than or equal) The current accuracy must be less than or equal to the provided accuracy.
+- `none` : (None) A placeholder check. This check ignores the required accuracy. Used for testing.
+
+It is also possible to have multiple checks. For this, you can simply provide them in a list manner:
+
+```JSON
+"accuracy_required": [0.3, 0.1, 0.9, 0.8],
+"use_total_accuracy": true,
+"accuracy_check_type": ["geq", "neq", "eq", "eq"]
+```
+
+In the above case, we have 4 different checks. The first check will check for greater than or equal to 30%. \
+The second check will also check if the current accuracy is not equal to 10%. And so on.
+
+Each check must be true for the caller to appear. If any of them fail, the caller will call.
+
+As you might have noticed, the total accuracy only provided a single `true`. \
+If you wish for each single check to have a different accuracy check,
+you can also provide them in a list manner, like so:
+
+```JSON
+"accuracy_required": [0.3, 0.1, 0.9, 0.8],
+"use_total_accuracy": [true, false, true],
+"accuracy_check_type": ["geq", "neq", "eq", "eq"]
+```
+
+Please note, the total accuracy is optional. You don't have to provide the total accuracy for all 4. \
+In the above case, we only provide 3. The 4th check will use the default value (`false`).
+
+That covers accuracy callers.
+
 ## Add custom modifiers to your campaign
 
 Modifiers allow you to modify certain aspects of the game. They can be applied globally or on certain days only.
