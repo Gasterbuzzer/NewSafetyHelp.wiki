@@ -169,6 +169,12 @@ This is for main campaign consequence callers! For custom campaign, see how to a
 - "is_gameover_caller" (Default: `false`): If this caller should replace the default game over caller.
 - "gameover_caller_day" (Example: `1`): Similar to how warning caller day is provided. If the game over should happen on a specific day (except the first day), this caller will appear for the provided day. If you do not provide this option, then this caller will appear for each day except if it already has a game over for that day.
 
+### Accuracy Caller
+- "is_accuracy_caller" (Default: `false`): If this caller is an accuracy caller.
+- "accuracy_required" (Example: `0.2` or `[0.2, 0.5, 0.1]`): The accuracy or multiple accuracies required for this caller to be shown.
+- "use_total_accuracy" (Example: `false` or `[true, false, true]`): If to check with the total accuracy (true) or if to check with the day's accuracy (false). If multiple checks exist, you can also check for a different accuracy. Only use a list if each check requires a different accuracy type. If not, you can provide a single one, and it will apply for all.
+- "accuracy_check_type" (Example: `"eq"` or `["geq", "leq"]`): Defines what type of check should be performed. There are the following options: "eq" or "equal", which means that it must be exactly equal to the required accuracy. "geq" or "greaterorequal", which checks if the current accuracy is greater than or equal to the required accuracy. "leq" or "lessorequal", which checks if the current accuracy is less than or equal to the required accuracy. "neq" or "notequal", which checks if the current accuracy is not equal to the required accuracy. And there is "none", which means that no check is required and that it will always work. Use this as a placeholder when you are not sure yet.
+
 ### Advanced
 
 - "include_in_main_campaign" (Default: `false`): If it is part of the main campaign. Cannot be in a custom campaign if set to `true`.
