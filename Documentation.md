@@ -310,7 +310,13 @@ If multiple checks exist, you can also check for a different accuracy.
 Only use a list if each check requires a different accuracy type. 
 If not, you can provide a single one, and it will apply for all.
 
-- "accuracy_check_type" (Example: `"eq"` or `["geq", "leq"]`): Defines what type of check should be performed. There are the following options: `eq` or `equal`, which means that it must be exactly equal to the required accuracy. `geq` or `greaterorequal`, which checks if the current accuracy is greater than or equal to the required accuracy. `leq` or `lessorequal`, which checks if the current accuracy is less than or equal to the required accuracy. `neq` or `notequal`, which checks if the current accuracy is not equal to the required accuracy. And there is `none`, which means that no check is required and that it will always work. Use this as a placeholder when you are not sure yet.
+- "accuracy_check_type" (Example: `"eq"` or `["geq", "leq"]`): Defines what type of check should be performed.
+There are the following options: `eq` or `equal`, which means that it must be exactly equal to the required accuracy.
+`geq` or `greaterorequal`, which checks if the current accuracy is greater than or equal to the required accuracy.
+`leq` or `lessorequal`, which checks if the current accuracy is less than or equal to the required accuracy.
+`neq` or `notequal`, which checks if the current accuracy is not equal to the required accuracy. 
+And there is `none`, which means that no check is required and that it will always work.
+Use this as a placeholder when you are not sure yet.
 
 ### Advanced
 
@@ -503,7 +509,8 @@ Changes the scorecard program icon to the provided valid image.
 
 ### Conditional Modifier
 
-- "unlock_day": (Example `[3, 4]`): If you want your modifier to only appear on certain days, you can give a list of days.
+- "unlock_day": (Example `[3, 4]`): 
+If you want your modifier to only appear on certain days, you can give a list of days.
 
 ***
 

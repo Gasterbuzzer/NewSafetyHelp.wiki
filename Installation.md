@@ -24,7 +24,8 @@ You can find your games Mod folder by pressing the folder icon, MelonLoader.
 2. Download the ZIP file for the entry.
 
 3. Open up the UserData folder inside the game's directory 
-(This can be found by pressing the folder symbol while having Home Safety Hotline selected in your MelonLoader installer.
+(
+This can be found by pressing the folder symbol while having Home Safety Hotline selected in your MelonLoader installer.
 Or: Right mouse click the game in Steam with → Manage → Browse Local Files)
 
 4. There open up the NewSafetyHelp folder, here you can unzip the ZIP file.

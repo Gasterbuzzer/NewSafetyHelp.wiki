@@ -108,7 +108,8 @@ We can also provide an image and an audio clip for our entry:
 "monster_audio_clip_name": "monster_audio_clip.mp3"
 ```
 
-For these to work, the file names must also be included in the same folder ass the JSON file (Must be in the same folder): \
+For these to work,
+the file names must also be included in the same folder ass the JSON file (Must be in the same folder): \
 ![image](https://github.com/user-attachments/assets/5ec3b324-e4dc-43e8-bc27-99c9ac1d8563)
 
 In the JSON file, the name of the file with its extension must be provided. 

@@ -3,7 +3,8 @@
 This following section will cover all the basics on how to create a custom campaign for **NewSafetyHelp**.\
 Please be aware that this will require some [basic entry creation](Your-first-Entry) knowledge. \
 I will be skipping the syntax and [installation](Installation) on this page. \
-This section will not cover creating custom entries / monsters, but will tell you how to attach it to a custom campaign. \
+This section will not cover creating custom entries / monsters,
+but will tell you how to attach it to a custom campaign. \
 So, if you haven't made your first entry yet, be sure to check it out first. 
 
 ## Creating the custom campaign
@@ -35,7 +36,8 @@ The above JSON file defines the minimum to create a custom campaign. The first l
 
 Is the internal name of the campaign. 
 It is best to not reuse the same internal name as others, as this could lead to mix-ups.
-This is also the name that entries, videos, emails, and callers will need to be associated with the correct custom campaign.
+This is also the name that entries, videos, emails,
+and callers will need to be associated with the correct custom campaign.
 
 The line:
 
@@ -63,11 +65,12 @@ it will not be able to save your custom campaign progress.
 
 If everything worked correctly, then you should be able to see this when you go to the desktop screen:
 
-<img width="271" height="229" alt="image" src="https://github.com/user-attachments/assets/4b7eccc4-c965-45ee-9e7c-61514b48c8c9" />
+<img width="271" height="229" alt="image" src="https://github.com/user-attachments/assets/4b7eccc4-c965-45ee-9e7c-61514b48c8c9"/>
 
 ## Testing and Debugging
 
-Before learning how to add things to the custom campaign, it's best to learn some options to make testing and working easier.
+Before learning how to add things to the custom campaign,
+it's best to learn some options to make testing and working easier.
 And how to identify problems.\
 First, let us see how to always enable some default programs on the desktop.  
 
@@ -92,20 +95,22 @@ As such, you can use the following option:
 Now, if your custom campaign or any attached things do not work, always be sure to check the console for any errors.
 An example of a syntax problem in your file is:
 
-<img width="830" height="15" alt="image" src="https://github.com/user-attachments/assets/5f0c8c0c-e609-4d0f-947d-070774e46349" />
+<img width="830" height="15" alt="image" src="https://github.com/user-attachments/assets/5f0c8c0c-e609-4d0f-947d-070774e46349"/>
 
 
-As you can see, the mod was unable of reading the provided JSON file. This could be due to a comma or quotation mark missing.
+As you can see, the mod was unable of reading the provided JSON file. 
+This could be due to a comma or quotation mark missing.
 So make sure to look for any red errors in the console if things do not work.
 
 Another type of `error` are warnings. These tell you that something is missing or wrongly provided.
 These don't necessarily mean that something is wrong, but that something could go wrong or unexpected if not fixed. 
 Here you can see an example of providing a conflicting option.
-This can happen in cases, such as having a warning caller (A caller that call the player if you get too many answers wrong) 
+This can happen in cases, such as having a warning caller 
+(A caller that call the player if you get too many answers wrong) 
 and that caller being normal caller at the same time. \
 In such case you would see the following:
 
-<img width="1217" height="20" alt="image" src="https://github.com/user-attachments/assets/2793cec6-49d8-42aa-b7e3-c64466b48b06" /> 
+<img width="1217" height="20" alt="image" src="https://github.com/user-attachments/assets/2793cec6-49d8-42aa-b7e3-c64466b48b06"/> 
 
 If you ever see your game stop working at some point, like after the 4th caller,
 and you don't see any errors or even warnings, it could be a silent fail (Meaning it fails but doesn't inform you). 
@@ -115,7 +120,8 @@ This could mean that you may be missing a caller after the current one. Just mak
 If everything worked fine (no red errors) but it isn't working. Then don't hesitate to ask others or even me for help.
 
 I know there are a lot of new things to learn. 
-Don't worry, take your time. You don't need to know everything now, so feel free to try out and only return once you have some questions.
+Don't worry, take your time. You don't need to know everything now,
+so feel free to try out and only return once you have some questions.
 
 Later you might find testing 80 different callers in your custom campaign a bit exhausting,
 especially if you don't remember all the answers. 
@@ -154,7 +160,8 @@ Just make sure to add some later, or else you won't hear anything:
 "remove_default_music": true
 ```
 
-In the main campaign, if you get too many answers wrong, you get a warning call, and if you continue getting answers wrong,
+In the main campaign, if you get too many answers wrong, you get a warning call,
+and if you continue getting answers wrong,
 then you get a game over screen. \
 You may want to adjust the threshold or set how many callers must happen until a warning appears.
 
@@ -169,7 +176,8 @@ The default is 60.
 Which means that if you have less than or equal to 60% of calls wrong, it will then trigger a warning,
 and if it is the end of the day it will also trigger the game over.
 
-To set how many calls with entries attached are required until a warning can appear, one must do it in the following way:
+To set how many calls with entries attached are required until a warning can appear,
+one must do it in the following way:
 
 ```JSON
 "custom_campaign_threshold_amount": [3, 2, 3, 4, 5, 7] 
@@ -236,7 +244,7 @@ So if you prefer the European date format instead, you can use the following opt
 
 After using these options, you may get a result similar to:
 
-<img width="348" height="79" alt="image" src="https://github.com/user-attachments/assets/1a53cbfe-040a-45a2-ac05-f936e2fbe52c" />
+<img width="348" height="79" alt="image" src="https://github.com/user-attachments/assets/1a53cbfe-040a-45a2-ac05-f936e2fbe52c"/>
 
 You can also provide options to change the desktop loading screen. \
 
@@ -251,8 +259,8 @@ The loading screen will loop through the first list.
 In this example, I added three dots to simulate it loading. 
 The second option contains the second part of the loading screen, showing the computer start up and login. 
 In this case, I only provided a dummy text. \
-Note: **Any text** in the game you can provide uses [Rich Text Markup](https://docs.unity3d.com/Packages/com.unity.ugui@3.0/manual/StyledText.html), so if you wish to customize it even further,
-use it at your hearts content!
+Note: **Any text** in the game you can provide uses [Rich Text Markup](https://docs.unity3d.com/Packages/com.unity.ugui@3.0/manual/StyledText.html),
+so if you wish to customize it even further, use it at your hearts content!
 
 A simpler option is the username on the desktop screen:
 
@@ -260,7 +268,7 @@ A simpler option is the username on the desktop screen:
 "desktop_username_text": "Different_Username"
 ```
 
-<img width="270" height="93" alt="image" src="https://github.com/user-attachments/assets/f25e2970-6243-4334-86e8-151a9605022a" />
+<img width="270" height="93" alt="image" src="https://github.com/user-attachments/assets/f25e2970-6243-4334-86e8-151a9605022a"/>
 
 As the name suggests, it just changes the username to a different one. Fancy.
 
@@ -309,7 +317,7 @@ So if you wish it less transparent, provide a higher number and if you want it m
 If you set your background and logo to your hearts content, you should see a result similar to this (or not similar):
 
 <div align="center"> 
-<img width=75% height=75% alt="image" src="https://github.com/user-attachments/assets/7bb8470d-1836-4de8-b735-4cb35fb71589" />
+<img width=75% height=75% alt="image" src="https://github.com/user-attachments/assets/7bb8470d-1836-4de8-b735-4cb35fb71589"/>
 </div> 
 
 Now, as you can see in the image, you can also change the main game's logo and text to a different one with:
@@ -406,7 +414,8 @@ If set to `true`, it will end the day afterward. Any caller defined afterward wi
 Now an extra option that many will probably will use are consequence callers (Different from warning calls!),
 which basically are a special call which only happen if the player got an answer wrong. 
 So, if the player said it's an "Ant" even though your custom monster "Ant Queen" was the correct answer. 
-Then you can use this option to tell the game that the current caller should only play if the answer for a previous caller 
+Then you can use this option.
+It tells the game that the current caller should only play if the answer for a previous caller 
 (For example for the caller ID: 23) was wrong. You can provide it in the consequence caller by:
 
 ```JSON
@@ -417,7 +426,7 @@ Which says, "this caller should only happen if I choose wrongly for caller 23".
 
 After you have successfully defined your custom caller, you should see something like this:
 
-<img width="1442" height="625" alt="image" src="https://github.com/user-attachments/assets/cd6bfa4f-e188-4a50-a795-978391eeb5a0" />
+<img width="1442" height="625" alt="image" src="https://github.com/user-attachments/assets/cd6bfa4f-e188-4a50-a795-978391eeb5a0"/>
 
 Now this is a lot, and you might be wondering if it is possible to replace callers in the main campaign.
 The answer is yes and no. You can provide the option:
@@ -429,12 +438,14 @@ The answer is yes and no. You can provide the option:
 Please be aware that this is not guaranteed to work and is still in active development,
 but it works most of the time for basic callers.
 
-That covers all the basics for a custom caller. The next section will show you how to create warning and game over callers.
+That covers all the basics for a custom caller. 
+The next section will show you how to create warning and game over callers.
 This will be useful if you don't want the default callers.
 
 ## Warning and Game Over Caller
 
-A warning caller is a caller that happens after the accuracy drops below the warning threshold provided in the custom campaign.
+A warning caller is a caller that appears after the accuracy drops below the warning threshold.
+The threshold is provided in the custom campaign file.
 (It also requires a number of non-dynamic callers to happen before the warning call happens,
 so if you want different values, provide them in your custom campaign file).
 
@@ -563,7 +574,7 @@ You can provide an image for the custom email with:
 
 If you provided everything correctly, you should see an email like the following appear:
 
-<img width=75% height=75% alt="image" src="https://github.com/user-attachments/assets/be11dfcf-e6ef-49fe-bef0-2142b22edbbd" />
+<img width=75% height=75% alt="image" src="https://github.com/user-attachments/assets/be11dfcf-e6ef-49fe-bef0-2142b22edbbd"/>
 
 For those advanced, you can change emails in the main campaign (disabled by default) as well with the following line:
 
@@ -598,7 +609,7 @@ Similar to emails, you may only want your video to appear on a specific day. You
 
 After creating a video, it should appear on the desktop like so:
 
-<img width="219" height="199" alt="image" src="https://github.com/user-attachments/assets/ef244c3a-c0a2-41e4-86fe-87d33031bd0d" />
+<img width="219" height="199" alt="image" src="https://github.com/user-attachments/assets/ef244c3a-c0a2-41e4-86fe-87d33031bd0d"/>
 
 And that should cover on how to add a custom videos to the custom campaign.
 
@@ -705,7 +716,7 @@ This can be helpful so that you can read it better.
 
 To better understand each color, here is a small image describing each:
 
-<img width="1870" height="1298" alt="WindowColors" src="https://github.com/user-attachments/assets/5ba6f815-9eac-477f-b7bb-8cd7d6f2b700" />
+<img width="1870" height="1298" alt="WindowColors" src="https://github.com/user-attachments/assets/5ba6f815-9eac-477f-b7bb-8cd7d6f2b700"/>
 
 Let us continue with a few more options that you might find interesting.
 One of these is "conditional themes". These themes override a certain theme, but only on certain days. 
@@ -797,7 +808,7 @@ This option is a bit different, however and as such may be a bit more difficult 
 
 If you navigate from your games folder to _UserData_, you should be able to see a file named _MelonPreferences.cfg_:
 
-<img width="687" height="131" alt="image" src="https://github.com/user-attachments/assets/188654db-e070-421e-97a8-b0d28a74a307" />
+<img width="687" height="131" alt="image" src="https://github.com/user-attachments/assets/188654db-e070-421e-97a8-b0d28a74a307"/>
 
 Inside this file, you should be able to find the line: 
 
