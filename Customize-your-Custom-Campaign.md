@@ -398,6 +398,8 @@ The second check will also check if the current accuracy is not equal to 10%. An
 Each check must be true for the caller to appear. If any of them fail, the caller will call.
 
 As you might have noticed, the total accuracy only provided a single `true`. \
+If you only provide a single `true` for `"use_total_accuracy"`,
+it means that every single check in the list will use the total accuracy. \
 If you wish for each single check to have a different accuracy check,
 you can also provide them in a list manner, like so:
 
