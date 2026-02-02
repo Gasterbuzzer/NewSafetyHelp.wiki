@@ -241,7 +241,7 @@ Adding ringtones is also quite simple. For a simple ringtone you can use the fol
 
 ```JSON
 {
-	"custom_campaign_attached": "TESHSH",
+	"custom_campaign_attached": "RingtoneCampaign",
 
 	"ringtone_audio_clip_name": "testRingtone.mp3",
 
