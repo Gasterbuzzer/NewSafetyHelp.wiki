@@ -205,8 +205,7 @@ As a recommendation, if you wish to share your mod, make sure your files aren't 
 
 That would cover all the basic functionality to have a basic campaign. \
 The next section will cover more customization for the custom campaign, but it is not needed. \
-If you wish to learn how to add emails, callers, and videos.
-And also learn how to attach your custom entries into the custom campaign instead; you can skip the next section.
+Now let us move to adding callers into the custom campaign.
 
 ## Adding your first caller
 
@@ -404,14 +403,14 @@ The line `"delete_entry": true` in combination with the line `"replace_entry": t
 Please note that the `replace_entry` flag is required if you wish to delete an entry.
 
 And that is all. 
-Now the entry / monster will be available in the custom campaign.
-And last two sections will cover on how to add custom emails and videos to the custom campaign.
+Now the entry / monster will be available in the custom campaign. \
+If you wish how to add even more content to your custom campaign, simply head to the next page.
 
 ## Section End
 
 And that all the basics for your very own custom campaign. \
 Let's hope you found it at least a bit useful and could learn how to create your own custom campaign. \
-The next page shows a few more customization options and how to add more emails, music and much more to your 
+The [next page](https://github.com/Gasterbuzzer/NewSafetyHelp/wiki/Customize-your-Custom-Campaign) shows a few more customization options and how to add more emails, music and much more to your 
 custom campaign.
 If you want every option displayed in a cleaner matter, you can check the 
 [documentation](Documentation) for a list of all used and available features. \

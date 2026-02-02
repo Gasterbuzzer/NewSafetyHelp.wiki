@@ -367,7 +367,8 @@ The simplest modifier you can make is:
 ```
 
 Similar to the campaign options, you can provide most of these options in modifiers.
-Here are a few options. For all available options, please check the [documentation](https://github.com/Gasterbuzzer/NewSafetyHelp/wiki/Documentation).
+Here are a few options. For all available options,
+please check the [documentation](https://github.com/Gasterbuzzer/NewSafetyHelp/wiki/Documentation).
 
 ```JSON
 {
