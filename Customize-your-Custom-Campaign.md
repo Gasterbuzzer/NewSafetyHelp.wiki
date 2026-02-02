@@ -3,6 +3,134 @@
 This section covers a few more topics that may help you customize your custom campaign.
 These are not required but may be helpful for you.
 
+## More custom campaign customization
+
+To fit your theme better, you may want to change more than just the campaign parts. \
+Please note, although these options exist, I highly recommend using **modifiers** instead. \
+Modifiers support 99% of these options and offer even more! Check the bottom section for modifiers.\
+But if you prefer the old method or want an explanation for some of the options, you can learn them here. \
+So, let us see how to customize your custom campaign directly.
+
+First, let's see how to modify the campaign days and the desktop date.
+
+Here is an example to show different types of days when loading into the main game.
+These will show up on their corresponding day based on order.
+The first item in the list corresponds to the first day, the second item to the second day, etc.
+
+```JSON
+"custom_campaign_days_names": ["First Day", "Second Day", "Third Day", "Fourth Day", "Last Day"]
+```
+
+It is best to have one element for each day to avoid any non-fitting days.
+
+Now, you might also be interested in how to change the day on the desktop. To do so, provide the following:
+
+```JSON
+"start_year": 1987
+"start_month": 11
+"start_day": 15
+```
+
+With these 3 options, you can set the start date to any preferred day.
+Please note, due to how the game is coded, that the first day is 1 day after the start day.
+So if you wish your game to start on the 15th, provide your start day as the 14th instead.
+
+Some may have noticed that the date format is from the United States.
+So if you prefer the European date format instead, you can use the following option:
+
+```JSON
+"use_europe_date_format": true
+```
+
+After using these options, you may get a result similar to:
+
+<img width="348" height="79" alt="image" src="https://github.com/user-attachments/assets/1a53cbfe-040a-45a2-ac05-f936e2fbe52c"/>
+
+You can also provide options to change the desktop loading screen. \
+
+```JSON
+"custom_campaign_loading_desktop_text1": ["First Text loading", "First Text loading.", "First Text loading..", "First Text loading..."],
+"custom_campaign_loading_desktop_text2": ["Second Text loading", "Second Text loading\nSecond Text loading 2"]
+```
+
+![Desktop](https://github.com/user-attachments/assets/93191dc6-2179-44b3-92d0-7a81563fc972)
+
+The loading screen will loop through the first list.
+In this example, I added three dots to simulate it loading.
+The second option contains the second part of the loading screen, showing the computer start up and login.
+In this case, I only provided a dummy text. \
+Note: **Any text** in the game you can provide uses [Rich Text Markup](https://docs.unity3d.com/Packages/com.unity.ugui@3.0/manual/StyledText.html),
+so if you wish to customize it even further, use it at your hearts content!
+
+A simpler option is the username on the desktop screen:
+
+```JSON
+"desktop_username_text": "Different_Username"
+```
+
+<img width="270" height="93" alt="image" src="https://github.com/user-attachments/assets/f25e2970-6243-4334-86e8-151a9605022a"/>
+
+As the name suggests, it just changes the username to a different one. Fancy.
+
+Now for a "more" fun part. How to modify the desktop background.
+The background is split into two parts: first the logo shown on top, and the actual background.
+I will first show how to change the background first.
+
+The background in the main game is changed every day and even has a custom one for finishing the game.
+You can provide the different backgrounds for each day with:
+
+```JSON
+"custom_campaign_desktop_backgrounds": ["firstDayBackground.png", "secondDayBackground.png", "lastThirdDayBackground.png"],
+"custom_campaign_desktop_game_finished_background": "IWONTHEGAMEimage.jpg",
+
+"disable_green_color_on_desktop": true
+```
+
+Similar to how we provided option on how to change the different day names.
+Each image in the list corresponds to its corresponding day.
+If you wish to have a background for multiple days, just provide the same image. \
+The second option as the name suggests is the background shown after beating your campaign.
+
+Now for the third option. It is used to disable the green color filter over your image.
+If you wish to show your image in its pure color, use this option.
+But if you wish to keep the green CRT style of coloring, you can leave it on by not providing it.
+
+Let us talk about the logo now. Per default, it shows the Home Safety Hotline logo in the middle of your screen.
+If you don't care about the logo or do not want it, you can simply disable it with:
+
+```JSON
+"disable_desktop_logo": true
+```
+
+If however, you do wish to use it and even modify it, you can use the following options:
+
+```JSON
+"custom_desktop_logo_name": "weird_cat.png"
+"custom_desktop_logo_transparency": 0.2627
+```
+
+The first option `custom_desktop_logo_name` provides the image for the logo.
+The second option `custom_desktop_logo_transparency` is used to define how transparent the logo is supposed to be.
+Per default, it is set to `0.2627`.
+So if you wish it less transparent, provide a higher number and if you want it more transparent, provide a lower number.
+
+If you set your background and logo to your hearts content, you should see a result similar to this (or not similar):
+
+<div align="center"> 
+<img width=75% height=75% alt="image" src="https://github.com/user-attachments/assets/7bb8470d-1836-4de8-b735-4cb35fb71589"/>
+</div> 
+
+Now, as you can see in the image, you can also change the main game's logo and text to a different one with:
+
+```JSON
+"rename_main_game_desktop_icon": "John Safety Hotline"
+"main_game_desktop_icon_path": "pizza_cat.png"
+```
+
+And that covers all the custom campaign options.
+Next up is how to add custom callers to your custom campaign so that you can finally test and see it work.
+
+
 ## Add custom emails into the campaign
 
 Emails in the game appear on certain days or are unlocked by reaching a certain score in the campaign.
