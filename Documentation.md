@@ -474,19 +474,22 @@ The name of the game's icon on the desktop.
 
 - "main_game_desktop_icon_path" (Example: `cat.png`): Icon of the game on the desktop.
 
-- "entry_browser_state"  (Example: `false`): If to enable or disable the entry browser. 
+- "show_mailbox_icon_on_desktop"  (Example: `false`): If to enable or disable the mailbox.
+  Please note, setting it to false will hide the icon on the desktop.
+
+- "show_entry_browser_icon_on_desktop"  (Example: `false`): If to enable or disable the entry browser. 
 Please note, setting it to false will hide the icon on the desktop. 
 This option is different from the custom campaign one.
 
-- "scorecard_state"  (Example: `true`): If to enable or disable scorecard. 
+- "show_scorecard_icon_on_desktop"  (Example: `true`): If to enable or disable scorecard. 
 Please note, setting it to false will hide the icon on the desktop. 
 This option is different from the custom campaign one.
 
-- "artbook_state"  (Example: `false`): If to enable or disable artbook. 
+- "show_artbook_icon_on_desktop"  (Example: `false`): If to enable or disable artbook. 
 Please note, setting it to false will hide the icon on the desktop. 
 This option is different from the custom campaign one.
 
-- "arcade_state"  (Example: `true`): If to enable or disable arcade. 
+- "show_arcade_icon_on_desktop"  (Example: `true`): If to enable or disable arcade. 
 Please note, setting it to false will hide the icon on the desktop. 
 This option is different from the custom campaign one.
 
