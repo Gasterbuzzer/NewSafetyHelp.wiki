@@ -17,19 +17,21 @@ You can find your games Mod folder by pressing the folder icon, MelonLoader.
 4. Start your game and enjoy.
 
 
-# How to install custom entries and custom campaigns:
+# How to install (Usermod) custom entries and custom campaigns:
 
 1. Install the base mod "New Safety Help". Make sure you have installed and run it at least once with it installed.
 
-2. Download the ZIP file for the entry.
+2. Download the ZIP file containing the usermod.
 
 3. Open up the UserData folder inside the game's directory 
 (
 This can be found by pressing the folder symbol while having Home Safety Hotline selected in your MelonLoader installer.
-Or: Right mouse click the game in Steam with → Manage → Browse Local Files)
+Or: Right mouse click the game in Steam with → Manage → Browse Local Files
+)
 
-4. There open up the NewSafetyHelp folder, here you can unzip the ZIP file.
-This should create a new folder, inside should be all the entries.
+4. Inside the UserData Folder open up the NewSafetyHelp folder (If it doesn't exist yet, start the game once). 
+Here you can unzip the ZIP file.
+This should create a new folder, where all the custom content is located at.
 
 <div align="center"> 
 <img src="https://github.com/user-attachments/assets/2c13f93c-3c83-47ac-a78c-b415d86f6962" alt="Unzipping the ZIP File">

@@ -6,115 +6,138 @@ This following section will cover all the basics on how to create a new entry fo
 
 But first a small section on how to set up a new entry.
 
-It is assumed that the mod is firstly correctly installed. \
+First, please make sure the mod is correctly installed. \
 That means [MelonLoader](https://melonwiki.xyz/#/?id=requirements) installed and the [NewSafetyHelp](https://github.com/Gasterbuzzer/NewSafetyHelp/releases) ".dll" file moved to the mod's folder. \
 After this, launch the game at least once. 
 This will ensure that it is correctly setup and all the necessary files are created.
 
-The game's folder can be opened via Steam 
+You can find the game's folder via Steam 
 (Right-click the game and choose "**Manage**" and then "**Browse local files**")
 or by pressing the folder icon in the MelonLoader Installer.\
 Here, navigate to **UserData**:\
 ![FolderSelect](https://github.com/user-attachments/assets/39dff4ab-2753-49b1-bc6b-3bb170bef1fa)
 
 A folder named **NewSafetyHelp** should be here, if not, launch the game once.
-The inside of this folder should be empty if no extra entries were installed.\
+The inside of this folder should be empty if no extra usermods or entries were installed.\
 ![UserDataInside](https://github.com/user-attachments/assets/a52a4957-e877-41b4-ab7c-cd624a34fc25)
 
-Here we can create any new folder which can hold any amount of entries. 
-It is required to create a folder for it, but you are free to name it anything.\
+Here we can create any new folder which can hold any amount of entries and custom content. \
+We do require to create a folder (inside this empty folder), but you are free to name it anything.\
 Step inside the newly created folder and create a new text file: \
 ![NewTXT](https://github.com/user-attachments/assets/e5453d3d-df99-47b7-947d-6d4ecfaca030)
 
 If you have file extensions shown, replace the ".txt" to ".json" which is a format that NewSafetyHelp understands.
-A human-readable format. \
+JSON is a human-readable format, that machines also understand. \
 If you cannot see the ".txt" either enable it under [Folder Options](https://support.microsoft.com/en-us/windows/common-file-name-extensions-in-windows-da4a4430-8e76-89c5-59f7-1cdbbc75cb01#id0ebf=windows_11) 
-(Recommended) or open the file and make sure to save it as a ".json" file by extending it to the end of the file. \
-In case it's hidden for you, the image shows where you can disable hiding the file extension in Folder Options: \
-![hiddenfolder](https://github.com/user-attachments/assets/aafef095-9bc7-413b-8045-14e6788f02f5)
+(Recommended) or open the file and make sure to save it as a ".json" file by writing it to the end of the file name. \
+In case the file ending (extension) is hidden for you, see the image, 
+which shows where you can disable the hiding of file extension (Folder Options): \
+![hiddenfolder](https://github.com/user-attachments/assets/aafef095-9bc7-413b-8045-14e6788f02f5) \
 
-After converting it to a JSON file, it should look like this: \
+After converting or creating the JSON file, it should look like this: \
 ![image](https://github.com/user-attachments/assets/1aaa3d76-5a0d-4826-8dde-9271df828b89)
 
-Open it up with your preferred editor and insert the following default layout for JSON Files 
-(The curly brackets are required):
+Open the file with your preferred editor (for example: Notepad) and insert the following lines for a simple entry in the game.
+Before we continue, please know that "Entry", simply means "Monster" or "Creature" in the game. 
+We simply call it entry, because it's an entry in the list of monsters.
+Going back to the JSON:
+(The curly brackets are required, so don't forget to copy them):
 ```JSON
 {
-	"monster_name": "A monster name",
-	"monster_description": "A monster description",
-	"monster_portrait_image_name": "image_of_a_monster.png",
-
-        "access_level": 0
+  "entry_name": "A monster name",
+  "entry_description": "A monster description",
+  "entry_portrait_image_name": "image_of_a_monster.png",
+  "access_level": 0
 }
 ```
 
-After this, save the file and you have finished the setup. 
+After this, save the file, and you have finished the setup for a simple monster.
 Next up, we will cover how to modify the entry.
 
 ## Simple Entry
 
-Now that we have a simple file containing the basic structure of an entry, we can start working on it. 
-Please note, that technically all values are optional,
-though not including something may have unexpected or unwanted behavior.
+Now that we have a simple file containing the basic structure of an entry, we can start working on it.
 
-As it can be seen, all options are separated by a line followed with a comma value. 
-As it is required to follow the JSON Format 
-(If interested: [JSON Tutorial](https://www.w3schools.com/js/js_json_intro.asp)) all texts (strings) must be contained inside two double quotes,
-while numbers do not use any double quotes.
+As you can see, all options are separated by a line followed with a comma value,
+this is required, so that the mod knows where a line start or where a line ends.
+
+All texts (Like "A monster name") (strings) must be contained inside two double quotes: "a random description".
+Numbers (such as 2 or 3.4) do not use any double quotes.
 
 If you wish to add a new line or option,
-just append it below the lowest line and make sure that it stays between the curly brackets.
-Also make sure that the previous line includes a comma, this used to separate the lines.
-For now, ignore what exactly it means,
-but notice that the previous line now has a comma at the end followed by a new line:
+just add it below the lowest line and make sure that it stays between the curly brackets. \
+And don't forget to use commas! \
+For now, we ignore what exactly it means,
+but notice that every line (execpt the last) has a comma at the end:
 ```JSON
 {
-	"monster_name": "A monster name",
-	"monster_description": "A monster description",
-	"monster_portrait_image_name": "image_of_a_monster.png",
-        "monster_audio_clip_name": "monster_audio_clip.mp3"
+  "entry_name": "A monster name",
+  "entry_description": "A monster description",
+  "entry_portrait_image_name": "image_of_a_monster.png",
+  "access_level": 0
 }
 ```
 
-Now, let us analyze what each line denotes.
+Now, let us analyze what each line actually means.
 
 ```JSON
-"monster_name": "A monster name",
+"entry_name": "A monster name",
 ```
 
-The option "monster_name" denotes how the entry/monster should be named. 
+The option "entry_name" denotes how the monster should be named. 
 The option is then separated by a colon ":" followed by the name of the entry in double quotes. \
-For this case, we have as the name "A monster name", which can be renamed to any other name.
+For this case, we have as the name "A monster name". Feel free to name it whatever you wish (Like: "Bob").
 
 ```JSON
-"monster_description": "A monster description",
+"entry_description": "A monster description",
 ```
-Just as the name, we can also provide a description. 
+Just as the name implies, we can also provide a description. 
 The description for standard entries in the game are written in [Rich Text Markup](https://docs.unity3d.com/Packages/com.unity.textmeshpro@4.0/manual/RichText.html),
-so if you wish to color or change any part of the description, visit the official documentation. \
-For this example, let us see an example template how the game formats it's description:
+this allows for a lot of customization but can get quite difficult to understand. 
+
+But if you ever wish to change the color or do some crazy things, visit the link above. \
+Now, let us see an example of how the game formats it's description:
+
 ```JSON
-"monster_description": "<b>DESCRIPTION:</b>\n\nExample Description. \n\n<b>DANGER:</b>\n\nExample Danger Description. \n\n<b>SOLUTION:</b>\n\nExample Solution Description.",
+"entry_description": "<b>DESCRIPTION:</b>\n\nExample Description. \n\n<b>DANGER:</b>\n\nExample Danger Description. \n\n<b>SOLUTION:</b>\n\nExample Solution Description.",
 ```
+
 Here, all sections are divided by a `\n\n<b>SECTION_NAME:</b>\n\n` attribute string,
-anything followed by it will appear as if it belonged to a section.
-The "\n" denotes a newline, while the `<b> TEXT BETWEEN </b>` tags make the text in between the tags bold.
-For more tags, see the Rich Text Markup documentation.
+anything followed by it will appear as if it belonged to that section.
+The "\n" denotes a newline (You can add more "\n" if you wish to add more empty lines). \
+While the 'b' around the text `<b> TEXT BETWEEN </b>` makes the text in between bold.
 
 We can also provide an image and an audio clip for our entry:
 
 ```JSON
-"monster_portrait_image_name": "image_of_a_monster.png",
-"monster_audio_clip_name": "monster_audio_clip.mp3"
+"entry_portrait_image_name": "image_of_a_monster.png",
+"entry_audio_clip_name": "monster_audio_clip.mp3"
 ```
 
 For these to work,
-the file names must also be included in the same folder ass the JSON file (Must be in the same folder): \
+the file names must also be included in the same folder as the JSON file: \
 ![image](https://github.com/user-attachments/assets/5ec3b324-e4dc-43e8-bc27-99c9ac1d8563)
+
+(Tip for the advance: You can create subfolders for organizing)
+
+Now after I added the audio clip, our file should look something like this:
+
+Now, after adding one or two phobias, our file looks like this (a new line added):
+
+```JSON
+{
+  "entry_name": "A monster name",
+  "entry_description": "A monster description",
+  "entry_portrait_image_name": "image_of_a_monster.png",
+  "access_level": 0,
+  
+  "entry_audio_clip_name": "monster_audio_clip.mp3"
+}
+```
 
 In the JSON file, the name of the file with its extension must be provided. 
 This ensures that they are correctly imported. Not all formats are supported, but most modern and most used are.
-See the Unity Documentation for a list if it is failing for you. ([Audio Types](https://docs.unity3d.com/ScriptReference/AudioType.html), [Image and other File Types](https://docs.unity3d.com/Manual/AssetTypes.html))
+If your image or audio isn't loading, you can find a list of supported audio files here: ([Audio Types](https://docs.unity3d.com/ScriptReference/AudioType.html), [Image and other File Types](https://docs.unity3d.com/Manual/AssetTypes.html))
 
 Excluding the audio and the image,
 you should see a new entry appear in the game that looks like this (Renamed to "Random Name" for example):
@@ -124,21 +147,21 @@ Now an extra section we have glossed over is the `access_level`,
 this allows us to set when the entry is allowed to be accessed.
 Since some entries need a specific day to be accessed,
 perhaps you may also want your entry to only be accessed on a specific day.
-By default, it is 0, which means it can be accessed at any time, no matter the current day.
-Just note that it caps out at 5 since there are no more than 6 days. \
-You can provide it like this:
+By default, it is 0, which means it can be accessed at any time, no matter the current day. \
+We can set the entry to unlock on day 3 with the following line:
 
 ```JSON
 "access_level": 3
 ```
 
 The game also supports some accessibility features that automatically hides any image that may contain a phobia. \
-It is best to also allow the game to do it for our entry if present. 
-Every phobia is set to false by default, so no need to mention every single one. \
+I recommend doing so, since it will allow others to also enjoy your custom entries. 
+Every phobia is set to false by default, so no need to mention or add every single one. (Only add those you need) \
 Here is a list of all available phobias and how to enable them. 
-They can hold either the value `true` or `false`,
-which is different to the strings (text) we previously had which required the double quotes,
-Booleans (true or false) do not require them.
+They can hold either the value `true` or `false`.
+Which is different to the strings (text) we previously had which required the double quotes.
+Booleans (true or false) describe if something should be turned on or off.
+They do not use double quotes.
 
 ```JSON
 "spider_phobia": true,
@@ -151,15 +174,15 @@ Booleans (true or false) do not require them.
 ```
 
 For a more detailed description, you can read the documentation section on each of the values and much more. \
-This should cover how a simple entry works, for the next section, let us expand it and use more features.
+This should cover how a simple entry works, for the next section, let us expand our monster and use more features.
 
 ## Extending the Example
 
 We can not only create a new entry and be happy to see it, but we can even make a caller for it. \
 Please be aware, that the following caller sections are for the **main game only**! 
-Custom Campaigns use different files for callers. 
+Custom Campaigns use different files for callers.
 This is because custom campaigns add new callers and not replace callers.
-So use the following section if you wish to use it in the main campaign! \
+So use the following section if you wish to use it in the main campaign only! \
 A custom caller will replace a main campaign caller with a certain chance (By default: 10% = 0.1).
 
 For this, we add this new example section into our JSON.
@@ -179,13 +202,9 @@ The first line:
 ```JSON
 "include_campaign": true
 ```
+
 Allows us to enable the caller for main campaign, if not provided it will assume it's only for arcade/training mode.
-Arcade/Training mode, however,
-will only use the caller audio and the `"arcade_calls"` tag which contains a list 
-(A list are multiple texts inside square brackets):
-```JSON
-"arcade_calls": ["Hello call 1 random", "Hello call 2 random"]
-```
+Since the internals of the game call it "arcade", we stick to that name, but it just means the training mode.
 
 Let's get back to the caller, similar to how we can set the name and the description,
 we can set the name and the call's transcript:
@@ -201,22 +220,22 @@ And again, we can set the audio and the image of the caller:
 "caller_audio_clip_name": "caller_audio.mp3"
 ```
 
-Now let us see a more advanced caller and how to maybe test it. \
+Now let us see a more advanced caller and how to test it. \
 The caller has a random chance to replace the actual caller, we can adjust the chance to a higher one,
 we can set it to 100% (1.0) for example:
 ```JSON
 "caller_chance": 1.0
 ```
 
-To make it more immersive and less annoying,
-the custom caller can be set to only be able to appear once and never again.
-We can set it to instead to save over game restarts. 
-(Like the phobia section, we can provide either true or false (Default: false)): 
+Per default, the callers can appear every time you restart the game. But for immersion, you may want it to instead only call once. 
+With the below option, you can se the entry caller to only call once and never again (Until you set it back to true).
+(Like the phobia section, we can provide either true or false (Default: true)). \
+Here we set the caller to only call once, you can skip this for now, since we are still testing:
 ```JSON
 "allow_calling_again_over_restarts": false
 ```
 
-If we provide all valid lines, a caller could look like this now:
+If we provide all the valid lines, a caller could look like this now:
 ![image](https://github.com/user-attachments/assets/b3698840-f38f-41a0-b575-424442690cfd)
 
 We can also allow the custom entry to work only in the DLC (Seasonal Worker) or in both the main game and the DLC. \
@@ -225,11 +244,11 @@ We can provide either one of these:
 "only_dlc": true,
 "include_dlc": true
 ```
-The only DLC means the entry will only appear in the DLC, while include DLC means to also include it in the DLC.
+The only DLC option means the entry will only appear in the DLC, while include DLC means to also be included it in the DLC.
 
 Since the original caller may call back after a being provided a wrong answer (Consequence Caller),
 you can also provide a caller profile that call. Again, this is for the main campaign and not custom campaigns.
-This works the same as it works for the normal caller other than not requiring to provide a chance:
+This works the same as it works for the normal caller other than not requiring to provide a chance (since it will always happen):
 
 ```JSON
 "consequence_caller_name": "Consequence Caller Name Here",
@@ -238,40 +257,33 @@ This works the same as it works for the normal caller other than not requiring t
 "consequence_caller_audio_clip_name": "consequence_caller_audio.mp3"
 ```
 
-This covers all the basic functionalities of the Mod,
+This covers all the basic functionalities of creating entries in the mod,
 the next section will cover a more advanced topic of replacing an entry instead of adding a new one.
 
 ## Advanced Features (Replacing an Entry)
 
-In order to replace an entry, we can do it in two ways.
-Either we provide a monster ID, and it will completely replace the entry, or we only replace parts we provide.
+In order to replace an entry, we do it the following way:
 
-Each entry in the game has its own ID, if we know the ID or wish to provide our own ID, we can do that:
-```JSON
-"monster_id": 74
-```
-Note, you do not need to provide an ID for adding entries, it is automatically handled if not provided. \
-If you provide the same ID as an existing entry, it will replace it with everything provided.
-
-Now, sometimes we only wish to update an entry instead of replacing the entire entry.
-We can do that by providing the `replace_entry` tag:
+We do so by providing the `replace_entry` tag:
 
 ```JSON
 "replace_entry": true
 ```
 If true, it will replace the entry with the provided name. 
-So for example if we wish to replace the Animation entries description:
+So for example if we wish to replace the Animation entries description, we would create the following file:
 
 ```JSON
-"monster_name": "Animation",
-"replace_entry": true,
-
-"monster_description": "No, no more entry for the Animation for you!"
+{
+  "entry_name": "Animation",
+  "replace_entry": true,
+  "entry_description": "No, no more entry for the Animation for you!"
+}
 ```
 
-With a nice hat added, it looks like this:
+Now, the "Animation" entry should look like this (I also added a hat to it):
 ![image](https://github.com/user-attachments/assets/fa0e3dd7-877e-4950-9be1-fba7eb085603)
 
-And that covers all the features! \
+And that covers how to create a monster! \
 If you want to read what each tag does in a quick overview, then feel free to check out the documentation.  \
+If you want to dig deeper into JSON, here is a small tutorial: [JSON Tutorial](https://www.w3schools.com/js/js_json_intro.asp). \
 Have fun creating your new Monsters!

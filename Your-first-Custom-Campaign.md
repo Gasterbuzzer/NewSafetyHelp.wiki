@@ -2,10 +2,10 @@
 
 This following section will cover all the basics on how to create a custom campaign for **NewSafetyHelp**.\
 Please be aware that this will require some [basic entry creation](Your-first-Entry) knowledge. \
-I will be skipping the syntax and [installation](Installation) on this page. \
+I will be skip explaining the syntax and [installation](Installation) on this page. \
 This section will not cover creating custom entries / monsters,
 but will tell you how to attach it to a custom campaign. \
-So, if you haven't made your first entry yet, be sure to check it out first. 
+So, if you haven't made your first entry yet, I highly recommend to check that out first. 
 
 ## Creating the custom campaign
 
@@ -18,24 +18,25 @@ A simple custom campaign should look like this
 
 ```JSON
 {
-        "custom_campaign_name": "Custom Campaign Name",
-
-        "custom_campaign_desktop_name": "Campaign Desktop Name",
-
-        "custom_campaign_icon_image_name": "campaign_desktop_icon.png",
-
-        "custom_campaign_days": 5
+  "custom_campaign_name": "Custom Campaign Name",
+  
+  "custom_campaign_desktop_name": "Campaign Desktop Name",
+  
+  "custom_campaign_icon_image_name": "campaign_desktop_icon.png",
+  
+  "custom_campaign_days": 5
 }
 ```
 
-The above JSON file defines the minimum to create a custom campaign. The first line: 
+The above JSON file defines the minimum to create a custom campaign. \
+The first line: 
 
 ```JSON
 "custom_campaign_name": "Custom Campaign Name"
 ```
 
-Is the internal name of the campaign. 
-It is best to not reuse the same internal name as others, as this could lead to mix-ups.
+Is the internal name of the campaign.
+It is best not to use the same internal name as others campaigns, as this could lead to mix-ups.
 This is also the name that entries, videos, emails,
 and callers will need to be associated with the correct custom campaign.
 
@@ -45,8 +46,8 @@ The line:
 "custom_campaign_desktop_name": "Campaign Desktop Name"
 ```
 
-Provides the name that is shown on the desktop; if you wish to have a name similar to an existing custom campaign,
-provide it here, as it won't interfere.
+Provides the name that is shown on the desktop. If you wish to have a name similar to an existing custom campaign,
+provide it here, as it won't interfere and is purely cosmetic.
 
 For the remaining lines:
 
@@ -221,7 +222,7 @@ Every custom caller in a custom campaign needs the following form:
   "custom_caller_transcript": "This doesn't seem to be safe. But I trust your judgement.",
   "custom_caller_image_name": "john.png",
   "custom_caller_audio_clip_name": "john_crying.mp3",
-
+  
   "custom_campaign_attached": "Name of custom campaign here",
   "order_in_campaign": 23
 }
@@ -389,12 +390,11 @@ You delete an entry with the following lines as an example:
 
 ```JSON
 {
-	"monster_name": "Bees",
-	"attached_custom_campaign_name" : "Custom Campaign Name",
-
-
-	"replace_entry": true,
-	"delete_entry": true
+  "monster_name": "Bees",
+  "attached_custom_campaign_name": "Custom Campaign Name",
+  
+  "replace_entry": true,
+  "delete_entry": true
 }
 ```
 
