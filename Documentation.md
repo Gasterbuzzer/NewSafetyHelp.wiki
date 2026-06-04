@@ -562,6 +562,13 @@ This is for main campaign consequence callers! For custom campaign, see how to a
 - "modifier_custom_campaign_attached" (Example: `Name of the custom campaign`):
   Name of the custom campaign to be included in.
 
+### Conditional Modifier
+
+- "unlock_day": (Example `[3, 4]`):
+  If you want your modifier to only appear on certain days, you can give a list of days.
+
+- "only_if_game_beaten" (Default: `false`): If this modifier should only apply after the game has been beaten.
+
 ### Values to modify (More options to be added soon!)
 
 - "desktop_username_text" (Example: `Bob`): Username shown on the desktop.
@@ -578,9 +585,9 @@ This is for main campaign consequence callers! For custom campaign, see how to a
   A new option that allows setting the background tint to another color instead. It is in RGB (Red, Green, Blue) format.
   You can also append the A (Alpha) at the end.
 
-- "disable_desktop_logo"  (Default: `false`): If to disable the logo that hovers above the desktop background.
+- "disable_desktop_logo" (Default: `false`): If to disable the logo that hovers above the desktop background.
 
-- "desktop_logo_image_name"  (Example: `cat.png`):
+- "desktop_logo_image_name" (Example: `cat.png`):
   If you want to change the logo that hovers above the desktop background to a different image.
 
 - "desktop_logo_transparency" (Example: `0.2627`): Option to change the transparency of the logo.
@@ -631,11 +638,6 @@ This is for main campaign consequence callers! For custom campaign, see how to a
 
 - "desktop_scorecard_image_name"  (Example: `two_cats.png`):
   Changes the scorecard program icon to the provided valid image.
-
-### Conditional Modifier
-
-- "unlock_day": (Example `[3, 4]`):
-  If you want your modifier to only appear on certain days, you can give a list of days.
 
 ***
 
