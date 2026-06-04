@@ -323,12 +323,12 @@ This is for main campaign consequence callers! For custom campaign, see how to a
   Only use a list if each check requires a different accuracy type.
   If not, you can provide a single one, and it will apply for all.
 
-- "accuracy_check_type" (Example: `"eq"` or `["geq", "leq"]`): Defines what type of check should be performed.
-  There are the following options: `eq` or `equal`, which means that it must be exactly equal to the required accuracy.
-  `geq` or `greaterorequal`, which checks if the current accuracy is greater than or equal to the required accuracy.
-  `leq` or `lessorequal`, which checks if the current accuracy is less than or equal to the required accuracy.
-  `neq` or `notequal`, which checks if the current accuracy is not equal to the required accuracy.
-  And there is `none`, which means that no check is required and that it will always work.
+- "accuracy_check_type" (Example: `"eq"` or `["geq", "leq"]`): Defines what type of check should be performed. \
+  There are the following options: `eq` or `equal`, which means that it must be exactly equal to the required accuracy. \
+  `geq` or `greaterorequal`, which checks if the current accuracy is greater than or equal to the required accuracy. \
+  `leq` or `lessorequal`, which checks if the current accuracy is less than or equal to the required accuracy. \
+  `neq` or `notequal`, which checks if the current accuracy is not equal to the required accuracy. \
+  And there is `none`, which means that no check is required and that it will always work. \
   Use this as a placeholder when you are not sure yet.
 
 - "accuracy_caller_count_total_day_instead" (Default: `false`): If the accuracy caller uses the total amount of callers
@@ -388,12 +388,12 @@ This is for main campaign consequence callers! For custom campaign, see how to a
   be 0.2 (20%), for day 2 it's 0.5 (50%) and for day 6 it's 0.1 (10%). Now if that can be combined with the check types
   to check if greater or smaller or not equal.
 
-- "email_accuracy_check_type" (Example: `"eq"` or `["geq", "leq"]`): Defines what type of check should be performed.
-  There are the following options: `eq` or `equal`, which means that it must be exactly equal to the required accuracy.
-  `geq` or `greaterorequal`, which checks if the current accuracy is greater than or equal to the required accuracy.
-  `leq` or `lessorequal`, which checks if the current accuracy is less than or equal to the required accuracy.
-  `neq` or `notequal`, which checks if the current accuracy is not equal to the required accuracy.
-  And there is `none`, which means that no check is required and that it will always work.
+- "email_accuracy_check_type" (Example: `"eq"` or `["geq", "leq"]`): Defines what type of check should be performed. \
+  There are the following options: `eq` or `equal`, which means that it must be exactly equal to the required accuracy. \
+  `geq` or `greaterorequal`, which checks if the current accuracy is greater than or equal to the required accuracy. \
+  `leq` or `lessorequal`, which checks if the current accuracy is less than or equal to the required accuracy. \
+  `neq` or `notequal`, which checks if the current accuracy is not equal to the required accuracy. \
+  And there is `none`, which means that no check is required and that it will always work. \
   Use this as a placeholder when you are not sure yet.
 
 - "email_caller_requirement_ids" (Example: `56` or `[51, 27, 32]`): This is a special type of check. It checks if one
@@ -442,12 +442,12 @@ This is for main campaign consequence callers! For custom campaign, see how to a
   be 0.2 (20%), for day 2 it's 0.5 (50%) and for day 6 it's 0.1 (10%). Now if that can be combined with the check types
   to check if greater or smaller or not equal.
 
-- "video_accuracy_check_type" (Example: `"eq"` or `["geq", "leq"]`): Defines what type of check should be performed.
-  There are the following options: `eq` or `equal`, which means that it must be exactly equal to the required accuracy.
-  `geq` or `greaterorequal`, which checks if the current accuracy is greater than or equal to the required accuracy.
-  `leq` or `lessorequal`, which checks if the current accuracy is less than or equal to the required accuracy.
-  `neq` or `notequal`, which checks if the current accuracy is not equal to the required accuracy.
-  And there is `none`, which means that no check is required and that it will always work.
+- "video_accuracy_check_type" (Example: `"eq"` or `["geq", "leq"]`): Defines what type of check should be performed. \
+  There are the following options: `eq` or `equal`, which means that it must be exactly equal to the required accuracy. \
+  `geq` or `greaterorequal`, which checks if the current accuracy is greater than or equal to the required accuracy. \
+  `leq` or `lessorequal`, which checks if the current accuracy is less than or equal to the required accuracy. \
+  `neq` or `notequal`, which checks if the current accuracy is not equal to the required accuracy. \
+  And there is `none`, which means that no check is required and that it will always work. \
   Use this as a placeholder when you are not sure yet.
 
 - "video_caller_requirement_ids" (Example: `56` or `[51, 27, 32]`): This is a special type of check. It checks if one
@@ -554,6 +554,94 @@ This is for main campaign consequence callers! For custom campaign, see how to a
 - "ringtone_chance" (Default: `1.0`) (Example: `0.7`): Requires "is_append_ringtone". The chance for a ringtone gets
   picked. For example, if you provide 0.7 and another ringtone with 1.0. Then there is a 42% chance for the 0.7 ringtone
   to appears (0.7/1.7).
+
+# Custom Cutscene Values
+
+### Main Values
+
+- "cutscene_custom_campaign_name" (Example: `"Name of the custom campaign"`): Name of the custom campaign to be included in.
+
+- "custom_cutscene_video_file" (Example: `"final_cutscene.mp4"`): Video file to show in the cutscene.
+
+### Cutscene Requirement
+
+- "custom_cutscene_required_accuracy" (Example: `0.2` or `[0.2, 0.5, 0.1]`):
+  The accuracy or multiple accuracies required for this cutscene to be selected.
+
+- "custom_cutscene_accuracy_days" (Example: `1` or `[5, 2, 6]`): For which days the accuracy should be checked for. If
+  for example the required accuracy `[0.2, 0.5, 0.1]` with the days `[5, 2, 6]`,
+  then it means that on day 5 the accuracy needs to be 0.2 (20%), for day 2 it's 0.5 (50%) and for day 6 it's 0.1 (10%).
+  Now if that can be combined with the check types to check if greater or smaller or not equal.
+
+- "custom_cutscene_accuracy_check_type" (Example: `"eq"` or `["geq", "leq"]`): Defines what type of check should be performed. \
+  There are the following options: `eq` or `equal`, which means that it must be exactly equal to the required accuracy. \
+  `geq` or `greaterorequal`, which checks if the current accuracy is greater than or equal to the required accuracy. \
+  `leq` or `lessorequal`, which checks if the current accuracy is less than or equal to the required accuracy. \
+  `neq` or `notequal`, which checks if the current accuracy is not equal to the required accuracy. \
+  And there is `none`, which means that no check is required and that it will always work. \
+  Use this as a placeholder when you are not sure yet.
+
+- "custom_cutscene_caller_requirement_ids" (Example: `56` or `[51, 27, 32]`): This is a special type of check. It checks if one
+  got the caller right or wrong and displays it depending on the result. For example: `[51, 27, 32]`, if you provide (
+  via the key below this one) `[true, false, true]` as well, you get the requirement that the 51st caller must have been
+  answered correctly and that the 27th caller was answered incorrectly and that the player got the 32nd caller correct.
+
+- "custom_cutscene_caller_requirement_should_be_correct" (Example: `true` or `[true, false, true]`): If it is required for the
+  caller to be correct or incorrectly answered for this to unlock. See above for an example.
+
+### Advanced
+
+- "custom_cutscene_priority" (Example: `2` or `-7`) (Default: `0`): Ordering of the cutscene priority. Higher
+  priority means that it will be checked first. Lower priority (Example: `-1`) means that it will
+  be checked last. This shouldn't usually be used, but it helps order the decision order of cutscenes with the exact
+  same requirements.
+
+# Custom Text File Values
+
+### Main Values
+
+- "text_file_desktop_name" (Example: `"final_cutscene.mp4"`): Desktop file name of the text file.
+
+- "text_file_contents" (Example: `"This is text inside the text file."`): Contents of the text file.
+
+- "custom_campaign_attached" (Example: `"Name of the custom campaign"`): Name of the custom campaign to be included in.
+
+### Text File Requirement
+
+- "text_file_unlock_day" (Default: `0`) (Example: `1`): On which day onward this text file unlocks.
+
+- "text_file_required_accuracy" (Example: `0.2` or `[0.2, 0.5, 0.1]`):
+  The accuracy or multiple accuracies required for this text file to appear.
+
+- "text_file_accuracy_days" (Example: `1` or `[5, 2, 6]`): For which days the accuracy should be checked for. If
+  for example the required accuracy `[0.2, 0.5, 0.1]` with the days `[5, 2, 6]`,
+  then it means that on day 5 the accuracy needs to be 0.2 (20%), for day 2 it's 0.5 (50%) and for day 6 it's 0.1 (10%).
+  Now if that can be combined with the check types to check if greater or smaller or not equal.
+
+- "text_file_accuracy_check_type" (Example: `"eq"` or `["geq", "leq"]`): Defines what type of check should be
+  performed. \
+  There are the following options: `eq` or `equal`, which means that it must be exactly equal to the required
+  accuracy. \
+  `geq` or `greaterorequal`, which checks if the current accuracy is greater than or equal to the required accuracy. \
+  `leq` or `lessorequal`, which checks if the current accuracy is less than or equal to the required accuracy. \
+  `neq` or `notequal`, which checks if the current accuracy is not equal to the required accuracy. \
+  And there is `none`, which means that no check is required and that it will always work. \
+  Use this as a placeholder when you are not sure yet.
+
+- "text_file_caller_requirement_ids" (Example: `56` or `[51, 27, 32]`): This is a special type of check. It checks if
+  one
+  got the caller right or wrong and displays it depending on the result. For example: `[51, 27, 32]`, if you provide (
+  via the key below this one) `[true, false, true]` as well, you get the requirement that the 51st caller must have been
+  answered correctly and that the 27th caller was answered incorrectly and that the player got the 32nd caller correct.
+
+- "text_file_caller_requirement_should_be_correct" (Example: `true` or `[true, false, true]`): If it is required for the
+  caller to be correct or incorrectly answered for this to unlock. See above for an example.
+
+### Advanced
+
+- "text_file_order_priority" (Example: `2` or `-7`) (Default: `0`): Ordering of the text file on the desktop. Higher
+  priority means that it will appear sooner than other text files with the same priority.
+  Lower priority (Example: `-1`) means that it will appear later on the desktop.
 
 # Custom Modifier Values
 
