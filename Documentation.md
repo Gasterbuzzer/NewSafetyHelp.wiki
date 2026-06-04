@@ -473,7 +473,7 @@ This is for main campaign consequence callers! For custom campaign, see how to a
 
 - "custom_campaign_attached" (Example: `"Name of the custom campaign"`): Name of the custom campaign to be included in.
 
-- "music_audio_clip_name" (Example: `music.wav`): The music file name. This is what gets played.
+- "music_audio_clip_name" (Example: `"music.wav"`): The music file name. This is what gets played.
 
 - "unlock_day" (Default: `0`) (Example: `1`): Music is allowed to play on any day.
   By providing an unlock day, this music can only play starting from that day onwards.
@@ -501,7 +501,7 @@ This is for main campaign consequence callers! For custom campaign, see how to a
 - "theme_custom_campaign_attached" (Example: `"Name of the custom campaign"`):
   Name of the custom campaign to be included in.
 
-- "theme_name" (Example: `Coolest Theme ever`): The name of the theme. Required for conditional themes.
+- "theme_name" (Example: `"Coolest Theme ever"`): The name of the theme. Required for conditional themes.
 
 - "theme_in_main_campaign" (Default: `false`) (Example: `true`): If the theme should be in the **main campaign** only.
 
@@ -647,7 +647,7 @@ This is for main campaign consequence callers! For custom campaign, see how to a
 
 ### Main Values
 
-- "modifier_custom_campaign_attached" (Example: `Name of the custom campaign`):
+- "modifier_custom_campaign_attached" (Example: `"Name of the custom campaign"`):
   Name of the custom campaign to be included in.
 
 ### Conditional Modifier
@@ -657,15 +657,30 @@ This is for main campaign consequence callers! For custom campaign, see how to a
 
 - "only_if_game_beaten" (Default: `false`): If this modifier should only apply after the game has been beaten.
 
-### Values to modify (More options to be added soon!)
+### Desktop Values
 
 - "desktop_username_text" (Example: `Bob`): Username shown on the desktop.
+
+- "video_player_desktop_wide_mode" (Default: `false`): If the desktop video player should be set to wide mode instead of
+  using 4:3. Use this feature if you wish to play video files that do no fit into 4:3 cleanly (Example: 16:10 or 16:9).
+
+- "date_label_custom_text" (Example: `"2019/11/17"`): Option to set the date to any custom string. It does not have to be
+  anything date related, you could simply let it show `"The cat dances"`.
+
+### Desktop Background Values
 
 - "desktop_backgrounds" (Example: `["cat.png", "dog.png"]`): Different desktop backgrounds.
   Will attempt to show the backgrounds in the same order as the unlock day if provided.
   If not, it will attempt to show it following the list.
 
-- "game_finished_desktop_background" (Example: `cat.png`): Image shown when the player has beaten the game.
+- "animated_desktop_backgrounds" (Example: `"test_video.mp4"` or `["cats.mp4", "dog.mov"]`): The different animated
+  desktop backgrounds. Must be videos. Use the same logic as the normal desktop image backgrounds.
+
+- "remove_background_with_animated_background" (Default: `false`): If we are using an animated background, the animated
+  background may not be large enough to cover the screen, so, if we provide a static desktop background, we can show it
+  in the background. This option disables this feature.
+
+- "game_finished_desktop_background" (Example: `"cat.png"`): Image shown when the player has beaten the game.
 
 - "disable_green_color_on_desktop" (Default: `false`): If you want to disable the green tint on the desktop background.
 
@@ -675,57 +690,117 @@ This is for main campaign consequence callers! For custom campaign, see how to a
 
 - "disable_desktop_logo" (Default: `false`): If to disable the logo that hovers above the desktop background.
 
-- "desktop_logo_image_name" (Example: `cat.png`):
+- "desktop_logo_image_name" (Example: `"cat.png"`):
   If you want to change the logo that hovers above the desktop background to a different image.
 
 - "desktop_logo_transparency" (Example: `0.2627`): Option to change the transparency of the logo.
   Note: This can also be done by setting the color.
 
-- "campaign_day_names"  (Example: `["First Day", "Second Day", "Funny name"]`):
+### In Game Values
+
+- "campaign_day_names" (Example: `["First Day", "Second Day", "Funny name"]`):
   List of different name days that get shown at the beginning of a workday.
+
+- "disable_phone_static" (Default: `false`): If to disable the phone static that plays when you are in a call.
 
 ### Desktop Program Modifier Values
 
-- "rename_main_game_desktop_icon" (Example: `New main game desktop icon name`):
+- "rename_main_game_desktop_icon" (Example: `"New main game desktop icon name"`):
   The name of the game's icon on the desktop.
 
-- "main_game_desktop_icon_path" (Example: `cat.png`): Icon of the game on the desktop.
+- "main_game_desktop_icon_path" (Example: `"cat.png"`): Icon of the game on the desktop.
 
-- "show_mailbox_icon_on_desktop"  (Example: `false`): If to enable or disable the mailbox.
+
+- "show_mailbox_icon_on_desktop" (Example: `false`): If to enable or disable the mailbox.
   Please note, setting it to false will hide the icon on the desktop.
 
-- "show_entry_browser_icon_on_desktop"  (Example: `false`): If to enable or disable the entry browser.
-  Please note, setting it to false will hide the icon on the desktop.
-  This option is different from the custom campaign one.
+- "desktop_mailbox_image_name" (Example: `"two_cats.png"`): Changes the mailbox program icon to the provided valid image.
 
-- "show_scorecard_icon_on_desktop"  (Example: `true`): If to enable or disable scorecard.
-  Please note, setting it to false will hide the icon on the desktop.
-  This option is different from the custom campaign one.
+- "rename_mailbox_program" (Example: `"Home Safety Mailbox"`): Renames the mailbox program to different name.
 
-- "show_artbook_icon_on_desktop"  (Example: `false`): If to enable or disable artbook.
-  Please note, setting it to false will hide the icon on the desktop.
-  This option is different from the custom campaign one.
+- "desktop_mailbox_program_title" (Example: `"Home Safety Mailbox"`): Renames the title of the mailbox (when the window is
+  open) to the given name.
 
-- "show_arcade_icon_on_desktop"  (Example: `true`): If to enable or disable arcade.
+
+- "show_entry_browser_icon_on_desktop" (Example: `false`): If to enable or disable the entry browser.
   Please note, setting it to false will hide the icon on the desktop.
   This option is different from the custom campaign one.
 
-- "desktop_credits_image_name"  (Example: `two_cats.png`): Changes the credits program icon to the provided valid image.
+- "desktop_entry_browser_image_name" (Example: `"two_cats.png"`): Changes the entry browser program icon to the provided
+  valid image.
 
-- "desktop_mailbox_image_name"  (Example: `two_cats.png`): Changes the mailbox program icon to the provided valid image.
+- "rename_entry_browser_program" (Example: `"Home Safety Entry Browser"`): Renames the entry browser program to different name.
 
-- "desktop_entry_browser_image_name"  (Example: `two_cats.png`):
-  Changes the entry browser program icon to the provided valid image.
+- "desktop_entry_browser_program_title" (Example: `"Home Safety Entry Browser"`): Renames the title of the entry browser (
+  when the window is open) to the given name.
 
-- "desktop_options_image_name"  (Example: `two_cats.png`): Changes the options program icon to the provided valid image.
 
-- "desktop_artbook_image_name"  (Example: `two_cats.png`):
+- "show_scorecard_icon_on_desktop" (Example: `true`): If to enable or disable scorecard.
+  Please note, setting it to false will hide the icon on the desktop.
+  This option is different from the custom campaign one.
+
+- "desktop_scorecard_image_name" (Example: `"two_cats.png"`):
+  Changes the scorecard program icon to the provided valid image.
+
+- "desktop_scorecard_program_image_name" (Example: `"Weekly Report"`): Renames the weekly report / scorecard program to a given name.
+
+- "desktop_scorecard_program_title" (Example: `"Weekly Report"`): Renames the weekly report / scorecard window title to a given name.
+
+
+- "show_artbook_icon_on_desktop" (Example: `false`): If to enable or disable artbook.
+  Please note, setting it to false will hide the icon on the desktop.
+  This option is different from the custom campaign one.
+
+- "desktop_artbook_image_name" (Example: `"two_cats.png"`):
   Changes the artbooks program icon to the provided valid image.
 
-- "desktop_arcade_image_name"  (Example: `two_cats.png`): Changes the arcade program icon to the provided valid image.
+- "rename_artbook_program" (Example: `"Small Book"`): Renames the artbook program to a given name.
 
-- "desktop_scorecard_image_name"  (Example: `two_cats.png`):
-  Changes the scorecard program icon to the provided valid image.
+- "desktop_artbook_program_title" (Example: `"Small Book"`): Renames the artbook window title to a given name.
+
+
+- "show_arcade_icon_on_desktop" (Example: `true`): If to enable or disable arcade.
+  Please note, setting it to false will hide the icon on the desktop.
+  This option is different from the custom campaign one.
+
+- "desktop_arcade_image_name" (Example: `"two_cats.png"`): Changes the arcade program icon to the provided valid image.
+
+- "rename_arcade_program" (Example: `"Arcade and not training mode"`): Renames the arcade desktop program name to a given
+  name.
+
+
+- "artbook_page_titles" (Example: `"All Pages"` or `["First Page", "Second Page"]`): Either a list of titles or you
+  provide a single string for all pages to have the same title.
+
+- "artbook_page_descriptions" (Example: `"Description on all pages"` or
+  `["First Description on Page One", "Second Description on Page Two"]`): The description of the artbook page. If you
+  provide a list, each element represent the description for that page in order. If you only provide a single
+  description (not as a list), it will make every page have the provided description.
+
+- "artbook_page_first_images" (Example: `["cat.png", "test.jpg"]`) A list of images to show on the different artbook
+  pages. Can be empty.
+
+- "artbook_page_second_images" (Example: `["cat.png", "test.jpg"]` or `["", "cat.png", ""]`) If you provide a first
+  image, you can also show a second image on the same page. If you wish to skip a page (not provide a second image for a
+  page) simply provide an empty string (i.e. `""`).
+
+
+- "desktop_credits_image_name" (Example: `"two_cats.png"`): Changes the credits program icon to the provided valid image.
+
+- "desktop_credits" (Example: `"We thank Nick Lives for the game and every..."`): Contents of the desktop credits.
+
+- "hide_desktop_credits" (Default: `false`): If to hide the desktop credits.
+
+- "rename_credits_program" (Example: `"Credits and Life Story Document"`): Renames the credits program on the desktop to
+  a given name.
+
+
+- "rename_options_program" (Example: `"Special Settings"`): Renames the option program on the desktop to a given name.
+
+- "desktop_options_program_title" (Example: `"Special Settings"`): Renames the option program window name to a given name.
+
+- "desktop_options_image_name" (Example: `"two_cats.png"`): Changes the options program icon to the provided valid image.
+
 
 ***
 
