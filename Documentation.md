@@ -1,6 +1,8 @@
 List of all available JSON Keys \
 If you do not know how to use a specific option, check out its corresponding guide.
 
+---
+
 # Custom Entry Values
 
 ### Main Values
@@ -107,6 +109,8 @@ This is for main campaign consequence callers! For custom campaign, see how to a
   If the ID already exists, it will instead replace it.
   **I do not recommend** using this to replace it unless you are replacing an entry in a complicated matter.
   Use the replace option in the advanced section instead!
+
+---
 
 # Custom Campaign Values
 
@@ -256,6 +260,8 @@ This is for main campaign consequence callers! For custom campaign, see how to a
   The default theme to apply automatically for the custom campaign.
   If this fails, try resetting the custom campaign or select it yourself manually in the settings menu.
 
+---
+
 # Custom Caller in Custom Campaign
 
 ### Main Values
@@ -349,6 +355,8 @@ This is for main campaign consequence callers! For custom campaign, see how to a
 - "custom_caller_monster_id" (Example: `34`): ID of the monster to be attached to. Avoid using if possible.
   Should only be used in the main campaign unless you can guarantee that it will bind correctly.
 
+---
+
 # Custom Email Values
 
 ### Main Values
@@ -416,6 +424,8 @@ This is for main campaign consequence callers! For custom campaign, see how to a
   the given URL in the browser. Please be aware, that there are safety constraint in place to prevent misuse. Please do
   not use this for any unwanted interactions, as I may remove this, if it becomes misused.
 
+---
+
 # Custom Video Values
 
 ### Main Values
@@ -467,6 +477,8 @@ This is for main campaign consequence callers! For custom campaign, see how to a
   priority means that it will appear (order) on the desktop first. Lower priority (Example: `-1`) means that it will
   appear (order) later on the desktop.
 
+---
+
 # Custom Music Values
 
 ### Main Values
@@ -493,6 +505,8 @@ This is for main campaign consequence callers! For custom campaign, see how to a
 - "end_range" (Example: `70.5` or `[20, 30.8, 80.1]`): End of the intermission music. If only a single value, it will
   always end at that value. If two in a list, it will pick a random end between the two values. If three or more values are in the
   list, it will pick one of the elements in the list as the end value.
+
+---
 
 # Custom Theme Values
 
@@ -530,6 +544,8 @@ This is for main campaign consequence callers! For custom campaign, see how to a
 - "attached_to_theme": (Example: "Default Custom Campaign Theme"): If you have a conditional theme,
   you must make sure it's attached to a general theme for fallback. This option lets you attach it to a named theme.
 
+---
+
 # Custom Ringtone Values
 
 ### Main Values
@@ -554,6 +570,8 @@ This is for main campaign consequence callers! For custom campaign, see how to a
 - "ringtone_chance" (Default: `1.0`) (Example: `0.7`): Requires "is_append_ringtone". The chance for a ringtone gets
   picked. For example, if you provide 0.7 and another ringtone with 1.0. Then there is a 42% chance for the 0.7 ringtone
   to appears (0.7/1.7).
+
+---
 
 # Custom Cutscene Values
 
@@ -595,6 +613,8 @@ This is for main campaign consequence callers! For custom campaign, see how to a
   priority means that it will be checked first. Lower priority (Example: `-1`) means that it will
   be checked last. This shouldn't usually be used, but it helps order the decision order of cutscenes with the exact
   same requirements.
+
+---
 
 # Custom Text File Values
 
@@ -642,6 +662,8 @@ This is for main campaign consequence callers! For custom campaign, see how to a
 - "text_file_order_priority" (Example: `2` or `-7`) (Default: `0`): Ordering of the text file on the desktop. Higher
   priority means that it will appear sooner than other text files with the same priority.
   Lower priority (Example: `-1`) means that it will appear later on the desktop.
+
+---
 
 # Custom Modifier Values
 
@@ -703,6 +725,8 @@ This is for main campaign consequence callers! For custom campaign, see how to a
 
 - "disable_phone_static" (Default: `false`): If to disable the phone static that plays when you are in a call.
 
+- "show_accuracy_display" (Default: `false`): If to display the accuracy of the day while playing.
+
 ### Desktop Program Modifier Values
 
 - "rename_main_game_desktop_icon" (Example: `"New main game desktop icon name"`):
@@ -716,7 +740,7 @@ This is for main campaign consequence callers! For custom campaign, see how to a
 
 - "desktop_mailbox_image_name" (Example: `"two_cats.png"`): Changes the mailbox program icon to the provided valid image.
 
-- "rename_mailbox_program" (Example: `"Home Safety Mailbox"`): Renames the mailbox program to different name.
+- "rename_mailbox_program" (Example: `"Home Safety Mailbox"`): Renames the mailbox program to a different name.
 
 - "desktop_mailbox_program_title" (Example: `"Home Safety Mailbox"`): Renames the title of the mailbox (when the window is
   open) to the given name.
@@ -729,10 +753,10 @@ This is for main campaign consequence callers! For custom campaign, see how to a
 - "desktop_entry_browser_image_name" (Example: `"two_cats.png"`): Changes the entry browser program icon to the provided
   valid image.
 
-- "rename_entry_browser_program" (Example: `"Home Safety Entry Browser"`): Renames the entry browser program to different name.
+- "rename_entry_browser_program" (Example: `"Home Safety Entry Browser"`): Renames the entry browser program to a different name.
 
-- "desktop_entry_browser_program_title" (Example: `"Home Safety Entry Browser"`): Renames the title of the entry browser (
-  when the window is open) to the given name.
+- "desktop_entry_browser_program_title" (Example: `"Home Safety Entry Browser"`): Renames the title of the entry browser 
+  (when the window is open) to the given name.
 
 
 - "show_scorecard_icon_on_desktop" (Example: `true`): If to enable or disable scorecard.
@@ -774,7 +798,7 @@ This is for main campaign consequence callers! For custom campaign, see how to a
 
 - "artbook_page_descriptions" (Example: `"Description on all pages"` or
   `["First Description on Page One", "Second Description on Page Two"]`): The description of the artbook page. If you
-  provide a list, each element represent the description for that page in order. If you only provide a single
+  provide a list, each element represents the description for that page in order. If you only provide a single
   description (not as a list), it will make every page have the provided description.
 
 - "artbook_page_first_images" (Example: `["cat.png", "test.jpg"]`) A list of images to show on the different artbook
@@ -801,6 +825,69 @@ This is for main campaign consequence callers! For custom campaign, see how to a
 
 - "desktop_options_image_name" (Example: `"two_cats.png"`): Changes the options program icon to the provided valid image.
 
+### Timed Caller Values
+
+- "use_clock_instead_of_timer" (Default: `false`): If the timed caller should show an analog clock instead of a digital clock.
+
+
+- "caller_digital_clock_tick_rate" (Example: `1` or `5.5`): Update rate at which the digital clock should update its values. If
+  at 1 second, it will update every 1 second. If, for example, we have it at 10 seconds, it will update every 10 seconds.
+- "caller_analog_clock_tick_rate" (Example: `0.05` or `1`): Update rate at which the analog clock should move the clock handle.
+  If at 0.1 seconds, it will move the clock handle every 0.1 seconds. If, for example, we have it at 1 second, it will
+  move the clock handle every second.
+
+
+- "timed_caller_disconnect_message" (Example: `"CALLER DISCONNECTED: CONNECTION LOST"`): Message to show after a timed
+  caller timed out (the player did not answer in time).
+
+
+- "timed_caller_start_audio_name" (Example: `"bell.wav"`): Sound effect played at the start of the timed caller.
+- "timed_caller_half_point_audio_name" (Example: `"pipe.wav"`): Sound effect played at the half point of the timed caller.
+- "timed_caller_critical_audio_name" (Example: `"critical_sound.wav"`): Sound effect played close to the end of the
+  timed caller when time is running out.
+
+
+- "timed_caller_base_clock_image_name" (Example: `"clock_image.png"`): Image of the clock without the clock handle.
+- "timed_caller_clock_hand_image_name" (Example: `"clock_image.png"`): Image of the clock handle.
+
+
+- "timed_caller_profile_clock_size" (Default: `57.5`) (Example: `25`): How large the analog clock should be. (This
+  refers to the clock on the caller window).
+- "timed_caller_profile_clock_size_multiplier" (Default: `1`) (Example: `2`): By how much we should multiply the size
+  for. (This refers to the clock on the caller window).
+- "timed_caller_profile_clock_vertical_spacing" (Default: `5`) (Example: `10`): By how much the clock should be spaced
+  vertically. Zero (`0`) would mean that it is exactly on the corner. (This refers to the clock on the caller window).
+- "timed_caller_profile_clock_horizontal_spacing" (Default: `5`) (Example: `10`): By how much the clock should be spaced
+  horizontally. Zero (`0`) would mean that it is exactly on the corner. (This refers to the clock on the caller window).
+
+### Final Cutscene Values
+
+- "final_cutscene_fade_to_black" (Default: `true`): If the final cutscene should fade to black.
+
+
+- "final_cutscene_shake" (Default: `true`): If the final cutscene should shake the screen while fading.
+
+
+- "final_cutscene_glitch_sounds" (Default: `true`): If the final cutscene should play the glitch sound effects while fading.
+
+
+- "final_cutscene_prevent_clicks" (Default: `true`): If the final cutscene should prevent the user from clicking things.
+
+
+- "final_cutscene_fade_to_black_duration" (Default: `3`) (Example: `5`): How long the fade to black should be.
+- "final_cutscene_extra_fade_to_black_duration" (Default: `1`) (Example: `5`): After the fade to black finished, this
+  extra duration waits for a few seconds before playing the final cutscene.
+
+
+- "final_cutscene_audio_name" (Example: `"dance_music.wav"`): Custom audio to play while the end cutscene is fading to
+  black.
+- "final_cutscene_stop_audio_after_fade" (Default: `true`): If the final cutscene sounds should stop playing the sound
+  effects after the fade has finished.
+
+### Helper Values
+
+- "skip_desktop_loading" (Default: `false`): If enabled, this option allows skipping the desktop loading screen (OS
+  boot sequence).
 
 ***
 
