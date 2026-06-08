@@ -2,10 +2,10 @@
 
 This following section will cover all the basics on how to create a custom campaign for **NewSafetyHelp**.\
 Please be aware that this will require some [basic entry creation](Your-first-Entry) knowledge. \
-I will be skip explaining the syntax and [installation](Installation) on this page. \
+I will skip explaining the syntax and [installation](Installation) on this page. \
 This section will not cover creating custom entries / monsters,
 but will tell you how to attach it to a custom campaign. \
-So, if you haven't made your first entry yet, I highly recommend to check that out first. 
+So, if you haven't made your first entry yet, I highly recommend checking that out first. 
 
 ## Creating the custom campaign
 
@@ -14,7 +14,7 @@ Similar to how we created a simple entry, we also have to create a `.json` file 
 This will contain the options and settings for your custom campaign.
 
 A simple custom campaign should look like this
-(Don't forget syntax containing: braces `{}`, commas `,`, the quotation marks `""` and the colon `:`):
+(Don't forget syntax containing: braces `{}`, the commas `,`, the quotation marks `""` and the colon `:`):
 
 ```JSON
 {
@@ -36,7 +36,7 @@ The first line:
 ```
 
 Is the internal name of the campaign.
-It is best not to use the same internal name as others campaigns, as this could lead to mix-ups.
+It is best not to use the same internal name as other campaigns, as this could lead to mix-ups.
 This is also the name that entries, videos, emails,
 and callers will need to be associated with the correct custom campaign.
 
@@ -99,17 +99,17 @@ An example of a syntax problem in your file is:
 <img width="830" height="15" alt="image" src="https://github.com/user-attachments/assets/5f0c8c0c-e609-4d0f-947d-070774e46349"/>
 
 
-As you can see, the mod was unable of reading the provided JSON file. 
+As you can see, the mod was unable to read the provided JSON file. 
 This could be due to a comma or quotation mark missing.
 So make sure to look for any red errors in the console if things do not work.
 
-Another type of `error` are warnings. These tell you that something is missing or wrongly provided.
-These don't necessarily mean that something is wrong, but that something could go wrong or unexpected if not fixed. 
+A different type of errors are warnings. These tell you that something is missing or wrongly provided.
+These don't necessarily mean that something is wrong, but that something could go wrong or unexpectedly if not fixed. 
 Here you can see an example of providing a conflicting option.
 This can happen in cases, such as having a warning caller 
-(A caller that call the player if you get too many answers wrong) 
-and that caller being normal caller at the same time. \
-In such case you would see the following:
+(A caller that calls the player if you get too many answers wrong) 
+and that caller being a normal caller at the same time. \
+In such a case, you would see the following:
 
 <img width="1217" height="20" alt="image" src="https://github.com/user-attachments/assets/2793cec6-49d8-42aa-b7e3-c64466b48b06"/> 
 
@@ -118,11 +118,11 @@ and you don't see any errors or even warnings, it could be a silent fail (Meanin
 
 This could mean that you may be missing a caller after the current one. Just make sure you aren't forgetting something.
 
-If everything worked fine (no red errors) but it isn't working. Then don't hesitate to ask others or even me for help.
+If everything worked fine (no red errors), but it isn't working. Then don't hesitate to ask others or even me for help.
 
 I know there are a lot of new things to learn. 
 Don't worry, take your time. You don't need to know everything now,
-so feel free to try out and only return once you have some questions.
+so feel free to try it out and only return once you have some questions.
 
 Later you might find testing 80 different callers in your custom campaign a bit exhausting,
 especially if you don't remember all the answers. 
@@ -136,7 +136,7 @@ even if you provided the wrong answer (Just don't forget to disable it for other
 ## Custom Campaign Basic Features
 
 Just as the main campaign uses existing videos, emails, and entries, we might wish to include or exclude them. \
-Per default, all emails and videos are removed, but not the entries. 
+By default, all emails, and videos are removed, but not the entries. 
 But if you wish to remove the default entries or include the emails and videos again, you can use the following options:
 
 ```JSON
@@ -175,7 +175,7 @@ For adjusting the game over and warning threshold, you can use:
 
 The default is 60. 
 Which means that if you have less than or equal to 60% of calls wrong, it will then trigger a warning,
-and if it is the end of the day it will also trigger the game over.
+and if it is the end of the day, it will also trigger the game over.
 
 To set how many calls with entries attached are required until a warning can appear,
 one must do it in the following way:
@@ -190,7 +190,7 @@ As an example, the first number “3” means that for the warning to appear, on
 This does not mean you need to get 3 wrong, but the 3 can be a mixture of correct and wrongly answered callers. 
 What matters is the warning threshold we provided before. 
 If the 3 callers are the only callers, and we get 2 wrong and 1 correct,
-it will cause the warning caller to trigger (at 60% threshold) after the third caller.
+it will cause the warning caller to trigger (at a 60% threshold) after the third caller.
 
 After this, now let's see the perhaps more interesting option. Cutscene videos!
 One can now provide a video to play instead of the default after either a game over or normal game ending.
@@ -210,7 +210,7 @@ Now let us move to adding callers into the custom campaign.
 
 ## Adding your first caller
 
-Now after you have created your custom campaign it's time to add callers to it. 
+Now, after you have created your custom campaign, it's time to add callers to it. 
 For this, create a new JSON file (`newCaller.json`) and call it whatever you wish. 
 Just know that each custom caller must have their own file. 
 
@@ -233,7 +233,7 @@ The line `custom_campaign_attached` allows you to provide a name for the custom 
 (This refers to the internal name and not the desktop name). \
 The option `order_in_campaign` is to set the order it should appear in. 
 If it is the first caller, you provide a 0. 
-If the caller is the second, you provide the number 1, up until your nth caller which will have the order `n - 1`. 
+If the caller is the second, you provide the number 1, up until your nth caller, which will have the order `n - 1`. 
 Make sure you don't forget to start at 0! 
 And also don't forget to include all numbers without any gaps, so if you provide caller 0 and caller 2,
 you also need to provide caller 1, or else it won't work.
@@ -343,7 +343,7 @@ but if you wish to use different warning callers for different days, you can pro
 "warning_caller_day": 2
 ```
 
-Which will make the warning caller only appear on the second (2) day. 
+Which will make the warning caller only appear on the second (`2`) day. 
 That means you can have multiple warning callers for each different day 
 and even one warning caller for all days except the ones you provided.
 It will always prioritize the warning callers with a day provided over general warning callers.
@@ -364,7 +364,7 @@ Similar to warning callers, if you don't provide the day,
 it will apply for each day and will be overridden by other game-over callers if they provide a day.
 
 And that is all for custom callers! 
-The next section will shortly cover on how to add your already / or soon to be monsters to the custom campaign.
+The next section will shortly cover how to add your already / or soon-to-be monsters to the custom campaign.
 
 ## Add your custom monsters into the campaign
 
@@ -377,10 +377,10 @@ Now after you have created your entry, all you have to do is add the following l
 "attached_custom_campaign_name" : "Name of custom campaign"
 ```
 
-With this line you attach the entry to the custom campaign.
+With this line, you attach the entry to the custom campaign.
 Meaning that it won't be available for the main campaign.
 Please note if you didn't see the caller section,
-is that the name of the custom campaign is the internal name and not the desktop name.
+the name of the custom campaign is the internal name and not the desktop name.
 
 A small tip for those interested: replacing an entry / monster is also possible in custom campaigns!
 
@@ -404,13 +404,13 @@ Please note that the `replace_entry` flag is required if you wish to delete an e
 
 And that is all. 
 Now the entry / monster will be available in the custom campaign. \
-If you wish how to add even more content to your custom campaign, simply head to the next page.
+If you wish to know how to add even more content to your custom campaign, simply head to the next page.
 
 ## Section End
 
-And that all the basics for your very own custom campaign. \
+And that is all the basics you need for your very own custom campaign. \
 Let's hope you found it at least a bit useful and could learn how to create your own custom campaign. \
-The [next page](https://github.com/Gasterbuzzer/NewSafetyHelp/wiki/Customize-your-Custom-Campaign) shows a few more customization options and how to add more emails, music and much more to your 
+The [next page](https://github.com/Gasterbuzzer/NewSafetyHelp/wiki/Customize-your-Custom-Campaign) shows a few more customization options and how to add more emails, music, and much more to your 
 custom campaign.
 If you want every option displayed in a cleaner matter, you can check the 
 [documentation](Documentation) for a list of all used and available features. \
