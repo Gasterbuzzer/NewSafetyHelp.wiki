@@ -31,4 +31,6 @@
   * [Custom Music](Documentation#custom-music-values)
   * [Custom Themes](Documentation#custom-theme-values)
   * [Custom Ringtone](Documentation#custom-ringtone-values)
+  * [Custom Cutscene](Documentation#custom-cutscene-values)
+  * [Custom Text File](Documentation#custom-text-file-values)
   * [Custom Modifier](Documentation#custom-modifier-values)
