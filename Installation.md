@@ -11,7 +11,7 @@ Alternative Download Page: ﻿[MelonLoader Releases](https://github.com/LavaGang
 You can choose any version, though preferably the latest.
 
 3. Move **NewSafetyHelp.dll** (From ﻿[Releases](https://github.com/Gasterbuzzer/NewSafetyHelp/releases)) to the new **Mods** folder in your Games Directory. 
-You can find your games Mod folder by pressing the folder icon, MelonLoader.
+You can find the game's Mod folder by pressing the folder icon, MelonLoader.
 (Alternatively: Right mouse click the game in Steam → Select Manage → Select Browse Local Files)
 
 4. Start your game and enjoy.
@@ -29,7 +29,7 @@ This can be found by pressing the folder symbol while having Home Safety Hotline
 Or: Right mouse click the game in Steam with → Manage → Browse Local Files
 )
 
-4. Inside the UserData Folder open up the NewSafetyHelp folder (If it doesn't exist yet, start the game once). 
+4. Inside the UserData Folder, open up the NewSafetyHelp folder (If it doesn't exist yet, start the game once). 
 Here you can unzip the ZIP file.
 This should create a new folder, where all the custom content is located at.
 

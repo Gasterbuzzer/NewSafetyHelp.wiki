@@ -1,15 +1,15 @@
-# Your first Entry
+# Your First Entry
 
 This following section will cover all the basics on how to create a new entry for **NewSafetyHelp**.
 
 ## Setup
 
-But first a small section on how to set up a new entry.
+But first, a small section on how to set up a new entry.
 
 First, please make sure the mod is correctly installed. \
 That means [MelonLoader](https://melonwiki.xyz/#/?id=requirements) installed and the [NewSafetyHelp](https://github.com/Gasterbuzzer/NewSafetyHelp/releases) ".dll" file moved to the mod's folder. \
 After this, launch the game at least once. 
-This will ensure that it is correctly setup and all the necessary files are created.
+This will ensure that it is correctly set up and all the necessary files are created.
 
 You can find the game's folder via Steam 
 (Right-click the game and choose "**Manage**" and then "**Browse local files**")
@@ -17,12 +17,12 @@ or by pressing the folder icon in the MelonLoader Installer.\
 Here, navigate to **UserData**:\
 ![FolderSelect](https://github.com/user-attachments/assets/39dff4ab-2753-49b1-bc6b-3bb170bef1fa)
 
-A folder named **NewSafetyHelp** should be here, if not, launch the game once.
-The inside of this folder should be empty if no extra usermods or entries were installed.\
+A folder named **NewSafetyHelp** should be here. If not, launch the game once.
+The inside of this folder should be empty if no extra user mods or entries were installed.\
 ![UserDataInside](https://github.com/user-attachments/assets/a52a4957-e877-41b4-ab7c-cd624a34fc25)
 
-Here we can create any new folder which can hold any amount of entries and custom content. \
-We do require to create a folder (inside this empty folder), but you are free to name it anything.\
+Here we can create any new folder that can hold any amount of entries and custom content. \
+We do require creating a folder (inside this empty folder), but you are free to name it anything.\
 Step inside the newly created folder and create a new text file: \
 ![NewTXT](https://github.com/user-attachments/assets/e5453d3d-df99-47b7-947d-6d4ecfaca030)
 
@@ -31,13 +31,14 @@ JSON is a human-readable format, that machines also understand. \
 If you cannot see the ".txt" either enable it under [Folder Options](https://support.microsoft.com/en-us/windows/common-file-name-extensions-in-windows-da4a4430-8e76-89c5-59f7-1cdbbc75cb01#id0ebf=windows_11) 
 (Recommended) or open the file and make sure to save it as a ".json" file by writing it to the end of the file name. \
 In case the file ending (extension) is hidden for you, see the image, 
-which shows where you can disable the hiding of file extension (Folder Options): \
+which shows where you can disable the hiding of file extensions (Folder Options): \
 ![hiddenfolder](https://github.com/user-attachments/assets/aafef095-9bc7-413b-8045-14e6788f02f5) \
 
 After converting or creating the JSON file, it should look like this: \
 ![image](https://github.com/user-attachments/assets/1aaa3d76-5a0d-4826-8dde-9271df828b89)
 
-Open the file with your preferred editor (for example: Notepad) and insert the following lines for a simple entry in the game.
+Open the file with your preferred editor (for example, Notepad++ or Visual Studio Code) 
+and insert the following lines for a simple entry in the game.
 Before we continue, please know that "Entry", simply means "Monster" or "Creature" in the game. 
 We simply call it entry, because it's an entry in the list of monsters.
 Going back to the JSON:
@@ -137,7 +138,7 @@ Now, after adding one or two phobias, our file looks like this (a new line added
 
 In the JSON file, the name of the file with its extension must be provided. 
 This ensures that they are correctly imported. Not all formats are supported, but most modern and most used are.
-If your image or audio isn't loading, you can find a list of supported audio files here: ([Audio Types](https://docs.unity3d.com/ScriptReference/AudioType.html), [Image and other File Types](https://docs.unity3d.com/Manual/AssetTypes.html))
+If your image or audio isn't loading, you can find a list of supported audio files here: ([Audio Types](https://docs.unity3d.com/ScriptReference/AudioType.html), [Image, and other File Types](https://docs.unity3d.com/Manual/AssetTypes.html))
 
 Excluding the audio and the image,
 you should see a new entry appear in the game that looks like this (Renamed to "Random Name" for example):
@@ -155,8 +156,8 @@ We can set the entry to unlock on day 3 with the following line:
 ```
 
 The game also supports some accessibility features that automatically hides any image that may contain a phobia. \
-I recommend doing so, since it will allow others to also enjoy your custom entries. 
-Every phobia is set to false by default, so no need to mention or add every single one. (Only add those you need) \
+I recommend doing so since it allows others to also enjoy your custom entries. 
+Every phobia is set to false by default, so there is no need to mention or add every single one. (Only add those you require) \
 Here is a list of all available phobias and how to enable them. 
 They can hold either the value `true` or `false`.
 Which is different to the strings (text) we previously had which required the double quotes.
@@ -203,7 +204,7 @@ The first line:
 "include_campaign": true
 ```
 
-Allows us to enable the caller for main campaign, if not provided it will assume it's only for arcade/training mode.
+Allows us to enable the caller for the main campaign. If not provided, it will assume it's only for arcade/training mode.
 Since the internals of the game call it "arcade", we stick to that name, but it just means the training mode.
 
 Let's get back to the caller, similar to how we can set the name and the description,
@@ -221,16 +222,18 @@ And again, we can set the audio and the image of the caller:
 ```
 
 Now let us see a more advanced caller and how to test it. \
-The caller has a random chance to replace the actual caller, we can adjust the chance to a higher one,
-we can set it to 100% (1.0) for example:
+The caller has a random chance to replace the actual caller. We can adjust the chance to a higher one.
+By setting it to 100% (1.0), we get:
 ```JSON
 "caller_chance": 1.0
 ```
 
-Per default, the callers can appear every time you restart the game. But for immersion, you may want it to instead only call once. 
-With the below option, you can se the entry caller to only call once and never again (Until you set it back to true).
+By default, the callers can appear every time you restart the game. 
+But for immersion, you may want it to instead only call once. 
+With the below option, you can set the entry caller to only call once and never again (Until you set it back to true).
 (Like the phobia section, we can provide either true or false (Default: true)). \
-Here we set the caller to only call once, you can skip this for now, since we are still testing:
+Here we set the caller to only call once. \
+**PS: You can skip this for now, since we are still testing:**
 ```JSON
 "allow_calling_again_over_restarts": false
 ```
@@ -244,11 +247,13 @@ We can provide either one of these:
 "only_dlc": true,
 "include_dlc": true
 ```
-The only DLC option means the entry will only appear in the DLC, while include DLC means to also be included it in the DLC.
+The only DLC option means the entry will only appear in the DLC,
+while `"include_dlc"` means to also include it in the DLC along with the base campaign.
 
-Since the original caller may call back after a being provided a wrong answer (Consequence Caller),
-you can also provide a caller profile that call. Again, this is for the main campaign and not custom campaigns.
-This works the same as it works for the normal caller other than not requiring to provide a chance (since it will always happen):
+Since the original caller may call back after being provided a wrong answer (Consequence Caller),
+you can also provide a caller profile for that call. Again, this is for the main campaign and not custom campaigns.
+This works the same as it works for the normal caller, 
+other than not requiring to provide a chance (since it will always happen):
 
 ```JSON
 "consequence_caller_name": "Consequence Caller Name Here",
@@ -270,7 +275,7 @@ We do so by providing the `replace_entry` tag:
 "replace_entry": true
 ```
 If true, it will replace the entry with the provided name. 
-So for example if we wish to replace the Animation entries description, we would create the following file:
+So, for example, if we wish to replace the Animation entries description, we would create the following file:
 
 ```JSON
 {
@@ -286,4 +291,4 @@ Now, the "Animation" entry should look like this (I also added a hat to it):
 And that covers how to create a monster! \
 If you want to read what each tag does in a quick overview, then feel free to check out the documentation.  \
 If you want to dig deeper into JSON, here is a small tutorial: [JSON Tutorial](https://www.w3schools.com/js/js_json_intro.asp). \
-Have fun creating your new Monsters!
+Have fun creating your new monsters!

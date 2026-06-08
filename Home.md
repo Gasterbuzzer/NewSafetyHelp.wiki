@@ -16,6 +16,6 @@ The section after that will explain how to create a simple entry for the game.
 
 And for the brave, there is a section on how to create an entire custom campaign.
 
-At the end you can find a list of all the available features in the mod.
+At the end, you can find a list of all the available features in the mod.
 
 </div>
