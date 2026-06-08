@@ -69,7 +69,7 @@ If you wish to add a new line or option,
 just add it below the lowest line and make sure that it stays between the curly brackets. \
 And don't forget to use commas! \
 For now, we ignore what exactly it means,
-but notice that every line (execpt the last) has a comma at the end:
+but notice that every line (except the last) has a comma at the end:
 ```JSON
 {
   "entry_name": "A monster name",
