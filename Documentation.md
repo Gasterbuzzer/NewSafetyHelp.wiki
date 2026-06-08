@@ -61,7 +61,7 @@ If you do not know how to use a specific option, check out its corresponding gui
 
 - "caller_audio_clip_name" (Example: `"sound.wav"`): Audio played when called for this entry.
 
-### Caller Main Campaign Values (Values of the caller for the entry) (Requires include_campaign to be true)
+### Caller Main Campaign Values (Values of the caller for the entry) (Requires "include_campaign" to be true)
 
 This is for main campaign callers! For custom campaigns, see how to add custom callers.
 
@@ -82,9 +82,9 @@ This is for main campaign callers! For custom campaigns, see how to add custom c
   If set to `false`, it would prevent you from getting that call again
   (Setting this to `true` or not providing the option will reset the previous save for it).
 
-### Consequence Main Campaign Values (Values of the caller for the entry after the player got it wrong) (Requires include_campaign to be true)
+### Consequence Main Campaign Values (Values of the caller for the entry after the player got it wrong) (Requires "include_campaign" to be true)
 
-This is for main campaign consequence callers! For custom campaign, see how to add custom callers.
+This is for main campaign consequence callers! For custom campaigns, see the section on how to add custom callers.
 
 - "consequence_caller_audio_clip_name" (Example: `"sound.mp3"`):
   Audio played when called for this entry after the player got it wrong.
@@ -124,7 +124,7 @@ This is for main campaign consequence callers! For custom campaign, see how to a
 - "custom_campaign_desktop_name" (Example: `"Custom Campaign\nDesktop Name"`):
   Name of custom campaign on the desktop. This option is purely cosmetic!
 
-- "custom_campaign_icon_image_name" (Example: `"smug_cat.png"`): Image used for icon on the desktop.
+- "custom_campaign_icon_image_name" (Example: `"smug_cat.png"`): Image used for the icon on the desktop.
 
 - "custom_campaign_remove_main_entries" (Example: `true`) (Default: `false`):
   Removes all default entries / monsters from the custom campaign.
@@ -134,8 +134,8 @@ This is for main campaign consequence callers! For custom campaign, see how to a
 ### Caller
 
 - "waiting_time" (Example: `20` or `[5, 10]` or `[20, 30, 50]`) (Default: `[5, 30]`): Waiting time to choose for when
-  the next caller appears. If you provide a single value like 20s, it will be always 20s. If you have two values in a
-  list, it will choose between the 2 values. If you provide 3 or more, it will choose one of the values in the list.
+  the next caller appears. If you provide a single value like 20s, it will always be 20s. If you have two values in a
+  list, it will pick between the 2 values. Then, if you provide 3 or more, it will select one of the values in the list.
 
 ### Thresholds for Warning and Game Over
 
@@ -143,7 +143,7 @@ This is for main campaign consequence callers! For custom campaign, see how to a
   Threshold for when to trigger the game over screen at the end of the day. (Except the first day)
 
 - "custom_campaign_warning_threshold" (Default Value: `60`): Threshold for when to trigger a warning call.
-  As a reminder: it happens after a certain caller.
+  REMINDER: it happens after a certain caller.
 
 - "custom_campaign_threshold_amount" (Example: `[3, 2, 3, 4, 5, 7]`):  
   This refers to the amount of entry / monster callers that need to have called before the warning call happens.
@@ -245,7 +245,7 @@ This is for main campaign consequence callers! For custom campaign, see how to a
 
 - "arcade_always_active" (Default: `false`): Enables the arcade to be always accessible.
 
-- "always_show_skip_call_wait_time" (Default: `false`): Always enables the button which skips the call wait time.
+- "always_show_skip_call_wait_time" (Default: `false`): Always enables the button that skips the call wait time.
 
 - "skip_callers_correctly" (Example: `true`) (Default: `false`): Makes all callers always be correct,
   even if the answer provided was wrong.
@@ -314,7 +314,7 @@ This is for main campaign consequence callers! For custom campaign, see how to a
 - "gameover_caller_day" (Example: `1`): Similar to how warning caller day is provided.
   If the game over should happen on a specific day (except the first day), this caller will appear for the provided day.
   If you do not provide this option,
-  then this caller will appear for each day except if it already has a game over for that day.
+  then this caller will appear for each day, except if it already has a game over for that day.
 
 ### Accuracy Caller
 
@@ -352,7 +352,7 @@ This is for main campaign consequence callers! For custom campaign, see how to a
 - "include_in_main_campaign" (Default: `false`): If it is part of the main campaign.
   Cannot be in a custom campaign if set to `true`.
 
-- "custom_caller_monster_id" (Example: `34`): ID of the monster to be attached to. Avoid using if possible.
+- "custom_caller_monster_id" (Example: `34`): ID of the monster to be attached to. Avoid using it if possible.
   Should only be used in the main campaign unless you can guarantee that it will bind correctly.
 
 ---
@@ -385,15 +385,15 @@ This is for main campaign consequence callers! For custom campaign, see how to a
 
 - "email_unlock_threshold" (Example: `90`):
   If you wish to make the email unlock only if they unlocked at least a certain score on the previous day.
-  90 means 90% correct. (Please note, that this is a simple requirement, for more complicated requirements use the below
-  option)
+  90 means 90% correct. (Please note that this is a simple requirement. For more complicated requirements, use the
+  option below.)
 
 - "email_required_accuracy" (Example: `0.2` or `[0.2, 0.5, 0.1]`):
   The accuracy or multiple accuracies required for this email to be unlocked.
 
-- "email_accuracy_days" (Example: `1` or `[5, 2, 6]`): For which days the accuracy should be checked for. If for example
-  the required accuracy `[0.2, 0.5, 0.1]` with the days `[5, 2, 6]`, then it means that on day 5 the accuracy needs to
-  be 0.2 (20%), for day 2 it's 0.5 (50%) and for day 6 it's 0.1 (10%). Now if that can be combined with the check types
+- "email_accuracy_days" (Example: `1` or `[5, 2, 6]`): For which days the accuracy should be checked for. If, for example,
+  the required accuracy is set to `[0.2, 0.5, 0.1]` with the days `[5, 2, 6]`, then it means that on day 5 the accuracy needs to
+  be 0.2 (20%), for day 2 it's 0.5 (50%), and for day 6 it's 0.1 (10%). Now if that can be combined with the check types
   to check if greater or smaller or not equal.
 
 - "email_accuracy_check_type" (Example: `"eq"` or `["geq", "leq"]`): Defines what type of check should be performed. \
@@ -421,8 +421,8 @@ This is for main campaign consequence callers! For custom campaign, see how to a
   appears in the email list.
 
 - "email_click_url" (Example: `"www.google.com"`): When the player clicks on the email or video, this option will open
-  the given URL in the browser. Please be aware, that there are safety constraint in place to prevent misuse. Please do
-  not use this for any unwanted interactions, as I may remove this, if it becomes misused.
+  the given URL in the browser. Please be aware that there are safety constraints in place to prevent misuse. Please do
+  not use this for any unwanted interactions, as I may remove this if it becomes misused.
 
 ---
 
@@ -447,9 +447,9 @@ This is for main campaign consequence callers! For custom campaign, see how to a
 - "video_required_accuracy" (Example: `0.2` or `[0.2, 0.5, 0.1]`):
   The accuracy or multiple accuracies required for this video to be unlocked.
 
-- "video_accuracy_days" (Example: `1` or `[5, 2, 6]`): For which days the accuracy should be checked for. If for example
-  the required accuracy `[0.2, 0.5, 0.1]` with the days `[5, 2, 6]`, then it means that on day 5 the accuracy needs to
-  be 0.2 (20%), for day 2 it's 0.5 (50%) and for day 6 it's 0.1 (10%). Now if that can be combined with the check types
+- "video_accuracy_days" (Example: `1` or `[5, 2, 6]`): For which days the accuracy should be checked for. If, for example,
+  the accuracy is set to `[0.2, 0.5, 0.1]` with the days `[5, 2, 6]`, then it means that on day 5 the accuracy needs to
+  be 0.2 (20%), for day 2 it's 0.5 (50%), and for day 6 it's 0.1 (10%). Now if that can be combined with the check types
   to check if greater or smaller or not equal.
 
 - "video_accuracy_check_type" (Example: `"eq"` or `["geq", "leq"]`): Defines what type of check should be performed. \
@@ -469,7 +469,7 @@ This is for main campaign consequence callers! For custom campaign, see how to a
   caller to be correct or incorrectly answered for this to unlock. See above for an example.
 
 - "video_ignore_accuracy_checks" (Default: `false`): (This should only be used for testing) If this video should not use
-  the newer accuracy checks. (Always unlock on the unlock day and ignores accuracy checks)
+  the newer accuracy checks. (Always should unlock on the unlock day and ignore any accuracy checks)
 
 ### Advanced
 
@@ -499,12 +499,12 @@ This is for main campaign consequence callers! For custom campaign, see how to a
   Intermission music is a special music that instead plays between callers.
 
 - "start_range" (Example: `0.2` or `[0, 10]` or `[5, 10.5, 20]`): Start of the intermission music. If only a single
-  value, it will always start at that value. If two in a list, it will pick a random start between the two values.
-  If three or more values are in the list, it will pick one of the elements in the list as the start.
+  value, it will always start at that value. If values two are in a list, it will pick a random start between the two values.
+  Then, if three or more values are in the list, it will pick one of the elements in the list as the start.
 
 - "end_range" (Example: `70.5` or `[20, 30.8, 80.1]`): End of the intermission music. If only a single value, it will
-  always end at that value. If two in a list, it will pick a random end between the two values. If three or more values are in the
-  list, it will pick one of the elements in the list as the end value.
+  always end at that value. If two in a list, it will pick a random end between the two values. 
+  Then, if three or more values are in the list, it will pick one of the elements in the list as the end value.
 
 ---
 
@@ -569,7 +569,7 @@ This is for main campaign consequence callers! For custom campaign, see how to a
 
 - "ringtone_chance" (Default: `1.0`) (Example: `0.7`): Requires "is_append_ringtone". The chance for a ringtone gets
   picked. For example, if you provide 0.7 and another ringtone with 1.0. Then there is a 42% chance for the 0.7 ringtone
-  to appears (0.7/1.7).
+  to appear (0.7/1.7).
 
 ---
 
@@ -586,9 +586,9 @@ This is for main campaign consequence callers! For custom campaign, see how to a
 - "custom_cutscene_required_accuracy" (Example: `0.2` or `[0.2, 0.5, 0.1]`):
   The accuracy or multiple accuracies required for this cutscene to be selected.
 
-- "custom_cutscene_accuracy_days" (Example: `1` or `[5, 2, 6]`): For which days the accuracy should be checked for. If
-  for example the required accuracy `[0.2, 0.5, 0.1]` with the days `[5, 2, 6]`,
-  then it means that on day 5 the accuracy needs to be 0.2 (20%), for day 2 it's 0.5 (50%) and for day 6 it's 0.1 (10%).
+- "custom_cutscene_accuracy_days" (Example: `1` or `[5, 2, 6]`): For which days the accuracy should be checked for. If,
+  for example, the required accuracy is set to `[0.2, 0.5, 0.1]` with the days `[5, 2, 6]`,
+  then it means that on day 5 the accuracy needs to be 0.2 (20%), for day 2 it's 0.5 (50%), and for day 6 it's 0.1 (10%).
   Now if that can be combined with the check types to check if greater or smaller or not equal.
 
 - "custom_cutscene_accuracy_check_type" (Example: `"eq"` or `["geq", "leq"]`): Defines what type of check should be performed. \
@@ -633,9 +633,9 @@ This is for main campaign consequence callers! For custom campaign, see how to a
 - "text_file_required_accuracy" (Example: `0.2` or `[0.2, 0.5, 0.1]`):
   The accuracy or multiple accuracies required for this text file to appear.
 
-- "text_file_accuracy_days" (Example: `1` or `[5, 2, 6]`): For which days the accuracy should be checked for. If
-  for example the required accuracy `[0.2, 0.5, 0.1]` with the days `[5, 2, 6]`,
-  then it means that on day 5 the accuracy needs to be 0.2 (20%), for day 2 it's 0.5 (50%) and for day 6 it's 0.1 (10%).
+- "text_file_accuracy_days" (Example: `1` or `[5, 2, 6]`): For which days the accuracy should be checked for. If,
+  for example, the required accuracy is set to `[0.2, 0.5, 0.1]` with the days `[5, 2, 6]`,
+  then it means that on day 5 the accuracy needs to be 0.2 (20%), for day 2 it's 0.5 (50%), and for day 6 it's 0.1 (10%).
   Now if that can be combined with the check types to check if greater or smaller or not equal.
 
 - "text_file_accuracy_check_type" (Example: `"eq"` or `["geq", "leq"]`): Defines what type of check should be
