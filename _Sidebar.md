@@ -13,7 +13,7 @@
   * [Warning and Game Over Caller](Your-first-Custom-Campaign#warning-and-game-over-caller)
   * [Adding custom entries](Your-first-Custom-Campaign#add-your-custom-monsters-into-the-campaign)
 * [Customize your Custom Campaign](Customize-your-Custom-Campaign)
-  * [DEPRECATED (See Modifiers): Extra campaign customization](Customize-your-Custom-Campaign#more-custom-campaign-customization)
+  * [Extra campaign customization](Customize-your-Custom-Campaign#more-custom-campaign-customization)
   * [Adding custom emails](Customize-your-Custom-Campaign#add-custom-emails-into-the-campaign)
   * [Adding custom videos](Customize-your-Custom-Campaign#add-custom-videos-into-the-campaign)
   * [Adding custom music](Customize-your-Custom-Campaign#add-custom-music-to-your-campaign)

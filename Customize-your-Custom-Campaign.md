@@ -8,13 +8,13 @@ These are not required but may be helpful for you.
 To fit your theme better, you may want to change more than just the campaign parts. \
 Please note, although these options exist, I highly recommend using **modifiers** instead. \
 Modifiers support 99% of these options and offer even more! Check the bottom section for modifiers.\
-But if you prefer the old method or want an explanation for some of the options, you can learn them here. \
+But if you prefer the old method or want an explanation for some options, you can learn them here. \
 So, let us see how to customize your custom campaign directly.
 
 First, let's see how to modify the campaign days and the desktop date.
 
 Here is an example to show different types of days when loading into the main game.
-These will show up on their corresponding day based on order.
+These will show up on their corresponding day based on the order.
 The first item in the list corresponds to the first day, the second item to the second day, etc.
 
 ```JSON
@@ -33,7 +33,7 @@ Now, you might also be interested in how to change the day on the desktop. To do
 
 With these 3 options, you can set the start date to any preferred day.
 Please note, due to how the game is coded, that the first day is 1 day after the start day.
-So if you wish your game to start on the 15th, provide your start day as the 14th instead.
+So if you wish for your game to start on the 15th, provide your start day as the 14th instead.
 
 Some may have noticed that the date format is from the United States.
 So if you prefer the European date format instead, you can use the following option:
@@ -57,10 +57,10 @@ You can also provide options to change the desktop loading screen. \
 
 The loading screen will loop through the first list.
 In this example, I added three dots to simulate it loading.
-The second option contains the second part of the loading screen, showing the computer start up and login.
+The second option contains the second part of the loading screen, showing the computer startup and login.
 In this case, I only provided a dummy text. \
 Note: **Any text** in the game you can provide uses [Rich Text Markup](https://docs.unity3d.com/Packages/com.unity.ugui@3.0/manual/StyledText.html),
-so if you wish to customize it even further, use it at your hearts content!
+so if you wish to customize it even further, use it at your heart's content!
 
 A simpler option is the username on the desktop screen:
 
@@ -73,7 +73,7 @@ A simpler option is the username on the desktop screen:
 As the name suggests, it just changes the username to a different one. Fancy.
 
 Now for a "more" fun part. How to modify the desktop background.
-The background is split into two parts: first the logo shown on top, and the actual background.
+The background is split into two parts: first, the logo shown on top, and the actual background.
 I will first show how to change the background first.
 
 The background in the main game is changed every day and even has a custom one for finishing the game.
@@ -86,23 +86,23 @@ You can provide the different backgrounds for each day with:
 "disable_green_color_on_desktop": true
 ```
 
-Similar to how we provided option on how to change the different day names.
+Similar to how we provided options on how to change the different day names.
 Each image in the list corresponds to its corresponding day.
 If you wish to have a background for multiple days, just provide the same image. \
-The second option as the name suggests is the background shown after beating your campaign.
+The second option, as the name suggests, is the background shown after beating your campaign.
 
 Now for the third option. It is used to disable the green color filter over your image.
 If you wish to show your image in its pure color, use this option.
 But if you wish to keep the green CRT style of coloring, you can leave it on by not providing it.
 
-Let us talk about the logo now. Per default, it shows the Home Safety Hotline logo in the middle of your screen.
+Let us talk about the logo now. By default, it shows the Home Safety Hotline logo in the middle of your screen.
 If you don't care about the logo or do not want it, you can simply disable it with:
 
 ```JSON
 "disable_desktop_logo": true
 ```
 
-If however, you do wish to use it and even modify it, you can use the following options:
+If, however, you do wish to use it and even modify it, you can use the following options:
 
 ```JSON
 "custom_desktop_logo_name": "weird_cat.png"
@@ -111,10 +111,10 @@ If however, you do wish to use it and even modify it, you can use the following 
 
 The first option `custom_desktop_logo_name` provides the image for the logo.
 The second option `custom_desktop_logo_transparency` is used to define how transparent the logo is supposed to be.
-Per default, it is set to `0.2627`.
-So if you wish it less transparent, provide a higher number and if you want it more transparent, provide a lower number.
+By default, it is set to `0.2627`.
+So if you wish it less transparent, provide a higher number, and if you want it more transparent, provide a lower number.
 
-If you set your background and logo to your hearts content, you should see a result similar to this (or not similar):
+If you set your background and logo to your heart's content, you should see a result similar to this (or not similar):
 
 <div align="center"> 
 <img width=75% height=75% alt="image" src="https://github.com/user-attachments/assets/7bb8470d-1836-4de8-b735-4cb35fb71589"/>
@@ -188,7 +188,7 @@ And that covers this small section. The next and last section will show you how 
 
 ## Add custom videos into the campaign
 
-Similar to creating a custom emails, we must create a new file to define a video for the custom campaign.
+Similar to creating a custom email, we must create a new file to define a video for the custom campaign.
 You need to provide the following lines:
 
 ```JSON
@@ -201,7 +201,7 @@ The first line defines the name of the file as it should appear on the desktop. 
 You can make it appear as if it were an actual file or name it as you wish. \
 The second line `video_file_name` defines the video file name.
 You might have already done the same for the custom campaign end cutscenes.
-The third line should be understood already, but it defines to which campaign to be attached to.
+The third line should be understood already, but it defines which campaign to be attached to.
 
 Similar to emails, you may only want your video to appear on a specific day. You can do so with the following line:
 
@@ -213,7 +213,7 @@ After creating a video, it should appear on the desktop like so:
 
 <img width="219" height="199" alt="image" src="https://github.com/user-attachments/assets/ef244c3a-c0a2-41e4-86fe-87d33031bd0d"/>
 
-And that should cover on how to add a custom videos to the custom campaign.
+And that should cover how to add a custom video to the custom campaign.
 
 ## Add custom music to your campaign
 
@@ -237,7 +237,7 @@ If you increase the unlock days to any higher day, it will only play starting fr
 
 ## Add custom ringtones to your campaign
 
-Adding ringtones is also quite simple. For a simple ringtone you can use the following basic structure:
+Adding ringtones is also quite simple. For a simple ringtone, you can use the following basic structure:
 
 ```JSON
 {
@@ -285,7 +285,7 @@ you can simply use the following option to replace the warped ringtone:
 One cool feature that you might want is custom themes!
 
 Custom themes are very similar to in-game themes.
-You can select them in the in-game settings, or you can make them be the default theme for your campaign.
+You can select them in the in-game settings, or you can make them the default theme for your campaign.
 
 Here is a simple theme for your custom campaign. These are, as are all the other features,
 contained in a separate JSON file:
@@ -364,7 +364,7 @@ To make a caller an accuracy caller, you can use the following option:
 ```
 
 After you have done so, you can now also provide your criteria. 
-Please note, you can choose between having one or multiple criteria. For a single criterion, here is a simple check:
+Please note, you can pick between having one or multiple criteria. For a single criterion, here is a simple check:
 
 ```JSON
 "accuracy_required": 0.3,
