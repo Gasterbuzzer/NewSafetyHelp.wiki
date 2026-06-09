@@ -98,7 +98,6 @@ An example of a syntax problem in your file is:
 
 <img width="830" height="15" alt="image" src="https://github.com/user-attachments/assets/5f0c8c0c-e609-4d0f-947d-070774e46349"/>
 
-
 As you can see, the mod was unable to read the provided JSON file. 
 This could be due to a comma or quotation mark missing.
 So make sure to look for any red errors in the console if things do not work.
@@ -132,6 +131,18 @@ even if you provided the wrong answer (Just don't forget to disable it for other
 ```JSON
 "skip_callers_correctly": true
 ```
+
+## Faster Testing and Creating
+
+As you may have noticed, it's quite a chore to restart the game each time you change a small part of a JSON file. \
+So, to make it simpler, we can actually "reload" the files from inside the game and even skip some long animations. \
+First, open up the options, then scroll down until you see the `Debug Settings`. \
+Here you can enable the video and loading skips (First three checkboxes). \
+And if you scroll down even further you will see a button with the label `Reload all JSON Files`. 
+Pressing this will reload all the JSONs so that you don't need to restart the game to see the changes. \
+If this is too confusing, see the image below:
+
+![Image to Find Setting Options](images/FindSettings.png)
 
 ## Custom Campaign Basic Features
 

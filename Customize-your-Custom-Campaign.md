@@ -221,10 +221,10 @@ Adding custom music is done the same way as the previous sections:
 
 ```JSON
 {
-	"custom_campaign_attached": "Custom Campaign Name",
-	"music_audio_clip_name": "MusicClip1.wav",
+  "custom_campaign_attached": "Custom Campaign Name",
+  "music_audio_clip_name": "MusicClip1.wav",
 	
-	"unlock_day": 0
+  "unlock_day": 0
 }
 ```
 
@@ -241,11 +241,11 @@ Adding ringtones is also quite simple. For a simple ringtone, you can use the fo
 
 ```JSON
 {
-	"custom_campaign_attached": "RingtoneCampaign",
+  "custom_campaign_attached": "RingtoneCampaign",
 
-	"ringtone_audio_clip_name": "testRingtone.mp3",
+  "ringtone_audio_clip_name": "testRingtone.mp3",
 
-	"unlock_day": 0
+  "unlock_day": 0
 }
 ```
 The first line defines the custom campaign this ringtone belongs to.
@@ -254,7 +254,7 @@ Please note, if the unlock day is `0` then it will appear on every day.
 If it is set to any other number than 0, it will play only on the provided day. You can change that behavior with:
 
 ```JSON
-	"only_play_on_unlock_day": false
+"only_play_on_unlock_day": false
 ```
 
 If set to false, it will make sure the ringtone plays beginning from that day onward and not just that single day.
@@ -262,7 +262,7 @@ If set to false, it will make sure the ringtone plays beginning from that day on
 If you wish to have a random ringtone for each day, you can also set the ringtone to be appended instead:
 
 ```JSON
-	"is_append_ringtone": true
+"is_append_ringtone": true
 ```
 
 This will add the ringtone into a list, where one ringtone is picked randomly at the beginning of the day.
@@ -270,14 +270,14 @@ If you also wish to have the default ringtone be able to appear,
 you can set the following option in your custom campaign JSON:
 
 ```JSON
-	"do_not_account_default_ringtone": false
+"do_not_account_default_ringtone": false
 ```
 
 If you also wish to replace the "Network Down" ringtone,
 you can simply use the following option to replace the warped ringtone:
 
 ```JSON
-	"is_glitched_version": true
+"is_glitched_version": true
 ```
 
 ## Add custom themes to your campaign
@@ -292,14 +292,14 @@ contained in a separate JSON file:
 
 ```JSON
 {
-   "theme_custom_campaign_attached": "Quiet On Hallows Eve",
-   "theme_name": "Default Custom Campaign Theme",
+  "theme_custom_campaign_attached": "Quiet On Hallows Eve",
+  "theme_name": "Default Custom Campaign Theme",
 	
-   "title_bar_color": [0.5, 1, 1],
-   "menu_color": [0.325, 0.62, 0.263],
-   "main_window_color": [0.596, 0.263, 0.62, 0.5],
+  "title_bar_color": [0.5, 1, 1],
+  "menu_color": [0.325, 0.62, 0.263], 
+  "main_window_color": [0.596, 0.263, 0.62, 0.5],
 
-   "entry_font_color": [0.62, 0.263, 0.263]
+  "entry_font_color": [0.62, 0.263, 0.263]
 }
 ```
 
@@ -422,7 +422,7 @@ The simplest modifier you can make is:
 
 ```JSON
 {
-	"modifier_custom_campaign_attached": "Campaign Name without any typos"
+  "modifier_custom_campaign_attached": "Campaign Name without any typos"
 }
 ```
 
@@ -432,10 +432,10 @@ please check the [documentation](https://github.com/Gasterbuzzer/NewSafetyHelp/w
 
 ```JSON
 {
-        "desktop_username_text": "Bob",
-        "desktop_logo_image_name": "test.png",
-        "desktop_background_color": [0, 0.5, 0.5],
-        "entry_browser_state": false
+  "desktop_username_text": "Bob",
+  "desktop_logo_image_name": "test.png",
+  "desktop_background_color": [0, 0.5, 0.5],
+  "entry_browser_state": false
 }
 ```
 

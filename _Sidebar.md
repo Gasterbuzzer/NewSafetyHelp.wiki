@@ -8,6 +8,7 @@
 * [Your first Custom Campaign](Your-first-Custom-Campaign)
   * [Simple Custom Campaign](Your-first-Custom-Campaign#creating-the-custom-campaign)
   * [Testing and Debugging](Your-first-Custom-Campaign#testing-and-debugging)
+  * [Faster Testing and Creating](Your-first-Custom-Campaign#faster-testing-and-creating)
   * [Basic Features](Your-first-Custom-Campaign#custom-campaign-basic-features)
   * [Adding a custom caller](Your-first-Custom-Campaign#adding-your-first-caller)
   * [Warning and Game Over Caller](Your-first-Custom-Campaign#warning-and-game-over-caller)
