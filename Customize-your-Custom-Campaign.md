@@ -464,11 +464,19 @@ you will see that there are many options that you may be interested in.
 This small section is meant for more complicated features that may not be needed.
 So you can skip this section and not miss anything major.
 
-Testing can be the most exhausting point of it all,
-so having to sit through the starting computer screen can take up much of your time.
-You can actually skip the initial cutscene entirely.
-This option is a bit different, however and as such may be a bit more difficult to find. \
-Make sure you have run the game at least once!
+If you haven't seen it yet, you can set the game to skip some loading screens and videos. 
+You can do so by enabling them in the in-game options. 
+Simply open your options, scroll down, and enable the first three checkboxes.
+You can also find the "in-game reload" button at the very bottom.  \
+This allows you to reload the JSONs from inside the game without needing to restart everything. \
+You can also enable some of the DEBUG logs if you require. \
+The debug logs allow seeing what the mod is doing internally to handle some of the more complicated scenarios. \
+Here below you can find the same instructions but as an image:
+
+![Image to Find Setting Options](images/FindSettings.png)
+
+If you are running on an older version or something broke, you can set these settings manually.
+I, however, recommend using the in-game settings to enable these features.
 
 If you navigate from your games folder to _UserData_, you should be able to see a file named _MelonPreferences.cfg_:
 
