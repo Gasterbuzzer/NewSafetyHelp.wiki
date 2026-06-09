@@ -414,6 +414,22 @@ If you wish to have a random ringtone for each day, you can also set the rington
 ```
 
 This will add the ringtone into a list, where one ringtone is picked randomly at the beginning of the day.
+
+You can also set the ringtone to have a certain chance to appear instead of having the same chance as all other ringtones.
+(Please note, that this requires `"is_append_ringtone"` to be `true`.)
+
+Here you can see how to set the ringtone to have a 50% chance to be picked.
+
+```JSON
+"ringtone_chance": 0.5
+```
+
+Please note, it's recommended to have all ringtones to add to `1.0` (100%). \
+If we exceed the 100%, it will shift the chances. \
+If we for example have one ringtone with a chance of `1.0` and another with `0.5`, 
+it will actually mean that the first ringtone has a chance of 66.6% and the second ringtone has a chance of 33.3%. \
+This is because `0.5/1.5` is `0.33` (Since the total probability is 150%).
+
 If you also wish to have the default ringtone be able to appear,
 you can set the following option in your custom campaign JSON:
 
@@ -452,8 +468,40 @@ And the third line contains the contents of the text file.
 
 The last line `"text_file_unlock_day"` simply defines from which day on ward this text file will appear on the desktop.
 
-Now, similar to accuracy callers (not covered yet) and emails, you can have more control over the unlock behavior of
-your text file.
+You can also set the text file to unlock after the game has been beaten:
+
+```JSON
+"text_file_unlock_when_game_finished": true
+```
+
+Now, similar to emails and video files, you can have more control over the unlock behavior of
+your text file via the advanced accuracy checks.
+If you haven't yet, you can read up on how to check for more advanced accuracies in:
+
+[Advanced Accuracy Checks and Caller Requirements](Customize-your-Custom-Campaign#advanced-accuracy-checks-and-caller-requirements)
+
+Assuming you understand it, here is a small example of a text file with advanced checks:
+
+```JSON
+{
+  "custom_campaign_attached": "SecretCampaign",
+
+  "text_file_desktop_name": "secrets_v2",
+  
+  "text_file_contents": "This is text inside the text file. You can see it, if you open the text file in-game.",
+
+  "text_file_unlock_day": 0,
+  
+  "text_file_required_accuracy": [0.1, 0.1],
+  "text_file_accuracy_days": [5, 6],
+  "text_file_accuracy_check_type": ["leq", "geq"],
+  
+  "text_file_caller_requirement_ids": [5, 6],
+  "text_file_caller_requirement_should_be_correct": [false, false]
+}
+```
+
+That covers all on custom text files.
 
 ---
 
