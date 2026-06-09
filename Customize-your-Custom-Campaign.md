@@ -3,13 +3,14 @@
 This section covers a few more topics that may help you customize your custom campaign.
 These are not required but may be helpful for you.
 
+---
+
 ## More custom campaign customization
 
 To fit your theme better, you may want to change more than just the campaign parts. \
 Please note, although these options exist, I highly recommend using **modifiers** instead. \
-Modifiers support 99% of these options and offer even more! Check the bottom section for modifiers.\
-But if you prefer the old method or want an explanation for some options, you can learn them here. \
-So, let us see how to customize your custom campaign directly.
+So after you have understood the basics of making changes to your custom campaign, I would highly recommend checking out
+the modifiers section at the bottom of this page.
 
 First, let's see how to modify the campaign days and the desktop date.
 
@@ -80,7 +81,7 @@ The background in the main game is changed every day and even has a custom one f
 You can provide the different backgrounds for each day with:
 
 ```JSON
-"custom_campaign_desktop_backgrounds": ["firstDayBackground.png", "secondDayBackground.png", "lastThirdDayBackground.png"],
+"custom_campaign_desktop_backgrounds": ["1stDayBackground.png", "2ndDayBackground.png", "last3rdDayBackground.png"],
 "custom_campaign_desktop_game_finished_background": "IWONTHEGAMEimage.jpg",
 
 "disable_green_color_on_desktop": true
@@ -130,6 +131,7 @@ Now, as you can see in the image, you can also change the main game's logo and t
 And that covers all the custom campaign options.
 Next up is how to add custom callers to your custom campaign so that you can finally test and see it work.
 
+---
 
 ## Add custom emails into the campaign
 
@@ -174,17 +176,72 @@ You can provide an image for the custom email with:
 "email_image": "image_at_the_end_of_the_email.png"
 ```
 
+You can also provide a video instead of an image via:
+
+```JSON
+"email_animated_image": "video_of_dancing_cat.mp4"
+```
+
 If you provided everything correctly, you should see an email like the following appear:
 
 <img width=75% height=75% alt="image" src="https://github.com/user-attachments/assets/be11dfcf-e6ef-49fe-bef0-2142b22edbbd"/>
 
-For those advanced, you can change emails in the main campaign (disabled by default) as well with the following line:
+Before we had into the complicated things of emails. Here are a few options you might be interested in:
+
+The first one simply states that the email only unlocks after the player has beaten the game:
+
+```JSON
+"unlock_when_game_finished": true
+```
+
+You are also able to set the image at the end to be clickable and open a link in the browser via:
+
+```JSON
+"email_click_url": "www.google.de"
+```
+
+Please be aware, that this shouldn't be used to open up unwanted or even malicious pages. \
+There are checks in place that attempt to prevent this, but please use this responsibly.
+
+### Advanced Emails
+
+Now that you have created an email. You may be wondering on how to check for than just a simple threshold. \
+For this, simply head down to the
+[Advanced Accuracy Checks and Caller Requirements](Customize-your-Custom-Campaign#advanced-accuracy-checks-and-caller-requirements)
+section. \
+There you will see how to check for accuracy on specific days and even check if a caller was correctly answered or not
+for an email to unlock.
+
+If you already understood the advanced accuracy checks, 
+here is an example of an email that only unlock if the player got a score 
+of 100% (`1.0`) on day `5` and answered the fifth caller (`4`) correctly and got the tenth (`9`) caller wrong:
+
+```JSON
+{
+  "email_subject": "Title of the email here",
+  "email_sender": "Sender of the email",
+  "email_body": "Text that inside the email using any rich text markup features.",
+
+  "email_custom_campaign_name": "Name of the campaign the email belongs to",
+  
+  "email_required_accuracy": 1.0,
+  "email_accuracy_days": 5,
+  "email_accuracy_check_type": "geq",
+  
+  "email_caller_requirement_ids": [4, 9],
+  "email_caller_requirement_should_be_correct": [true, false]
+}
+```
+
+Now, for those advanced, you can change emails in the main campaign (disabled by default) with the following line:
 
 ```JSON
 "email_in_main_campaign": false
 ```
 
-And that covers this small section. The next and last section will show you how to add videos on the desktop.
+And that covers the email section. The next and last section will show you how to add videos on the desktop.
+
+---
 
 ## Add custom videos into the campaign
 
@@ -192,9 +249,11 @@ Similar to creating a custom email, we must create a new file to define a video 
 You need to provide the following lines:
 
 ```JSON
-"video_desktop_name": "Name of the video file on the desktop",
-"video_file_name": "video_name.mp4",
-"custom_campaign_attached": "Name of the campaign",
+{
+  "video_desktop_name": "Name of the video file on the desktop",
+  "video_file_name": "video_name.mp4",
+  "custom_campaign_attached": "Name of the campaign"
+}
 ```
 
 The first line defines the name of the file as it should appear on the desktop. \
@@ -213,7 +272,40 @@ After creating a video, it should appear on the desktop like so:
 
 <img width="219" height="199" alt="image" src="https://github.com/user-attachments/assets/ef244c3a-c0a2-41e4-86fe-87d33031bd0d"/>
 
+You can also set the custom video to unlock after one has beaten the game by adding this line:
+
+```JSON
+"video_unlock_when_game_finished": true
+```
+
+Now, similar to custom emails, you may also want to check for advanced accuracies or for specific callers.
+
+I won't be covering it again, but you can read up on it in the 
+[Advanced Accuracy Checks and Caller Requirements](Customize-your-Custom-Campaign#advanced-accuracy-checks-and-caller-requirements)
+section, which shows how to implement it for custom emails.
+
+If you already understood it, here is an example of a custom video and its requirements:
+
+```JSON
+{
+  "video_desktop_name": "Name of the video file on the desktop",
+  "video_file_name": "video_name.mp4",
+  "custom_campaign_attached": "Name of the campaign",
+
+  "video_unlock_day": 1,
+  
+  "video_required_accuracy": [0.5, 1.0],
+  "video_accuracy_days": [3, 4],
+  "video_accuracy_check_type": ["leq", "eq"],
+  
+  "video_caller_requirement_ids": 5,
+  "video_caller_requirement_should_be_correct": true
+}
+```
+
 And that should cover how to add a custom video to the custom campaign.
+
+---
 
 ## Add custom music to your campaign
 
@@ -234,6 +326,62 @@ and the second line provides the audio clip to be heard.
 The third line is a bit more complicated but similarly known. It sets when the music is allowed to play.
 By default, any music is allowed to play from the first day.
 If you increase the unlock days to any higher day, it will only play starting from that day, not any time before.
+
+If you don't wish that to happen, you can set the music to only play on unlock day:
+
+```JSON
+"only_play_on_unlock_day": true
+```
+
+---
+
+## Add intermission music to your campaign
+
+Similar to custom music, you can add intermission music. 
+Intermission music is music that plays between the callers, meaning while we are waiting for the next caller to call.
+
+For this simply create a new file with:
+
+```JSON
+{
+  "custom_campaign_attached": "Custom Campaign Name",
+  "music_audio_clip_name": "MusicClip1.wav",
+  
+  "unlock_day": 0,
+
+  "is_intermission_music": true
+}
+```
+
+The first three lines are the same as in custom music, 
+the new (fourth line) defines the music to be an intermission music.
+
+You can also define a start and end range for the intermission music. 
+
+You can either set a static start/end point by providing a single value:
+
+```JSON
+"start_range": 10,
+"end_range": 90
+```
+
+If you provide at most two values, it will instead choose between the two values:
+
+```JSON
+"start_range": [10, 20],
+"end_range": [70, 90]
+```
+
+If you provide three or more values, it will instead pick on of the points inside the list:
+
+```JSON
+"start_range": [5, 20, 40, 50],
+"end_range": [20, 70, 90]
+```
+
+That covers how to create intermission music.
+
+---
 
 ## Add custom ringtones to your campaign
 
@@ -279,6 +427,35 @@ you can simply use the following option to replace the warped ringtone:
 ```JSON
 "is_glitched_version": true
 ```
+
+---
+
+## Add custom text files to your campaign
+
+Similar to video files, you can add text files on the desktop:
+
+```JSON
+{
+  "custom_campaign_attached": "SecretCampaign",
+
+  "text_file_desktop_name": "secrets_v2",
+  
+  "text_file_contents": "This is text inside the text file. You can see it, if you open the text file in-game.",
+
+  "text_file_unlock_day": 0
+}
+```
+
+The first line defines the custom campaign this text file belongs to.
+The second line is the desktop label name. 
+And the third line contains the contents of the text file.
+
+The last line `"text_file_unlock_day"` simply defines from which day on ward this text file will appear on the desktop.
+
+Now, similar to accuracy callers (not covered yet) and emails, you can have more control over the unlock behavior of
+your text file.
+
+---
 
 ## Add custom themes to your campaign
 
@@ -354,6 +531,8 @@ Please note, this will make it only appear in the main campaign!
 
 That is all for custom themes. Let us move to modifiers.
 
+---
+
 ## Accuracy Caller
 
 An accuracy caller is a caller that is only allowed to call if they pass certain accuracies.
@@ -395,7 +574,7 @@ It is also possible to have multiple checks. For this, you can simply provide th
 In the above case, we have 4 different checks. The first check will check for greater than or equal to 30%. \
 The second check will also check if the current accuracy is not equal to 10%. And so on.
 
-Each check must be true for the caller to appear. If any of them fail, the caller will call.
+Each check must be true for the caller to appear. If any of them fail, then the caller will be skipped.
 
 As you might have noticed, the total accuracy only provided a single `true`. \
 If you only provide a single `true` for `"use_total_accuracy"`,
@@ -414,6 +593,94 @@ In the above case, we only provide 3. The 4th check will use the default value (
 
 That covers accuracy callers.
 
+---
+
+## Advanced Accuracy Checks and Caller Requirements
+
+More often than we sometimes like, we may wish to check more than just a generic accuracy. \
+Or we may wish for something to unlock only if we got a certain caller correct.
+
+For this, we can use accuracy checks and caller requirements. \
+As of writing it is possible to do so for: Custom Emails, Video Files, Text Files, Custom Cutscenes, and Accuracy
+Callers.
+
+In this section, we will cover how these work and how to use them. \
+Please be aware, that this differs for each different type. \
+So a custom email may use `"email_required_accuracy"`, while a custom text file may use `"text_file_required_accuracy"`.
+
+So let us see how to add more complicated requirements for emails as an example. \
+_Please note, you can pick between having one or multiple criteria._
+
+For a single criterion, here is a simple check:
+
+```JSON
+"email_required_accuracy": 0.3,
+"email_accuracy_days": 4,
+"email_accuracy_check_type": "geq"
+```
+
+The first line defines what accuracy we check against. In this case, `0.3` refers to 30%. \
+The second line `"email_accuracy_days"` asks for which day we want to check against.
+In other words, we wish for 30% on day 4.
+The third and most important line defines what type of check we wish to perform. \
+Since we may wish to have greater or lesser than the required accuracy. \
+The following types of checks exist:
+
+- `eq` : (Equal) The accuracy of the provided day must be equal to the provided (required) accuracy.
+- `neq` : (Not equal) The accuracy of the provided day must not be equal to the provided accuracy.
+- `geq` : (Greater than or equal) The accuracy of the provided day must be greater than or equal to the provided accuracy.
+- `leq` : (Less than or equal) The accuracy of the provided day must be less than or equal to the provided accuracy.
+- `none` : (None) A placeholder check. This check ignores the required accuracy. Used for testing. (Always true)
+
+It is also possible to have multiple checks. For this, you can simply provide them in a list manner:
+
+```JSON
+"email_required_accuracy": [0.3, 0.1, 0.9, 0.8],
+"email_accuracy_days": [4, 7, 8, 9],
+"email_accuracy_check_type": ["geq", "neq", "eq", "eq"]
+```
+
+In the above case, we have 4 different checks.
+The first check will check for greater than or equal to 30% (`0.3`) for day `4`. \
+The second check will also check if the accuracy of day `7` is not equal to 10%. \
+The third check, will check if the accuracy on day `8` is equal to `0.9` (i.e. 90%). And so on.
+
+Each check must be true for the email to appear. If any of them fail, the email will not appear and stay hidden. \
+That covers the required accuracies. Let us now check how to check for specific callers:
+
+```JSON
+"email_caller_requirement_ids": 5,
+"email_caller_requirement_should_be_correct": true
+```
+
+You will only need these two lines. \
+The first line asks for which caller we should check. \
+In our example, it will check if the sixth (0-5) caller in the custom campaign was answered correctly.
+If we actually wish for the fifth caller to have been answered incorrectly, we simply flip the `true` to `false`:
+
+```JSON
+"email_caller_requirement_ids": 5,
+"email_caller_requirement_should_be_correct": false
+```
+
+Similar to the accuracy checks, we can actually check for multiple callers at the same time:
+
+```JSON
+"email_caller_requirement_ids": [3, 4, 1],
+"email_caller_requirement_should_be_correct": [true, false, true]
+```
+
+Here again, it's 1:1 mapping.
+Meaning that the first value in the list (`3`), meaning the fourth (0-3) caller of the campaign, must have been answered correctly (`true`).
+The second value (`4`), meaning the fifth (0-4) caller of the campaign, must have been answered incorrectly (`false`).
+And the last value, the third value (`1`) (0-1), simply asks if the second caller was answered correctly.
+
+And that should be it. \
+If you wish to learn on how to implement it more than just emails,
+please check out the corresponding section or check the [documentation](Documentation) for a clean list of all features.
+
+---
+
 ## Add custom modifiers to your campaign
 
 Modifiers allow you to modify certain aspects of the game. They can be applied globally or on certain days only.
@@ -428,14 +695,14 @@ The simplest modifier you can make is:
 
 Similar to the campaign options, you can provide most of these options in modifiers.
 Here are a few options. For all available options,
-please check the [documentation](https://github.com/Gasterbuzzer/NewSafetyHelp/wiki/Documentation).
+please check the documentation section: [Custom Modifier](Documentation#custom-modifier-values).
 
 ```JSON
 {
   "desktop_username_text": "Bob",
   "desktop_logo_image_name": "test.png",
   "desktop_background_color": [0, 0.5, 0.5],
-  "entry_browser_state": false
+  "show_entry_browser_icon_on_desktop": false
 }
 ```
 
@@ -454,10 +721,12 @@ Each day in the list means that the modifier will only work on that day. You can
 Just know that "general" modifiers
 (modifiers that don't have an unlock day provided) are overwritten by "conditional" modifiers
 (Modifiers that only appear on certain days).
-Overlapping modifiers are handled by the first that comes, so avoid any conflicts if possible.
+Overlapping modifiers are handled by the last one to be applied, so avoid any conflicts if possible.
 
 Also be aware, I have not listed all options here, but if you go over to the list (next page),
 you will see that there are many options that you may be interested in.
+
+---
 
 ## Advanced Settings
 
@@ -490,6 +759,8 @@ SkipComputerScene = false
 ```
 
 Here simply change the `false` to `true` and now you won't have to watch the initial scene every time.
+
+---
 
 ## Section End
 
