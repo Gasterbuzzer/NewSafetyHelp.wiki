@@ -860,6 +860,7 @@ This is for main campaign consequence callers! For custom campaigns, see the sec
 - "timed_caller_profile_clock_horizontal_spacing" (Default: `5`) (Example: `10`): By how much the clock should be spaced
   horizontally. Zero (`0`) would mean that it is exactly on the corner. (This refers to the clock on the caller window).
 
+
 ### Final Cutscene Values
 
 - "final_cutscene_fade_to_black" (Default: `true`): If the final cutscene should fade to black.
@@ -883,6 +884,17 @@ This is for main campaign consequence callers! For custom campaigns, see the sec
   black.
 - "final_cutscene_stop_audio_after_fade" (Default: `true`): If the final cutscene sounds should stop playing the sound
   effects after the fade has finished.
+
+
+- "final_cutscene_return_to_computer_start_menu" (Default: `false`): If after the cutscene has finished, it should
+  return to the 3D Computer start menu.
+- "final_cutscene_stay_in_custom_campaign" (Default: `false`): If after the cutscene has finished, it should stay in the
+  custom campaign and not switch back to the main campaign.
+
+
+- "final_cutscene_disable_skipping" (Default: `false`): Disables the cutscene from being skipped by pressing `Space` or
+  `Enter`.
+
 
 ### Helper Values
 
