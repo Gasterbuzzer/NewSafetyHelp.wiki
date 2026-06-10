@@ -505,6 +505,70 @@ That covers all on custom text files.
 
 ---
 
+## Add custom cutscene to your campaign
+
+Now, by default, the game can only have one cutscene or in other words one ending.
+
+So, if you wish to have multiple ending cutscenes, you simply define multiple cutscenes.
+
+Here is an example of a simple custom cutscene:
+
+```JSON
+{
+  "cutscene_custom_campaign_name": "SecretCampaign",
+
+  "custom_cutscene_video_file": "video_name.mp4"
+}
+```
+
+Custom cutscenes work by having different priorities and requirements.
+
+First, let us see how to set the priority of each cutscene:
+
+```JSON
+"custom_cutscene_priority": 3
+```
+
+The higher the value the higher the priority. If a cutscene has a higher priority, it will be checked first.
+Later cutscenes with lower priority may overwrite the ones with higher priority,
+as they are checked after the higher priority ones.
+
+Now, for the important part. Since custom cutscenes are dependent on certain criteria, one sort of requires to provide those.
+Similar to the custom emails, custom text files and custom desktop videos, one provides these criteria via the
+[Advanced Accuracy Checks and Caller Requirements](Customize-your-Custom-Campaign#advanced-accuracy-checks-and-caller-requirements)
+.
+
+The above section shows an example for custom emails,
+but these do work similarly with custom cutscenes, just different keys.
+
+Here is an extensive example of a custom cutscene:
+
+```JSON
+{
+  "cutscene_custom_campaign_name": "SecretCampaign",
+
+  "custom_cutscene_video_file": "video_name.mp4",
+  
+  "custom_cutscene_required_accuracy": [0.5, 1.0],
+  "custom_cutscene_accuracy_days": [8, 9],
+  "custom_cutscene_accuracy_check_type": ["geq, geq"],
+  
+  "custom_cutscene_caller_requirement_ids": 57,
+  "custom_cutscene_caller_requirement_should_be_correct": true
+}
+```
+
+The above example says in other words: 
+Only show this ending if the user got at least a score of 50% (`0.5`) on day `8` and a score of 100% (`1.0`) on day `9`. \
+And also make sure that this ending only shows if the player got the 58th (ID: `57`) caller correctly.
+
+Please be aware, if you define custom campaign this way, it will override the main campaign cutscene value. \
+Custom cutscenes are meant to replace the normal cutscene system. \
+So if you want two different ending, either A: Set the main campaign cutscene and then create a custom cutscene. \
+Or B: Create two custom cutscenes and don't define any in the main campaign.
+
+---
+
 ## Add custom themes to your campaign
 
 One cool feature that you might want is custom themes!
