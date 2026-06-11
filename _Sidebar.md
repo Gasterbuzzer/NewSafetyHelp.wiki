@@ -25,7 +25,7 @@
   * [Adding custom themes](Customize-your-Custom-Campaign#add-custom-themes-to-your-campaign)
   * [Accuracy Callers](Customize-your-Custom-Campaign#accuracy-caller)
   * [Advanced Accuracy Checks and Caller Requirements](Customize-your-Custom-Campaign#advanced-accuracy-checks-and-caller-requirements)
-  * [Adding custom modifiers](Customize-your-Custom-Campaign#add-custom-themes-to-your-campaign)
+  * [Adding custom modifiers](Customize-your-Custom-Campaign#add-custom-modifiers-to-your-campaign)
   * [Advanced Settings](Customize-your-Custom-Campaign#advanced-settings)
 * [Documentation](Documentation)
   * [Custom Entry](Documentation#custom-entry-values)
