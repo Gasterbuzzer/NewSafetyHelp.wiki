@@ -1,4 +1,4 @@
-# Customize your Custom Campaign
+# Customize Your Custom Campaign
 
 This section covers a few more topics that may help you customize your custom campaign.
 These are not required but may be helpful for you.
@@ -43,7 +43,7 @@ So if you prefer the European date format instead, you can use the following opt
 "use_europe_date_format": true
 ```
 
-After using these options, you may get a result similar to:
+After using these options, you may get a result similar to the following:
 
 <img width="348" height="79" alt="image" src="https://github.com/user-attachments/assets/1a53cbfe-040a-45a2-ac05-f936e2fbe52c"/>
 
@@ -61,7 +61,7 @@ In this example, I added three dots to simulate it loading.
 The second option contains the second part of the loading screen, showing the computer startup and login.
 In this case, I only provided a dummy text. \
 Note: **Any text** in the game you can provide uses [Rich Text Markup](https://docs.unity3d.com/Packages/com.unity.ugui@3.0/manual/StyledText.html),
-so if you wish to customize it even further, use it at your heart's content!
+so if you wish to customize it even further, use it to your heart's content!
 
 A simpler option is the username on the desktop screen:
 
@@ -78,7 +78,7 @@ The background is split into two parts: first, the logo shown on top, and the ac
 I will first show how to change the background first.
 
 The background in the main game is changed every day and even has a custom one for finishing the game.
-You can provide the different backgrounds for each day with:
+You can provide the different backgrounds for each day with the following:
 
 ```JSON
 "custom_campaign_desktop_backgrounds": ["1stDayBackground.png", "2ndDayBackground.png", "last3rdDayBackground.png"],
@@ -90,14 +90,14 @@ You can provide the different backgrounds for each day with:
 Similar to how we provided options on how to change the different day names.
 Each image in the list corresponds to its corresponding day.
 If you wish to have a background for multiple days, just provide the same image. \
-The second option, as the name suggests, is the background shown after beating your campaign.
+The second option, as the name proposes, is the background shown after beating your campaign.
 
 Now for the third option. It is used to disable the green color filter over your image.
 If you wish to show your image in its pure color, use this option.
 But if you wish to keep the green CRT style of coloring, you can leave it on by not providing it.
 
 Let us talk about the logo now. By default, it shows the Home Safety Hotline logo in the middle of your screen.
-If you don't care about the logo or do not want it, you can simply disable it with:
+If you don't care about the logo or do not want it, you can simply disable it with the following:
 
 ```JSON
 "disable_desktop_logo": true
@@ -121,15 +121,46 @@ If you set your background and logo to your heart's content, you should see a re
 <img width=75% height=75% alt="image" src="https://github.com/user-attachments/assets/7bb8470d-1836-4de8-b735-4cb35fb71589"/>
 </div> 
 
-Now, as you can see in the image, you can also change the main game's logo and text to a different one with:
+Now, as you can see in the image,
+you can also change the main game's logo and text to a different one with the following:
 
 ```JSON
 "rename_main_game_desktop_icon": "John Safety Hotline"
 "main_game_desktop_icon_path": "pizza_cat.png"
 ```
 
-And that covers all the custom campaign options.
-Next up is how to add custom callers to your custom campaign so that you can finally test and see it work.
+### Change Wait Time
+
+You can also change the wait time between the callers with the following option:
+
+```JSON
+"waiting_time": 60
+```
+
+Which will set the wait time between the callers to 1 minute (`60` seconds).
+
+You can also provide a range to wait for:
+
+```JSON
+"waiting_time": [5, 30]
+```
+
+Here we see that we have a wait time between `5` and `30` seconds. (Which is coincidentally how the base game does it).
+
+Now, if you wish to choose between set values and not in between, simply provide them in this manner:
+
+```JSON
+"waiting_time": [5, 10, 15, 20, 25, 30]
+```
+
+So, if you provide three or more values, it will instead pick one of the elements in the list. \
+So it could either be 5 seconds or 10 seconds or even 30 seconds, but no in-between values.
+
+And that should cover most of the important bits and pieces of customizing your campaign.
+
+Please note that not everything has been listed here. \
+For the complete list, check out the [documentation](Documentation). \
+Next up is how to add custom emails to your custom campaign.
 
 ---
 
@@ -176,7 +207,7 @@ You can provide an image for the custom email with:
 "email_image": "image_at_the_end_of_the_email.png"
 ```
 
-You can also provide a video instead of an image via:
+You can also provide a video instead of an image via the following:
 
 ```JSON
 "email_animated_image": "video_of_dancing_cat.mp4"
@@ -186,7 +217,7 @@ If you provided everything correctly, you should see an email like the following
 
 <img width=75% height=75% alt="image" src="https://github.com/user-attachments/assets/be11dfcf-e6ef-49fe-bef0-2142b22edbbd"/>
 
-Before we had into the complicated things of emails. Here are a few options you might be interested in:
+Before we take a look into the complicated things of emails. Here are a few options you might be interested in:
 
 The first one simply states that the email only unlocks after the player has beaten the game:
 
@@ -194,18 +225,18 @@ The first one simply states that the email only unlocks after the player has bea
 "unlock_when_game_finished": true
 ```
 
-You are also able to set the image at the end to be clickable and open a link in the browser via:
+You are also able to set the image at the end to be clickable and open a link in the browser via the following:
 
 ```JSON
 "email_click_url": "www.google.de"
 ```
 
-Please be aware, that this shouldn't be used to open up unwanted or even malicious pages. \
+Please be aware that this shouldn't be used to open up unwanted or even malicious pages. \
 There are checks in place that attempt to prevent this, but please use this responsibly.
 
 ### Advanced Emails
 
-Now that you have created an email. You may be wondering on how to check for than just a simple threshold. \
+Now that you have created an email. You may be wondering on how to check for more than just a simple threshold. \
 For this, simply head down to the
 [Advanced Accuracy Checks and Caller Requirements](Customize-your-Custom-Campaign#advanced-accuracy-checks-and-caller-requirements)
 section. \
@@ -213,7 +244,7 @@ There you will see how to check for accuracy on specific days and even check if 
 for an email to unlock.
 
 If you already understood the advanced accuracy checks, 
-here is an example of an email that only unlock if the player got a score 
+here is an example of an email that only unlocks if the player got a score 
 of 100% (`1.0`) on day `5` and answered the fifth caller (`4`) correctly and got the tenth (`9`) caller wrong:
 
 ```JSON
@@ -340,7 +371,7 @@ If you don't wish that to happen, you can set the music to only play on unlock d
 Similar to custom music, you can add intermission music. 
 Intermission music is music that plays between the callers, meaning while we are waiting for the next caller to call.
 
-For this simply create a new file with:
+For this, simply create a new file with:
 
 ```JSON
 {
@@ -372,7 +403,7 @@ If you provide at most two values, it will instead choose between the two values
 "end_range": [70, 90]
 ```
 
-If you provide three or more values, it will instead pick on of the points inside the list:
+If you provide three or more values, it will instead pick one of the points inside the list:
 
 ```JSON
 "start_range": [5, 20, 40, 50],
@@ -416,7 +447,7 @@ If you wish to have a random ringtone for each day, you can also set the rington
 This will add the ringtone into a list, where one ringtone is picked randomly at the beginning of the day.
 
 You can also set the ringtone to have a certain chance to appear instead of having the same chance as all other ringtones.
-(Please note, that this requires `"is_append_ringtone"` to be `true`.)
+(Please note that this requires `"is_append_ringtone"` to be `true`.)
 
 Here you can see how to set the ringtone to have a 50% chance to be picked.
 
@@ -424,9 +455,9 @@ Here you can see how to set the ringtone to have a 50% chance to be picked.
 "ringtone_chance": 0.5
 ```
 
-Please note, it's recommended to have all ringtones to add to `1.0` (100%). \
+Please note, it's recommended to have all ringtones to add up to `1.0` (100%). \
 If we exceed the 100%, it will shift the chances. \
-If we for example have one ringtone with a chance of `1.0` and another with `0.5`, 
+If we, for example, have one ringtone with a chance of `1.0` and another with `0.5`, 
 it will actually mean that the first ringtone has a chance of 66.6% and the second ringtone has a chance of 33.3%. \
 This is because `0.5/1.5` is `0.33` (Since the total probability is 150%).
 
@@ -466,7 +497,7 @@ The first line defines the custom campaign this text file belongs to.
 The second line is the desktop label name. 
 And the third line contains the contents of the text file.
 
-The last line `"text_file_unlock_day"` simply defines from which day on ward this text file will appear on the desktop.
+The last line `"text_file_unlock_day"` simply defines from which day onward this text file will appear on the desktop.
 
 You can also set the text file to unlock after the game has been beaten:
 
@@ -476,7 +507,7 @@ You can also set the text file to unlock after the game has been beaten:
 
 Now, similar to emails and video files, you can have more control over the unlock behavior of
 your text file via the advanced accuracy checks.
-If you haven't yet, you can read up on how to check for more advanced accuracies in:
+If you haven't yet, you can read up on how to check for more advanced accuracies in the following section:
 
 [Advanced Accuracy Checks and Caller Requirements](Customize-your-Custom-Campaign#advanced-accuracy-checks-and-caller-requirements)
 
@@ -501,13 +532,13 @@ Assuming you understand it, here is a small example of a text file with advanced
 }
 ```
 
-That covers all on custom text files.
+That covers everything on custom text files.
 
 ---
 
-## Add custom cutscene to your campaign
+## Add a custom cutscene to your campaign
 
-Now, by default, the game can only have one cutscene or in other words one ending.
+Now, by default, the game can only have one cutscene, or in other words, one ending.
 
 So, if you wish to have multiple ending cutscenes, you simply define multiple cutscenes.
 
@@ -529,12 +560,12 @@ First, let us see how to set the priority of each cutscene:
 "custom_cutscene_priority": 3
 ```
 
-The higher the value the higher the priority. If a cutscene has a higher priority, it will be checked first.
-Later cutscenes with lower priority may overwrite the ones with higher priority,
+The higher the value, the higher the priority. If a cutscene has a higher priority, it will be checked first.
+Later cutscenes with lower priority may overwrite the ones with higher-priority,
 as they are checked after the higher priority ones.
 
-Now, for the important part. Since custom cutscenes are dependent on certain criteria, one sort of requires to provide those.
-Similar to the custom emails, custom text files and custom desktop videos, one provides these criteria via the
+Now, for the important part. Since custom cutscenes are dependent on certain criteria, one sort of requires providing those.
+Similar to the custom emails, custom text files, and custom desktop videos, one provides these criteria via the
 [Advanced Accuracy Checks and Caller Requirements](Customize-your-Custom-Campaign#advanced-accuracy-checks-and-caller-requirements)
 .
 
@@ -558,13 +589,13 @@ Here is an extensive example of a custom cutscene:
 }
 ```
 
-The above example says in other words: 
+The above example says, in other words: 
 Only show this ending if the user got at least a score of 50% (`0.5`) on day `8` and a score of 100% (`1.0`) on day `9`. \
 And also make sure that this ending only shows if the player got the 58th (ID: `57`) caller correctly.
 
-Please be aware, if you define custom campaign this way, it will override the main campaign cutscene value. \
+Please be aware, if you define a custom campaign this way, it will override the main campaign cutscene value. \
 Custom cutscenes are meant to replace the normal cutscene system. \
-So if you want two different ending, either A: Set the main campaign cutscene and then create a custom cutscene. \
+So if you want two different endings, either A: Set the main campaign cutscene and then create a custom cutscene. \
 Or B: Create two custom cutscenes and don't define any in the main campaign.
 
 ---
@@ -620,7 +651,7 @@ You can do so by adding these lines:
 ```
 
 The first option is to state that it should only override the theme called "Default Custom Campaign Theme".
-This is to allow the user more freedom when choosing a theme and it not being forced upon the user.
+This is to allow the user more freedom when choosing a theme and not have it be forced upon the user.
 Though you may not want the user to change the theme,
 for that you can add the option inside your custom campaign option (not in the theme file):
 
@@ -700,24 +731,62 @@ you can also provide them in a list manner, like so:
 "accuracy_check_type": ["geq", "neq", "eq", "eq"]
 ```
 
-Please note, the total accuracy is optional. You don't have to provide the total accuracy for all 4. \
+Please note, that the total accuracy is optional. You don't have to provide the total accuracy for all 4. \
 In the above case, we only provide 3. The 4th check will use the default value (`false`).
 
-That covers accuracy callers.
+Now, if you use the accuracy of the day instead of the total accuracy,
+you may notice, that the accuracy only counts for callers up to that caller.
+
+If you don't want that and want the accuracy to count the total day and not just up to the current caller, 
+simply add this line:
+
+```JSON
+"accuracy_caller_count_total_day_instead": true
+```
+
+This will ensure that the accuracy will count all the callers in the day, even if they have not been called yet.
+
+That covers all about accuracy callers.
+
+---
+
+## Timed Caller
+
+A timed caller is a special type of caller that is timed. \
+The player only has a given amount of time to answer the timed caller or else the call will be forcefully ended. \
+If not answered in time, it means that the player got the caller wrong.
+
+To create a timed caller, simply have a caller with an entry and add these two lines:
+
+```JSON
+"is_timed_caller": true,
+"timed_caller_duration": 60,
+```
+
+The first line is required for a caller to be a timed caller. \
+The second line defines how much time a player has to answer the caller before the call ends.
+
+Please note, that by default the timed caller will use a label / digit display to display the remaining time. \
+If you wish to instead have an analog clock, simply provide this line in any 
+[modifier](Customize-your-Custom-Campaign#add-custom-modifiers-to-your-campaign):
+
+```JSON
+"use_clock_instead_of_timer": true
+```
 
 ---
 
 ## Advanced Accuracy Checks and Caller Requirements
 
 More often than we sometimes like, we may wish to check more than just a generic accuracy. \
-Or we may wish for something to unlock only if we got a certain caller correct.
+Or we may wish for something to unlock only if we get a certain caller correct.
 
 For this, we can use accuracy checks and caller requirements. \
-As of writing it is possible to do so for: Custom Emails, Video Files, Text Files, Custom Cutscenes, and Accuracy
-Callers.
+As of writing, it is possible to do so for: Custom Emails, Custom Video Files, Custom Text Files, Custom Cutscenes, 
+and Accuracy Callers.
 
 In this section, we will cover how these work and how to use them. \
-Please be aware, that this differs for each different type. \
+Please be aware that this differs for each different type. \
 So a custom email may use `"email_required_accuracy"`, while a custom text file may use `"text_file_required_accuracy"`.
 
 So let us see how to add more complicated requirements for emails as an example. \
@@ -755,7 +824,8 @@ It is also possible to have multiple checks. For this, you can simply provide th
 In the above case, we have 4 different checks.
 The first check will check for greater than or equal to 30% (`0.3`) for day `4`. \
 The second check will also check if the accuracy of day `7` is not equal to 10%. \
-The third check, will check if the accuracy on day `8` is equal to `0.9` (i.e. 90%). And so on.
+The third check will check if the accuracy on day `8` is equal to `0.9` (i.e., 90%). \
+And so on.
 
 Each check must be true for the email to appear. If any of them fail, the email will not appear and stay hidden. \
 That covers the required accuracies. Let us now check how to check for specific callers:
@@ -788,7 +858,7 @@ The second value (`4`), meaning the fifth (0-4) caller of the campaign, must hav
 And the last value, the third value (`1`) (0-1), simply asks if the second caller was answered correctly.
 
 And that should be it. \
-If you wish to learn on how to implement it more than just emails,
+If you wish to learn how to implement it more than just emails,
 please check out the corresponding section or check the [documentation](Documentation) for a clean list of all features.
 
 ---
@@ -820,7 +890,7 @@ please check the documentation section: [Custom Modifier](Documentation#custom-m
 
 The first line should already be known. It defines the username that is shown on the desktop.
 The second line defines the logo seen on the desktop over the background picture.
-The third option (NEW!) allows you to change the color of the background.
+The third option allows you to change the color of the background.
 The last line simply enables/disables the entry browser for that day.
 
 Now, similar to the themes, you can set your modifiers to only appear on certain days. This can be done via:
@@ -835,8 +905,112 @@ Just know that "general" modifiers
 (Modifiers that only appear on certain days).
 Overlapping modifiers are handled by the last one to be applied, so avoid any conflicts if possible.
 
-Also be aware, I have not listed all options here, but if you go over to the list (next page),
+You can also set a modifier to only work after the player has beaten the custom campaign via the following:
+
+```JSON
+"only_if_game_beaten": true
+```
+
+Also be aware, I have not listed all options here, but if you go over to the list ([next page](Documentation#custom-modifier-values)),
 you will see that there are many options that you may be interested in.
+
+For now, here are a few examples of interesting modifier usages:
+
+### Change the Artbook
+
+```JSON
+{
+  "modifier_custom_campaign_attached": "Funny Custom Campaign",
+  
+  "only_if_game_beaten": true,
+  
+  "show_artbook_icon_on_desktop": true,
+  
+  "artbook_page_titles": ["Introduction", "How the idea came to be.", "First Monster Sketches"],
+  "artbook_page_descriptions": ["Hello, this is first page.", "The idea came quickly\nYes, it did.", "<- Image of the sketch"],
+  
+  "artbook_page_first_images": ["Hello.png", "thinking.png", "monster_sketch.png"],
+  "artbook_page_second_images": ["", "", "painted_sketch.png"]
+}
+```
+
+The first line (after the custom campaign attachment) 
+simply states that this should only happen after the custom campaign has been beaten.
+The second line `"show_artbook_icon_on_desktop"` simply states that the artbook should show after the campaign was beaten.
+
+Now the next 4 lines are the interesting ones.
+
+The line `"artbook_page_titles"` defines the different titles for each page in the artbook.
+The line after that `"artbook_page_descriptions"` is the text that is seen on the right side of a page.
+
+Then after that, we have the images. Every page in the artbook can have 1-2 images. 
+You only require the first image but don't need to provide any second image.
+
+Here, we provide 3 images for all 3 pages:
+
+```JSON
+"artbook_page_first_images": ["Hello.png", "thinking.png", "monster_sketch.png"]
+```
+
+But for the second images, we only provide an image for the third page (see the first two pages have empty quotation marks):
+
+```JSON
+"artbook_page_second_images": ["", "", "painted_sketch.png"]
+```    
+
+And that shows an example of how to modify the artbook. \
+Of course, you can do even more. \
+You could change the icon of the artbook or rename it. \
+Thus, have a different artbook on every day of the campaign.
+If you wish to learn more, check out the [modifier documentation](Documentation#custom-modifier-values) 
+which contains a list of every available modifier feature.
+
+### Adding animated backgrounds
+
+With the added power of modifiers, you can now make the static desktop background be animated!
+
+For this, here is an easy example for an animated background:
+
+```JSON
+{
+  "modifier_custom_campaign_attached": "Funny Custom Campaign Name",
+  
+  "unlock_day": 5,
+  
+  "animated_desktop_backgrounds": "it_burns.mp4"
+}
+```
+
+This example will set the animated background of day 5 to play the provided video file.
+
+Please be aware, if your video isn't large enough, it may show the static background behind it. \
+If you wish to avoid this and instead have a static color, simply add the following line:
+
+```JSON
+"remove_background_with_animated_background": true
+```
+
+Which you can also color differently via this funny line:
+
+```JSON
+"desktop_background_color": [255, 0, 125]
+```
+
+Similar to normal desktop backgrounds, you can also provide multiple backgrounds for multiple days:
+
+```JSON
+{
+  "modifier_custom_campaign_attached": "Funny Custom Campaign Name",
+  
+  "unlock_day": [1, 2, 3, 4, 5],
+  
+  "animated_desktop_backgrounds": ["it_burns.mp4", "no_burns.mp4", "it_burns.mp4", "no_burns.mp4", "it_burns.mp4"]
+}
+```
+
+As always, you have a lot more freedom than this small section. \
+If you wish to see more options, please check out the
+[modifier documentation](Documentation#custom-modifier-values) on the next page and see all that you can do!
 
 ---
 
@@ -844,6 +1018,8 @@ you will see that there are many options that you may be interested in.
 
 This small section is meant for more complicated features that may not be needed.
 So you can skip this section and not miss anything major.
+
+### Skip Loading Screens and Reload from Inside the Game
 
 If you haven't seen it yet, you can set the game to skip some loading screens and videos. 
 You can do so by enabling them in the in-game options. 
@@ -870,7 +1046,26 @@ Inside this file, you should be able to find the line:
 SkipComputerScene = false
 ```
 
-Here simply change the `false` to `true` and now you won't have to watch the initial scene every time.
+Here, simply change the `false` to `true` and now you won't have to watch the initial scene every time.
+
+### Hiding Video Files
+
+While developing your campaign, you might have noticed,
+that anyone can see videos and even the end cutscenes by just opening them.
+
+This can spoil the ending or may even spoil some secret ending you made. \
+To avoid this issue, NewSafetyHelp offers hiding the video files by simply renaming them to a different video type.
+
+If you, for example, have your video with the name: `very_secret_ending.mp4`. \
+You can instead rename it to `very_secret_ending.secret`. (See `mp4` -> `secret`) \
+This will prevent most users from being able to open the video and see it.
+
+You can, of course, rename it to whatever you like, like `bottled_water.bottle`. 
+The mod will attempt to automatically figure out the video type.
+
+Please note that this is only supported for video types: AVI, MOV, MP4, MPEG, and ASF.
+
+If yours isn't listed here, you won't be able to hide the video by renaming the file extension.
 
 ---
 
@@ -878,7 +1073,7 @@ Here simply change the `false` to `true` and now you won't have to watch the ini
 
 That wraps up this section. \
 If you have any other questions, feel free to message me. \
-If you want every option displayed in a cleaner matter, you can check the
+If you want every option displayed in a cleaner manner, you can check the
 [documentation](Documentation) for a list of all used and available features. \
 In any case, if you want a feature that isn't added yet, don't be afraid to ask! This isn't all there will be. \
 Anyway, have fun creating your campaigns!

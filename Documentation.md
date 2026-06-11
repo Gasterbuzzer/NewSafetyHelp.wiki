@@ -54,7 +54,7 @@ If you do not know how to use a specific option, check out its corresponding gui
 
 - "include_dlc" (Examples: `true, false`) (Default: `false`): If to **also** include in the DLC.
 
-### Caller Arcade Mode Values (Values of the caller for the Entry)
+### Arcade (Training) Mode Values (Values of the caller for the Entry)
 
 - "arcade_calls" (List) (Example: `["Hello, I have this problem…", "Hi, I think I have this problem…"]`):
   Texts that appear when called in Arcade (Training) Mode. Will choose a random one from the list.

@@ -21,7 +21,7 @@
   * [Adding intermission music](Customize-your-Custom-Campaign#add-intermission-music-to-your-campaign)
   * [Adding custom ringtones](Customize-your-Custom-Campaign#add-custom-ringtones-to-your-campaign)
   * [Adding custom text files](Customize-your-Custom-Campaign#add-custom-text-files-to-your-campaign)
-  * [Adding custom cutscene](Customize-your-Custom-Campaign#add-custom-cutscene-to-your-campaign)
+  * [Adding custom cutscene](Customize-your-Custom-Campaign#add-a-custom-cutscene-to-your-campaign)
   * [Adding custom themes](Customize-your-Custom-Campaign#add-custom-themes-to-your-campaign)
   * [Accuracy Callers](Customize-your-Custom-Campaign#accuracy-caller)
   * [Advanced Accuracy Checks and Caller Requirements](Customize-your-Custom-Campaign#advanced-accuracy-checks-and-caller-requirements)

@@ -165,6 +165,8 @@ You can also make all default entries instead be unlocked on day 1 with the foll
 "custom_campaign_empty_main_entries_permission": true
 ```
 
+(PS: You can also add the XMAS DLC entries via this option: `"use_dlc_entries": true`)
+
 And if you want to disable the default music, you can as well. 
 Just make sure to add some later, or else you won't hear anything:
 
