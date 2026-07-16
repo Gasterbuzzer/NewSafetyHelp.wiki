@@ -662,7 +662,7 @@ for that you can add the option inside your custom campaign option (not in the t
 You can also set which theme is the default theme of your campaign with:
 
 ```JSON
-"defaultTheme": "Default Custom Campaign Theme"
+"default_theme": "Default Custom Campaign Theme"
 ```
 
 Now, if you are interested, you can also add your themes to the main campaign.
