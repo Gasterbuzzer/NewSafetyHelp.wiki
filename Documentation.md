@@ -668,9 +668,8 @@ This is for main campaign consequence callers! For custom campaigns, see the sec
   Use this as a placeholder when you are not sure yet.
 
 - "text_file_caller_requirement_ids" (Example: `56` or `[51, 27, 32]`): This is a special type of check. It checks if
-  one
-  got the caller right or wrong and displays it depending on the result. For example: `[51, 27, 32]`, if you provide (
-  via the key below this one) `[true, false, true]` as well, you get the requirement that the 51st caller must have been
+  one got the caller right or wrong and displays it depending on the result. For example: `[51, 27, 32]`, if you provide 
+  (via the key below this one) `[true, false, true]` as well, you get the requirement that the 51st caller must have been
   answered correctly and that the 27th caller was answered incorrectly and that the player got the 32nd caller correct.
 
 - "text_file_caller_requirement_should_be_correct" (Example: `true` or `[true, false, true]`): If it is required for the
@@ -779,6 +778,63 @@ This is for main campaign consequence callers! For custom campaigns, see the sec
 
 - "computer_3D_screen_add_sun" (Default: `false`): This option is in work in progress. It adds a fake sun to the scene.
 
+
+---
+
+# Link Apps
+
+### Main Values
+
+- "link_app_custom_campaign_name" (Example: `"Name of the custom campaign"`): To which custom campaign the link app
+  belongs to.
+
+- "link_app_desktop_name" (Example: `"cat.html"`): Name that appears on the desktop.
+
+- "link_app_click_url" (Example: `"google.html"`): The link to open in the browser when double-clicked. (Please note,
+  there are security checks in place to prevent misuse, so not all links will work)
+
+- "link_app_desktop_icon" (Example: `"dog.png"`): Image of the link app on the desktop.
+
+### Unlock Conditions
+
+- "link_app_unlock_day" (Example: `0` or `5`): Day at which this link app can appear at.
+
+- "link_app_unlock_when_game_finished" (Default: `false`): If to unlock only when the custom campaign has been finished.
+
+- "link_app_required_accuracy" (Example: `0.2` or `[0.2, 0.5, 0.1]`): The accuracy or multiple accuracies required
+  for this link app to appear.
+
+- "link_app_accuracy_days" (Example: `1` or `[5, 2, 6]`): For which days the accuracy should be checked for. If,
+  for example, the required accuracy is set to `[0.2, 0.5, 0.1]` with the days `[5, 2, 6]`,
+  then it means that on day 5 the accuracy needs to be 0.2 (20%), for day 2 it's 0.5 (50%), and for day 6 it's 0.1 (10%).
+  Now if that can be combined with the check types to check if greater or smaller or not equal.
+
+- "link_app_accuracy_check_type" (Example: `"eq"` or `["geq", "leq"]`): Defines what type of check should be
+  performed. \
+  There are the following options: `eq` or `equal`, which means that it must be exactly equal to the required
+  accuracy. \
+  `geq` or `greaterorequal`, which checks if the current accuracy is greater than or equal to the required accuracy. \
+  `leq` or `lessorequal`, which checks if the current accuracy is less than or equal to the required accuracy. \
+  `neq` or `notequal`, which checks if the current accuracy is not equal to the required accuracy. \
+  And there is `none`, which means that no check is required and that it will always work. \
+  Use this as a placeholder when you are not sure yet.
+
+- "link_app_caller_requirement_ids" (Example: `56` or `[51, 27, 32]`): This is a special type of check. It checks if
+  one got the caller right or wrong and displays it depending on the result. For example: `[51, 27, 32]`, if you provide
+  (via the key below this one) `[true, false, true]` as well, you get the requirement that the 51st caller must have been
+  answered correctly and that the 27th caller was answered incorrectly and that the player got the 32nd caller correct.
+
+- "link_app_caller_requirement_should_be_correct" (Example: `true` or `[true, false, true]`): If it is required for the
+  caller to be correct or incorrectly answered for this to unlock. See above for an example.
+
+### Advance
+
+- "link_app_priority" (Example: `"5"`): Ordering of the link app on the desktop. Higher
+  priority means that it will appear sooner than other link apps with the same priority.
+  Lower priority (Example: `-1`) means that it will appear later on the desktop.
+
+- "link_app_desktop_position" (Example: `"5"` or `"13"`): Hard set position where the link app will appear on the
+  desktop.
 
 ---
 

@@ -39,4 +39,5 @@
   * [Custom Cutscene](Documentation#custom-cutscene-values)
   * [Custom Text File](Documentation#custom-text-file-values)
   * [Custom 3D Computer Screen](Documentation#custom-3d-computer-screen)
+  * [Link Apps](Documentation#link-apps)
   * [Custom Modifier](Documentation#custom-modifier-values)
