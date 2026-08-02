@@ -672,7 +672,7 @@ Please note, this will make it only appear in the main campaign!
 "theme_in_main_campaign": true
 ```
 
-That is all for custom themes. Let us move to modifiers.
+That is all for custom themes.
 
 ---
 
@@ -828,6 +828,72 @@ Please note, the music can be quite loud, so avoid big values.
 And the last line is a bit special. 
 By default, the game waits for 1.2s before allowing the user to click and skip the screen.
 You may not want this behavior, so you have the option to skip the wait time.
+
+---
+
+## Link App
+
+A link app is a special type of desktop program. \
+It opens a link in the default browser when opening the program.
+
+For this, simply create a new JSON file containing this basic structure:
+
+```JSON
+{
+  "link_app_custom_campaign_name": "Name of your campaign",
+
+  "link_app_desktop_name": "Random Desktop Name",
+  
+  "link_app_click_url": "https://www.google.de",
+  
+  "link_app_desktop_icon": "link_app_image.png",
+  
+  "link_app_unlock_day": 5
+}
+```
+
+The first line defines for which campaign the link app should be in.
+
+The second line defines the name that it should appear on the desktop.
+
+The third line defines the link it should open when pressed. \
+Please note that NewSafetyHelp will try to block any unsafe links, so if your link doesn't work, it was probably
+flagged.
+
+The fourth line is for defining the image the link app will use on the desktop.
+
+Now, you can also set the link app to unlock only under very certain conditions. 
+The simplest is to set an unlock day (`"link_app_unlock_day": 5`). \
+You may however want to go into more detailed unlock conditions.
+
+For this, you may use the following options:
+
+```JSON
+"link_app_unlock_when_game_finished": true,
+
+"link_app_required_accuracy": [0.1, 0.1],
+"link_app_accuracy_days": [5, 6],
+"link_app_accuracy_check_type": ["leq", "geq"],
+
+"link_app_caller_requirement_ids": [5, 6],
+"link_app_caller_requirement_should_be_correct": [false, false]
+```
+
+The first option `"link_app_unlock_when_game_finished"` sets the link app to require the player to have beaten the
+custom campaign for it to unlock.
+
+The next few lines are a bit more complicated. For this, I recommend first checking out
+the [Advanced Accuracy Checks and Caller Requirements](Customize-your-Custom-Campaign#advanced-accuracy-checks-and-caller-requirements)
+which covers these options in detail.
+
+For now, however, I will quickly explain what this example is doing.
+
+The line `"link_app_required_accuracy": [0.1, 0.1],` defines that for the first two defined days `[5, 6]`
+the player must have had a score less than 10% for the fifth day and greater or equal for the sixth day.
+
+The `"link_app_caller_requirement_ids"` line defines the required caller conditions.
+
+For this link app to unlock, it requires the player to have gotten the fifth and sixth callers wrong (`[false, false]`).
 
 ---
 
