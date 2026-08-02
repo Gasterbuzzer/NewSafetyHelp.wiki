@@ -776,6 +776,61 @@ If you wish to instead have an analog clock, simply provide this line in any
 
 ---
 
+## Custom 3D Computer Screen
+
+The base game and the DLC both use a nice 3D computer screen. \
+To replicate the same behavior in custom campaigns, one can also define custom ones for your custom campaign.
+
+For this to work, we first need to disable them from being skipped in the custom campaign file via:
+
+```JSON
+"skip_3D_computer_screen": false
+```
+
+Next, we create a new JSON file containing the 3D computer screen. 
+
+Here is a small example, though note there are many more options for that. 
+Please check the [documentation](Documentation#custom-3d-computer-screen) to see them all.
+
+```JSON
+{
+  "computer_3D_screen_custom_campaign_attached": "Name of your campaign",
+
+  "title_logo": "Title Logo.png",
+  "title_text": ["Don't press any key!", "", "Don't press any key!"],
+  
+  "computer_3D_screen_main_light_color": [255, 0, 0],
+  "disable_computer_3D_screen_main_light": false,
+
+  "disable_computer_screen_object": true,
+
+  "computer_3D_screen_music_clip_name": "testing.mp3",
+  "computer_3D_screen_music_volume": 0.07,
+
+  "computer_3D_screen_skip_click_wait_time": true
+}
+```
+
+The first option should be familiar. It sets which campaign it is for.
+
+The second and third lines define the title logo and the small text below it. 
+For the title text, please note that it will cycle through the different text.
+
+The next line is more interesting, as it defines what color the main light is supposed to have (here, very red).
+You may also decide to disable it if you do not want it by setting the next line to `true`.
+
+The line after that, we disable the computer screen from appearing in the scene,
+the same can be done for the other objects in the scene.
+
+After that, we set the music to a custom music file and set the volume to 10%. 
+Please note, the music can be quite loud, so avoid big values.
+
+And the last line is a bit special. 
+By default, the game waits for 1.2s before allowing the user to click and skip the screen.
+You may not want this behavior, so you have the option to skip the wait time.
+
+---
+
 ## Advanced Accuracy Checks and Caller Requirements
 
 More often than we sometimes like, we may wish to check more than just a generic accuracy. \
