@@ -110,6 +110,9 @@ This is for main campaign consequence callers! For custom campaigns, see the sec
   **I do not recommend** using this to replace it unless you are replacing an entry in a complicated matter.
   Use the replace option in the advanced section instead!
 
+- "portrait_video_should_loop" (Examples: `true, false`) (Default: `true`): If the animated entry for the portrait
+  should be animated.
+
 ---
 
 # Custom Campaign Values
@@ -252,13 +255,27 @@ This is for main campaign consequence callers! For custom campaigns, see the sec
 
 - "game_over_immunity" (Default: `false`): If the mod prevents the player from loosing.
 
+- "reset_game_beaten_on_week_reset" (Default: `false`): If the game should reset the "game beaten" save value when
+  resetting the week.
+
 ### Themes and Modifiers in Custom Campaign
 
 - "disable_theme_dropdown" (Default: `false`): If to prohibit the user from changing the theme option.
 
-- "defaultTheme" (Example: `Name of the theme to be applied`):
+- "default_theme" (Example: `Name of the theme to be applied`):
   The default theme to apply automatically for the custom campaign.
   If this fails, try resetting the custom campaign or select it yourself manually in the settings menu.
+
+- "remove_default_themes" (Default: `false`): If all the default themes should be removed. Please note that you require
+  having at least one custom theme for this not to cause chaos.
+
+### Custom 3D Desktop Screen
+
+- "skip_3D_computer_screen" (Default: `true`): If the custom campaign should skip the 3D computer screen. Required if
+  you provide a custom 3D computer screen.
+
+- "custom_campaign_fade_to_black" (Default: `false`): When you open the custom campaign if it should fade to black
+  before switching.
 
 ---
 
@@ -477,6 +494,8 @@ This is for main campaign consequence callers! For custom campaigns, see the sec
   priority means that it will appear (order) on the desktop first. Lower priority (Example: `-1`) means that it will
   appear (order) later on the desktop.
 
+- "video_desktop_position" (Example: `5` or `12`): Hard set position for the desktop video to appear in.
+
 ---
 
 # Custom Music Values
@@ -663,6 +682,8 @@ This is for main campaign consequence callers! For custom campaigns, see the sec
   priority means that it will appear sooner than other text files with the same priority.
   Lower priority (Example: `-1`) means that it will appear later on the desktop.
 
+- "text_file_desktop_position" (Example: `10` or `5`): Hard set position on the computer desktop to set the text file at.
+
 ---
 
 # Custom Modifier Values
@@ -726,6 +747,55 @@ This is for main campaign consequence callers! For custom campaigns, see the sec
 - "disable_phone_static" (Default: `false`): If to disable the phone static that plays when you are in a call.
 
 - "show_accuracy_display" (Default: `false`): If to display the accuracy of the day while playing.
+
+- "submit_window_default_show_last_selected" (Default: `false`): When you open the submit window if it should default to
+  the last submitted entry.
+
+- "submit_window_show_current_selected" Default: `false`): When you open the submit window if it should default to the
+  currently selected entry.
+
+- "incoming_call_title" (Example: `"Phone is ringing"`): The title of the incoming caller window.
+
+- "incoming_call_label_text" (Example: `"Someone is calling..."`): The small status text of the incoming caller window.
+
+- "incoming_call_answer_button_text" (Example: `"Answer Call"`): The text on the accept call button of the incoming
+  caller window.
+
+- "incoming_call_answer_button_image" (Example: `"cat.png"`): Replaces the icon on the accept call button in the
+  incoming caller window.
+
+- "in_game_clock_start_audio_name" (Example: `"meow.mp3"`): Replaces the clock sound effect at the start of the day.
+
+- "in_game_day_start_audio_name" (Example: `"nyah.mp3"`): Replaces the day start sound effect at the start of the day.
+
+- "in_game_logo_fade_in_sound" (Example: `"fade.mp3"`): Replaces the logo fade sound effect at the start of the day.
+
+- "in_game_clock_in_logo_animation" (Example: `["firstImage.png", "secondFrame.png", "thirdAndSoOn.png"]`): A sequence
+  of images to replace the clock in animation with.
+
+- "in_game_clock_in_logo_fade_duration" (Default: `1.82`): The duration of the clock in animation during fading in and
+  later fading out. (Total *2, since it will run twice)
+
+- "in_game_clock_in_logo_hold_duration" (Default: `1.42`): The duration of the clock in animation holds the logo before
+  fading away.
+
+- "in_game_clock_in_logo_scale" (Example: `2`) (Default: `1`): The factor by which the clock in logo should be scaled.
+
+- "in_game_phone_call_icon_center" (Default: `false`): If the in game phone call icon should be centered.
+
+- "submit_window_title" (Example: `"Decide their fate"`): The title shown for the submit window.
+
+- "submit_window_text" (Example: `"What is their issue?"`): The status text shown for the submit window.
+
+- "submit_window_icon" (Example: `"not_cat.png"`): The window icon shown for the submit window.
+
+- "in_game_clock_in_animation" (Example: `["firstImage.png", "secondFrame.png", "thirdAndSoOn.png"]`): A sequence
+  of images to replace the clock animation with. (NOTE: This is the clock, not the logo)
+
+- "in_game_clock_in_animation_duration" (Default `2.25`): Duration of the clock animation.
+
+- "in_game_clock_in_animation_scale" Example: `2`) (Default: `1`): The factor by which the in game clock animation
+  should be scaled by.
 
 ### Desktop Program Modifier Values
 
