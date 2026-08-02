@@ -686,6 +686,102 @@ This is for main campaign consequence callers! For custom campaigns, see the sec
 
 ---
 
+# Custom 3D Computer Screen
+
+### Main Values
+
+- "computer_3D_screen_custom_campaign_attached" (Example: `"Name of the custom campaign"`): Name the custom computer 3D
+  screen should belong to.
+
+- "title_logo" (Example: `"title_image.png"`): Image associated with the title logo.
+
+- "title_text" (Example: `"Press no key to continue"`): Text shown below the logo.
+
+### Lights
+
+- "disable_computer_3D_screen_main_light" (Default: `false`): If to disable the main light in the scene.
+- "computer_3D_screen_main_light_color" (Example: `[255, 80, 0]`): Color of the main light in the scene.
+
+
+- "disable_computer_3D_screen_second_main_light" (Default: `false`): If to disable the second main light in the scene.
+- "computer_3D_screen_second_main_light_color" (Example: `[255, 80, 0]`): Color of the second main light in the scene.
+
+
+- "disable_computer_3D_screen_desk_light" (Default: `false`): If to disable the desk light in the scene.
+- "computer_3D_screen_desk_light_color" (Example: `[255, 80, 0]`): Color of the desk light in the scene.
+
+
+- "disable_computer_3D_screen_keyboard_light" (Default: `false`): If to disable the keyboard in the scene.
+- "computer_3D_screen_keyboard_light_color" (Example: `[255, 80, 0]`): Color of the keyboard light in the scene.
+
+
+- "disable_computer_3D_screen_right_light" (Default: `false`): If to disable the right light in the scene.
+- "computer_3D_screen_right_light_color" (Example: `[255, 80, 0]`): Color of the right light in the scene.
+
+### Objects
+
+- "disable_computer_screen_object" (Default: `false`): If to disable the computer screen.
+
+- "disable_keyboard_object" (Default: `false`): If to disable the keyboard.
+
+- "disable_table_object" (Default: `false`): If to disable the table.
+
+### Scene / Camera
+
+- "computer_3D_screen_background_color" (Example: `[0.5, 1.0, 0.34]`): Background color of the entire scene.
+
+- "disable_computer_3D_screen_post_processing" (Default: `false`): If to disable the different effects applied to the
+  camera.
+
+# Particles
+
+- "disable_particles" (Default: `false`): If to disable the dust particles.
+
+- "particle_emission_rate" (Default: `10`): The rate at which dust particles are created.
+
+- "particle_start_size" (Default: `0.01`): The size of the dust particles.
+
+- "particle_color" (Example: `[0.5, 1.0, 0.34]`): Color of the dust particles.
+
+- "particle_image_name" (Example: `fire_particle.png`): Image that gets used when creating the dust particles.
+
+# Music
+
+- "computer_3D_screen_music_clip_name" (Example: `summer_dance.mp3`): Music file to be played in the scene.
+
+- "disable_computer_3D_screen_music" (Default: `false`): By setting this to true, one can disable the music.
+
+- "computer_3D_screen_music_volume" (Default: `0.07`): Volume of the music.
+
+- "computer_3D_screen_music_move_closer" (Default: `false`): If to bring the music closer to the camera (louder).
+
+- "computer_3D_screen_center_music" (Default: `false`): If to center the music to appear as if it came from the center
+  of the screen.
+
+### Settings
+
+- "computer_3D_screen_skip_click_wait_time" (Default: `false`): By default the game waits a bit before allowing to the
+  player to click on the 3D computer screen to skip it. By setting this to `true`, the wait gets skipped and one can
+  press immediately.
+
+### Extra Image
+
+- "enable_computer_3D_screen_background_image" (Default: `false`): Adds a second image behind the logo, can be used to
+  for example place a sun.
+
+- "computer_3D_screen_background_image" (Example: `sun.png`) (Requires `enable_computer_3D_screen_background_image`):
+  Image to set behind the title logo. E.g. a sun image.
+
+### Advanced
+
+- "computer_3D_screen_priority" (Example: `2` or `-7`) (Default: `0`): Since only a single custom computer 3D screen can
+  appear, you can the priority here.
+
+- "computer_3D_screen_add_sun" (Default: `false`): This option is in work in progress. It adds a fake sun to the scene.
+
+
+---
+
 # Custom Modifier Values
 
 ### Main Values

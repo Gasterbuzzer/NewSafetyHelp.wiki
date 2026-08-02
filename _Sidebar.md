@@ -38,4 +38,5 @@
   * [Custom Ringtone](Documentation#custom-ringtone-values)
   * [Custom Cutscene](Documentation#custom-cutscene-values)
   * [Custom Text File](Documentation#custom-text-file-values)
+  * [Custom 3D Computer Screen](Documentation#custom-3d-computer-screen)
   * [Custom Modifier](Documentation#custom-modifier-values)
