@@ -17,13 +17,13 @@ If you do not know how to use a specific option, check out its corresponding gui
 
 - "entry_audio_clip_name" (Example: `"sound.wav"`): Name of the audio clip file inside the same folder.
 
-- "access_level" (Examples (INT): `0-5`): Which access level is needed when playing the main campaign
-  (0 → No permissions needed).
+- "access_level" (Examples (INT): `0-5`): Which access level is needed when playing the main campaign (0 → No
+  permissions needed).
 
 - "include_campaign" (Examples: `true, false`) (Default: `false`): If to include it in the main campaign.
 
-- "attached_custom_campaign_name" (Example: `"Name of custom campaign"`): If to be included in a custom campaign.
-  Only requires a name to be provided. Will only show up in the custom campaign provided.
+- "attached_custom_campaign_name" (Example: `"Name of custom campaign"`): If to be included in a custom campaign. Only
+  requires a name to be provided. Will only show up in the custom campaign provided.
 
 ### Phobias
 
@@ -74,13 +74,13 @@ This is for main campaign callers! For custom campaigns, see how to add custom c
 - "caller_image_name" (Example: `"image.png"`): Name of the image for the caller inside the same folder.
 
 - "caller_chance" (Example: `0.3`) (Default `0.1`):
-  Chance that this entry replaces the caller.
-  Must be between `0.0` and `1.0`. (Or equal). Requires to be included in the main campaign for it to work.
+  Chance that this entry replaces the caller. Must be between `0.0` and `1.0`. (Or equal). Requires to be included in
+  the main campaign for it to work.
 
 - "allow_calling_again_over_restarts" (Default: `true`) (Example: `true, false`):
-  If the call is allowed to happen again upon restarting the game. The default is `true`.
-  If set to `false`, it would prevent you from getting that call again
-  (Setting this to `true` or not providing the option will reset the previous save for it).
+  If the call is allowed to happen again upon restarting the game. The default is `true`. If set to `false`, it would
+  prevent you from getting that call again (Setting this to `true` or not providing the option will reset the previous
+  save for it).
 
 ### Consequence Main Campaign Values (Values of the caller for the entry after the player got it wrong) (Requires "include_campaign" to be true)
 
@@ -101,17 +101,18 @@ This is for main campaign consequence callers! For custom campaigns, see the sec
 - "replace_entry" (Examples: `true, false`) (Default: `false`):
   Replace an entry / monster instead of adding it. (Also works in custom campaigns)
 
-- "delete_entry" (Examples: `true, false`) (Default: `false`): Deletes an entry from a custom campaign.
-  (Requires "replace_entry" to be set to `true`)
+- "delete_entry" (Examples: `true, false`) (Default: `false`): Deletes an entry from a custom campaign. (Requires
+  "replace_entry" to be set to `true`)
 
-- "monster_id" (Optional / Deprecated) (INT (Examples: `0-99999`)): ID for the monster.
-  It is best to leave it empty and let the mod handle it for you.
-  If the ID already exists, it will instead replace it.
-  **I do not recommend** using this to replace it unless you are replacing an entry in a complicated matter.
-  Use the replace option in the advanced section instead!
+- "monster_id" (Optional / Deprecated) (INT (Examples: `0-99999`)): ID for the monster. It is best to leave it empty and
+  let the mod handle it for you. If the ID already exists, it will instead replace it. **I do not recommend** using this
+  to replace it unless you are replacing an entry in a complicated matter. Use the replace option in the advanced
+  section instead!
 
 - "portrait_video_should_loop" (Examples: `true, false`) (Default: `true`): If the animated entry for the portrait
   should be animated.
+
+- "entry_compress_audio" (Default: `true`): If NewSafetyHelp should compress your audio to save on memory.
 
 ---
 
@@ -121,8 +122,8 @@ This is for main campaign consequence callers! For custom campaigns, see the sec
 
 - "custom_campaign_name" (Example: `"Custom Campaign Name"`): The internal name of the custom campaign. Must be unique.
 
-- "custom_campaign_days" (Example: `5`): Amount of days the custom campaign runs for.
-  Do not provide fewer days than you actually use.
+- "custom_campaign_days" (Example: `5`): Amount of days the custom campaign runs for. Do not provide fewer days than you
+  actually use.
 
 - "custom_campaign_desktop_name" (Example: `"Custom Campaign\nDesktop Name"`):
   Name of custom campaign on the desktop. This option is purely cosmetic!
@@ -145,12 +146,12 @@ This is for main campaign consequence callers! For custom campaigns, see the sec
 - "custom_campaign_gameover_threshold" (Default Value: `60`):
   Threshold for when to trigger the game over screen at the end of the day. (Except the first day)
 
-- "custom_campaign_warning_threshold" (Default Value: `60`): Threshold for when to trigger a warning call.
-  REMINDER: it happens after a certain caller.
+- "custom_campaign_warning_threshold" (Default Value: `60`): Threshold for when to trigger a warning call. REMINDER: it
+  happens after a certain caller.
 
 - "custom_campaign_threshold_amount" (Example: `[3, 2, 3, 4, 5, 7]`):  
-  This refers to the amount of entry / monster callers that need to have called before the warning call happens.
-  This does not include dynamic (non-entry) callers.
+  This refers to the amount of entry / monster callers that need to have called before the warning call happens. This
+  does not include dynamic (non-entry) callers.
 
 ### Game Over and End Cutscenes
 
@@ -158,9 +159,8 @@ This is for main campaign consequence callers! For custom campaigns, see the sec
   Cutscene video to show at the end of the campaign. Meaning that they finished the campaign successfully.
 
 - "custom_campaign_gameover_cutscene_video_name" (Example: `"cat_upset.mp4"`):
-  Cutscene video to show when the player loses in the campaign.
-  Meaning, when the player didn't have enough correct callers at the end of the day.
-  This does not trigger on the first day.
+  Cutscene video to show when the player loses in the campaign. Meaning, when the player didn't have enough correct
+  callers at the end of the day. This does not trigger on the first day.
 
 ### Day Customization
 
@@ -180,8 +180,8 @@ This is for main campaign consequence callers! For custom campaigns, see the sec
 
 - "custom_campaign_loading_desktop_text1"
   (Example: `["First Text loading", "First Text loading.", "First Text loading..", "First Text loading..."]`):
-  Text shown when loading into the desktop. The game loops through each text in the list.
-  So by adding a dot at the end, you can animate loading text.
+  Text shown when loading into the desktop. The game loops through each text in the list. So by adding a dot at the end,
+  you can animate loading text.
 
 - "custom_campaign_loading_desktop_text2"
   (Example: `["Second Text loading", "Second Text loading\nSecond Text loading 2"]`):
@@ -192,8 +192,8 @@ This is for main campaign consequence callers! For custom campaigns, see the sec
 - "desktop_username_text" (Example: `"USER Bob"`): Username to show on the desktop.
 
 - "custom_campaign_desktop_backgrounds" (Example: `["firstDayBackground.png", "secondDayBackground.png"]`):
-  Background to show for each different day.
-  The first image in the list is for the first day, the second image for the second day, and so on.
+  Background to show for each different day. The first image in the list is for the first day, the second image for the
+  second day, and so on.
 
 - "custom_campaign_desktop_game_finished_background" (Example: `"cat.jpg"`):
   When the player beats the game, they get to see a custom background. You can provide that banner with this option.
@@ -205,8 +205,8 @@ This is for main campaign consequence callers! For custom campaigns, see the sec
 - "custom_desktop_logo_name" (Example: `"cat.jpg"`):
   If you wish to change the logo with an image, you can use this option.
 
-- "custom_desktop_logo_transparency" (Default: `0.2627`): Allows you to set the transparency of the logo.
-  Higher values mean less transparency, and lower values mean more transparency.
+- "custom_desktop_logo_transparency" (Default: `0.2627`): Allows you to set the transparency of the logo. Higher values
+  mean less transparency, and lower values mean more transparency.
 
 - "rename_main_game_desktop_icon" (Example: `"John Safety Hotline"`): Renames the main game program to a different name.
 
@@ -228,15 +228,15 @@ This is for main campaign consequence callers! For custom campaigns, see the sec
 
 ### Music and Ringtone in custom campaigns
 
-- "remove_default_music" (Default `false`): If to remove the default music.
-  This can be helpful in adding your own music but removing the original music.
+- "remove_default_music" (Default `false`): If to remove the default music. This can be helpful in adding your own music
+  but removing the original music.
 
-- "always_randomize_music" (Default `true`): If to always use random music in custom campaigns.
-  If disabled, it will use the main game's logic for choosing the music for a specific day.
+- "always_randomize_music" (Default `true`): If to always use random music in custom campaigns. If disabled, it will use
+  the main game's logic for choosing the music for a specific day.
 
 - "do_not_account_default_ringtone" (Default `true`):
-  If we have ringtones set to append (explanation in the ringtone section),
-  it will per default not choose the default ringtone. But if set to false, it will also append the default ringtone.
+  If we have ringtones set to append (explanation in the ringtone section), it will per default not choose the default
+  ringtone. But if set to false, it will also append the default ringtone.
 
 ### Helper Options for Testing in Custom Campaign
 
@@ -250,8 +250,8 @@ This is for main campaign consequence callers! For custom campaigns, see the sec
 
 - "always_show_skip_call_wait_time" (Default: `false`): Always enables the button that skips the call wait time.
 
-- "skip_callers_correctly" (Example: `true`) (Default: `false`): Makes all callers always be correct,
-  even if the answer provided was wrong.
+- "skip_callers_correctly" (Example: `true`) (Default: `false`): Makes all callers always be correct, even if the answer
+  provided was wrong.
 
 - "game_over_immunity" (Default: `false`): If the mod prevents the player from loosing.
 
@@ -263,8 +263,8 @@ This is for main campaign consequence callers! For custom campaigns, see the sec
 - "disable_theme_dropdown" (Default: `false`): If to prohibit the user from changing the theme option.
 
 - "default_theme" (Example: `Name of the theme to be applied`):
-  The default theme to apply automatically for the custom campaign.
-  If this fails, try resetting the custom campaign or select it yourself manually in the settings menu.
+  The default theme to apply automatically for the custom campaign. If this fails, try resetting the custom campaign or
+  select it yourself manually in the settings menu.
 
 - "remove_default_themes" (Default: `false`): If all the default themes should be removed. Please note that you require
   having at least one custom theme for this not to cause chaos.
@@ -297,41 +297,39 @@ This is for main campaign consequence callers! For custom campaigns, see the sec
 - "custom_campaign_attached" (Example: `"Name of custom campaign"`):
   Name of the custom campaign it should be attached to.
 
-- "order_in_campaign" (Example: `0` or `32`): This defines the order the caller should appear in the campaign.
-  (Please be aware that it starts at 0).
+- "order_in_campaign" (Example: `0` or `32`): This defines the order the caller should appear in the campaign. (Please
+  be aware that it starts at 0).
 
 ### More options
 
-- "custom_caller_monster_name" (Example: `"Pizza Cat"`): If this caller has an entry attached to it.
-  Meaning it will ask for an answer.
+- "custom_caller_monster_name" (Example: `"Pizza Cat"`): If this caller has an entry attached to it. Meaning it will ask
+  for an answer.
 
 - "custom_caller_downed_network" (Default: `false`):
   Disables the viewing of entries while the caller is active (downed network).
 
 - "custom_caller_increases_tier" (Default: `false`): If to increase the tier when called. Only works in custom campaign.
 
-- "custom_caller_last_caller_day" (Default: `false`): If this caller was the last one for the day.
-  Only works in custom campaign.
+- "custom_caller_last_caller_day" (Default: `false`): If this caller was the last one for the day. Only works in custom
+  campaign.
 
-- "custom_caller_consequence_caller_id" (Example: `23`): If this caller is a consequence caller
-  (If the original caller was given the wrong answer, then this current caller is the consequence caller).
-  You only need to provide the ID of the original caller.
-  It will only trigger if the original caller was given the wrong answer.
-  Otherwise, this caller will be skipped.
+- "custom_caller_consequence_caller_id" (Example: `23`): If this caller is a consequence caller (If the original caller
+  was given the wrong answer, then this current caller is the consequence caller). You only need to provide the ID of
+  the original caller. It will only trigger if the original caller was given the wrong answer. Otherwise, this caller
+  will be skipped.
 
 ### Warning and Game Over
 
 - "is_warning_caller" (Default: `false`): If this caller is a warning caller (Replaces the default warning caller).
 
-- "warning_caller_day" (Example: `5`): If provided, it will only use this warning caller for the provided day.
-  If not provided, it will happen on each day (except it gets overridden by warning callers with a day provided).
+- "warning_caller_day" (Example: `5`): If provided, it will only use this warning caller for the provided day. If not
+  provided, it will happen on each day (except it gets overridden by warning callers with a day provided).
 
 - "is_gameover_caller" (Default: `false`): If this caller should replace the default game over caller.
 
-- "gameover_caller_day" (Example: `1`): Similar to how warning caller day is provided.
-  If the game over should happen on a specific day (except the first day), this caller will appear for the provided day.
-  If you do not provide this option,
-  then this caller will appear for each day, except if it already has a game over for that day.
+- "gameover_caller_day" (Example: `1`): Similar to how warning caller day is provided. If the game over should happen on
+  a specific day (except the first day), this caller will appear for the provided day. If you do not provide this
+  option, then this caller will appear for each day, except if it already has a game over for that day.
 
 ### Accuracy Caller
 
@@ -341,13 +339,13 @@ This is for main campaign consequence callers! For custom campaigns, see the sec
   The accuracy or multiple accuracies required for this caller to be shown.
 
 - "use_total_accuracy" (Example: `false` or `[true, false, true]`):
-  If to check with the total accuracy (true) or if to check with the day's accuracy (false).
-  If multiple checks exist, you can also check for a different accuracy.
-  Only use a list if each check requires a different accuracy type.
-  If not, you can provide a single one, and it will apply for all.
+  If to check with the total accuracy (true) or if to check with the day's accuracy (false). If multiple checks exist,
+  you can also check for a different accuracy. Only use a list if each check requires a different accuracy type. If not,
+  you can provide a single one, and it will apply for all.
 
 - "accuracy_check_type" (Example: `"eq"` or `["geq", "leq"]`): Defines what type of check should be performed. \
-  There are the following options: `eq` or `equal`, which means that it must be exactly equal to the required accuracy. \
+  There are the following options: `eq` or `equal`, which means that it must be exactly equal to the required
+  accuracy. \
   `geq` or `greaterorequal`, which checks if the current accuracy is greater than or equal to the required accuracy. \
   `leq` or `lessorequal`, which checks if the current accuracy is less than or equal to the required accuracy. \
   `neq` or `notequal`, which checks if the current accuracy is not equal to the required accuracy. \
@@ -366,11 +364,13 @@ This is for main campaign consequence callers! For custom campaigns, see the sec
 
 ### Advanced
 
-- "include_in_main_campaign" (Default: `false`): If it is part of the main campaign.
-  Cannot be in a custom campaign if set to `true`.
+- "include_in_main_campaign" (Default: `false`): If it is part of the main campaign. Cannot be in a custom campaign if
+  set to `true`.
 
-- "custom_caller_monster_id" (Example: `34`): ID of the monster to be attached to. Avoid using it if possible.
-  Should only be used in the main campaign unless you can guarantee that it will bind correctly.
+- "custom_caller_monster_id" (Example: `34`): ID of the monster to be attached to. Avoid using it if possible. Should
+  only be used in the main campaign unless you can guarantee that it will bind correctly.
+
+- "custom_caller_compress_audio" (Default: `true`): If NewSafetyHelp should compress your audio file to save on memory.
 
 ---
 
@@ -401,20 +401,20 @@ This is for main campaign consequence callers! For custom campaigns, see the sec
   not be combined with unlock day.
 
 - "email_unlock_threshold" (Example: `90`):
-  If you wish to make the email unlock only if they unlocked at least a certain score on the previous day.
-  90 means 90% correct. (Please note that this is a simple requirement. For more complicated requirements, use the
-  option below.)
+  If you wish to make the email unlock only if they unlocked at least a certain score on the previous day. 90 means 90%
+  correct. (Please note that this is a simple requirement. For more complicated requirements, use the option below.)
 
 - "email_required_accuracy" (Example: `0.2` or `[0.2, 0.5, 0.1]`):
   The accuracy or multiple accuracies required for this email to be unlocked.
 
-- "email_accuracy_days" (Example: `1` or `[5, 2, 6]`): For which days the accuracy should be checked for. If, for example,
-  the required accuracy is set to `[0.2, 0.5, 0.1]` with the days `[5, 2, 6]`, then it means that on day 5 the accuracy needs to
-  be 0.2 (20%), for day 2 it's 0.5 (50%), and for day 6 it's 0.1 (10%). Now if that can be combined with the check types
-  to check if greater or smaller or not equal.
+- "email_accuracy_days" (Example: `1` or `[5, 2, 6]`): For which days the accuracy should be checked for. If, for
+  example, the required accuracy is set to `[0.2, 0.5, 0.1]` with the days `[5, 2, 6]`, then it means that on day 5 the
+  accuracy needs to be 0.2 (20%), for day 2 it's 0.5 (50%), and for day 6 it's 0.1 (10%). Now if that can be combined
+  with the check types to check if greater or smaller or not equal.
 
 - "email_accuracy_check_type" (Example: `"eq"` or `["geq", "leq"]`): Defines what type of check should be performed. \
-  There are the following options: `eq` or `equal`, which means that it must be exactly equal to the required accuracy. \
+  There are the following options: `eq` or `equal`, which means that it must be exactly equal to the required
+  accuracy. \
   `geq` or `greaterorequal`, which checks if the current accuracy is greater than or equal to the required accuracy. \
   `leq` or `lessorequal`, which checks if the current accuracy is less than or equal to the required accuracy. \
   `neq` or `notequal`, which checks if the current accuracy is not equal to the required accuracy. \
@@ -422,9 +422,10 @@ This is for main campaign consequence callers! For custom campaigns, see the sec
   Use this as a placeholder when you are not sure yet.
 
 - "email_caller_requirement_ids" (Example: `56` or `[51, 27, 32]`): This is a special type of check. It checks if one
-  got the caller right or wrong and displays it depending on the result. For example: `[51, 27, 32]`, if you provide (
-  via the key below this one) `[true, false, true]` as well, you get the requirement that the 51st caller must have been
-  answered correctly and that the 27th caller was answered incorrectly and that the player got the 32nd caller correct.
+  got the caller right or wrong and displays it depending on the result. For example: `[51, 27, 32]`, if you provide
+  (via the key below this one) `[true, false, true]` as well, you get the requirement that the 51st caller must have
+  been answered correctly and that the 27th caller was answered incorrectly and that the player got the 32nd caller
+  correct.
 
 - "email_caller_requirement_should_be_correct" (Example: `true` or `[true, false, true]`): If it is required for the
   caller to be correct or incorrectly answered for this to unlock. See above for an example.
@@ -447,8 +448,8 @@ This is for main campaign consequence callers! For custom campaigns, see the sec
 
 ### Main Values
 
-- "video_desktop_name" (Example: `"dangerous_video"`): Name of the video on the desktop.
-  This is not the actual video file! (Cosmetic only)
+- "video_desktop_name" (Example: `"dangerous_video"`): Name of the video on the desktop. This is not the actual video
+  file! (Cosmetic only)
 
 - "video_file_name" (Example: `"video_file.mp4"`): The video file name. This is what gets played.
 
@@ -464,13 +465,14 @@ This is for main campaign consequence callers! For custom campaigns, see the sec
 - "video_required_accuracy" (Example: `0.2` or `[0.2, 0.5, 0.1]`):
   The accuracy or multiple accuracies required for this video to be unlocked.
 
-- "video_accuracy_days" (Example: `1` or `[5, 2, 6]`): For which days the accuracy should be checked for. If, for example,
-  the accuracy is set to `[0.2, 0.5, 0.1]` with the days `[5, 2, 6]`, then it means that on day 5 the accuracy needs to
-  be 0.2 (20%), for day 2 it's 0.5 (50%), and for day 6 it's 0.1 (10%). Now if that can be combined with the check types
-  to check if greater or smaller or not equal.
+- "video_accuracy_days" (Example: `1` or `[5, 2, 6]`): For which days the accuracy should be checked for. If, for
+  example, the accuracy is set to `[0.2, 0.5, 0.1]` with the days `[5, 2, 6]`, then it means that on day 5 the accuracy
+  needs to be 0.2 (20%), for day 2 it's 0.5 (50%), and for day 6 it's 0.1 (10%). Now if that can be combined with the
+  check types to check if greater or smaller or not equal.
 
 - "video_accuracy_check_type" (Example: `"eq"` or `["geq", "leq"]`): Defines what type of check should be performed. \
-  There are the following options: `eq` or `equal`, which means that it must be exactly equal to the required accuracy. \
+  There are the following options: `eq` or `equal`, which means that it must be exactly equal to the required
+  accuracy. \
   `geq` or `greaterorequal`, which checks if the current accuracy is greater than or equal to the required accuracy. \
   `leq` or `lessorequal`, which checks if the current accuracy is less than or equal to the required accuracy. \
   `neq` or `notequal`, which checks if the current accuracy is not equal to the required accuracy. \
@@ -478,9 +480,10 @@ This is for main campaign consequence callers! For custom campaigns, see the sec
   Use this as a placeholder when you are not sure yet.
 
 - "video_caller_requirement_ids" (Example: `56` or `[51, 27, 32]`): This is a special type of check. It checks if one
-  got the caller right or wrong and displays it depending on the result. For example: `[51, 27, 32]`, if you provide (
-  via the key below this one) `[true, false, true]` as well, you get the requirement that the 51st caller must have been
-  answered correctly and that the 27th caller was answered incorrectly and that the player got the 32nd caller correct.
+  got the caller right or wrong and displays it depending on the result. For example: `[51, 27, 32]`, if you provide
+  (via the key below this one) `[true, false, true]` as well, you get the requirement that the 51st caller must have
+  been answered correctly and that the 27th caller was answered incorrectly and that the player got the 32nd caller
+  correct.
 
 - "video_caller_requirement_should_be_correct" (Example: `true` or `[true, false, true]`): If it is required for the
   caller to be correct or incorrectly answered for this to unlock. See above for an example.
@@ -506,8 +509,8 @@ This is for main campaign consequence callers! For custom campaigns, see the sec
 
 - "music_audio_clip_name" (Example: `"music.wav"`): The music file name. This is what gets played.
 
-- "unlock_day" (Default: `0`) (Example: `1`): Music is allowed to play on any day.
-  By providing an unlock day, this music can only play starting from that day onwards.
+- "unlock_day" (Default: `0`) (Example: `1`): Music is allowed to play on any day. By providing an unlock day, this
+  music can only play starting from that day onwards.
 
 - "only_play_on_unlock_day" (Default: `false`) (Example: `true`): If it should only play on the unlock day. Per default,
   music plays from the unlock day and onward.
@@ -518,12 +521,16 @@ This is for main campaign consequence callers! For custom campaigns, see the sec
   Intermission music is a special music that instead plays between callers.
 
 - "start_range" (Example: `0.2` or `[0, 10]` or `[5, 10.5, 20]`): Start of the intermission music. If only a single
-  value, it will always start at that value. If values two are in a list, it will pick a random start between the two values.
-  Then, if three or more values are in the list, it will pick one of the elements in the list as the start.
+  value, it will always start at that value. If values two are in a list, it will pick a random start between the two
+  values. Then, if three or more values are in the list, it will pick one of the elements in the list as the start.
 
 - "end_range" (Example: `70.5` or `[20, 30.8, 80.1]`): End of the intermission music. If only a single value, it will
-  always end at that value. If two in a list, it will pick a random end between the two values. 
-  Then, if three or more values are in the list, it will pick one of the elements in the list as the end value.
+  always end at that value. If two in a list, it will pick a random end between the two values. Then, if three or more
+  values are in the list, it will pick one of the elements in the list as the end value.
+
+### Advanced
+
+- "music_compress_audio" (Default: `true`): If NewSafetyHelp should compress your audio file to save on memory.
 
 ---
 
@@ -538,30 +545,28 @@ This is for main campaign consequence callers! For custom campaigns, see the sec
 
 - "theme_in_main_campaign" (Default: `false`) (Example: `true`): If the theme should be in the **main campaign** only.
 
-- "title_bar_color" (Example: `[0.5, 1, 1]`): Color of the title bar. It is in RGB (Red, Green, Blue) format.
-  You can also append the A (Alpha) at the end.
+- "title_bar_color" (Example: `[0.5, 1, 1]`): Color of the title bar. It is in RGB (Red, Green, Blue) format. You can
+  also append the A (Alpha) at the end.
 
-- "menu_color" (Example: `[0.5, 1, 1]`): Color of the different menu options, such as buttons and text fields.
-  It is in RGB (Red, Green, Blue) format.
-  You can also append the A (Alpha) at the end.
-  (These can either be in 0-1 format (1 = 100% and 0 = 0%). Or they can be in 0-255 format (255 = 100% and 0 = 0%))
+- "menu_color" (Example: `[0.5, 1, 1]`): Color of the different menu options, such as buttons and text fields. It is in
+  RGB (Red, Green, Blue) format. You can also append the A (Alpha) at the end. (These can either be in 0-1 format (1 =
+  100% and 0 = 0%). Or they can be in 0-255 format (255 = 100% and 0 = 0%))
 
-- "main_window_color" (Example: `[255, 0, 125]`): Color of the main window, usually the background of the window.
-  It is in RGB (Red, Green, Blue) format. You can also append the A (Alpha) at the end.
-  (These can either be in 0-1 format (1 = 100% and 0 = 0%). Or they can be in 0-255 format (255 = 100% and 0 = 0%))
+- "main_window_color" (Example: `[255, 0, 125]`): Color of the main window, usually the background of the window. It is
+  in RGB (Red, Green, Blue) format. You can also append the A (Alpha) at the end. (These can either be in 0-1 format
+  (1 = 100% and 0 = 0%). Or they can be in 0-255 format (255 = 100% and 0 = 0%))
 
-- "entry_font_color" (Example: `[0.5, 1, 1]`): Color for the entry text.
-  This is the color of the text that you see when you see the entry list.
-  It is in RGB (Red, Green, Blue) format. You can also append the A (Alpha) at the end.
-  (These can either be in 0-1 format (1 = 100% and 0 = 0%). Or they can be in 0-255 format (255 = 100% and 0 = 0%))
+- "entry_font_color" (Example: `[0.5, 1, 1]`): Color for the entry text. This is the color of the text that you see when
+  you see the entry list. It is in RGB (Red, Green, Blue) format. You can also append the A (Alpha) at the end. (These
+  can either be in 0-1 format (1 = 100% and 0 = 0%). Or they can be in 0-255 format (255 = 100% and 0 = 0%))
 
 ### Conditional Theme
 
 - "unlock_day": (Example `[3, 4]`): If you want your theme to only appear on certain days, you can give a list of days.
   This requires the option below!
 
-- "attached_to_theme": (Example: "Default Custom Campaign Theme"): If you have a conditional theme,
-  you must make sure it's attached to a general theme for fallback. This option lets you attach it to a named theme.
+- "attached_to_theme": (Example: "Default Custom Campaign Theme"): If you have a conditional theme, you must make sure
+  it's attached to a general theme for fallback. This option lets you attach it to a named theme.
 
 ---
 
@@ -573,11 +578,11 @@ This is for main campaign consequence callers! For custom campaigns, see the sec
 
 - "custom_campaign_attached" (Example: `"Name of the custom campaign"`): Name of the custom campaign to be included in.
 
-- "unlock_day" (Example: `1`): When this ringtone gets unlocked. Please note it will play only on this day.
-  If you don't want this, use the below option.
+- "unlock_day" (Example: `1`): When this ringtone gets unlocked. Please note it will play only on this day. If you don't
+  want this, use the below option.
 
-- "only_play_on_unlock_day" (Default: `true`): If the ringtone is only supposed to play on the unlock day.
-  If you want the ringtone to be for every day, either set the unlock day to 0 or set this value to false.
+- "only_play_on_unlock_day" (Default: `true`): If the ringtone is only supposed to play on the unlock day. If you want
+  the ringtone to be for every day, either set the unlock day to 0 or set this value to false.
 
 ### Extra Options
 
@@ -590,13 +595,18 @@ This is for main campaign consequence callers! For custom campaigns, see the sec
   picked. For example, if you provide 0.7 and another ringtone with 1.0. Then there is a 42% chance for the 0.7 ringtone
   to appear (0.7/1.7).
 
+### Advanced
+
+- "ringtone_compress_audio" (Default: `true`): If NewSafetyHelp should compress your audio file to save on memory.
+
 ---
 
 # Custom Cutscene Values
 
 ### Main Values
 
-- "cutscene_custom_campaign_name" (Example: `"Name of the custom campaign"`): Name of the custom campaign to be included in.
+- "cutscene_custom_campaign_name" (Example: `"Name of the custom campaign"`): Name of the custom campaign to be included
+  in.
 
 - "custom_cutscene_video_file" (Example: `"final_cutscene.mp4"`): Video file to show in the cutscene.
 
@@ -606,32 +616,34 @@ This is for main campaign consequence callers! For custom campaigns, see the sec
   The accuracy or multiple accuracies required for this cutscene to be selected.
 
 - "custom_cutscene_accuracy_days" (Example: `1` or `[5, 2, 6]`): For which days the accuracy should be checked for. If,
-  for example, the required accuracy is set to `[0.2, 0.5, 0.1]` with the days `[5, 2, 6]`,
-  then it means that on day 5 the accuracy needs to be 0.2 (20%), for day 2 it's 0.5 (50%), and for day 6 it's 0.1 (10%).
-  Now if that can be combined with the check types to check if greater or smaller or not equal.
+  for example, the required accuracy is set to `[0.2, 0.5, 0.1]` with the days `[5, 2, 6]`, then it means that on day 5
+  the accuracy needs to be 0.2 (20%), for day 2 it's 0.5 (50%), and for day 6 it's 0.1 (10%). Now if that can be
+  combined with the check types to check if greater or smaller or not equal.
 
-- "custom_cutscene_accuracy_check_type" (Example: `"eq"` or `["geq", "leq"]`): Defines what type of check should be performed. \
-  There are the following options: `eq` or `equal`, which means that it must be exactly equal to the required accuracy. \
+- "custom_cutscene_accuracy_check_type" (Example: `"eq"` or `["geq", "leq"]`): Defines what type of check should be
+  performed. \
+  There are the following options: `eq` or `equal`, which means that it must be exactly equal to the required
+  accuracy. \
   `geq` or `greaterorequal`, which checks if the current accuracy is greater than or equal to the required accuracy. \
   `leq` or `lessorequal`, which checks if the current accuracy is less than or equal to the required accuracy. \
   `neq` or `notequal`, which checks if the current accuracy is not equal to the required accuracy. \
   And there is `none`, which means that no check is required and that it will always work. \
   Use this as a placeholder when you are not sure yet.
 
-- "custom_cutscene_caller_requirement_ids" (Example: `56` or `[51, 27, 32]`): This is a special type of check. It checks if one
-  got the caller right or wrong and displays it depending on the result. For example: `[51, 27, 32]`, if you provide (
-  via the key below this one) `[true, false, true]` as well, you get the requirement that the 51st caller must have been
-  answered correctly and that the 27th caller was answered incorrectly and that the player got the 32nd caller correct.
+- "custom_cutscene_caller_requirement_ids" (Example: `56` or `[51, 27, 32]`): This is a special type of check. It checks
+  if one got the caller right or wrong and displays it depending on the result. For example: `[51, 27, 32]`, if you
+  provide (via the key below this one) `[true, false, true]` as well, you get the requirement that the 51st caller must
+  have been answered correctly and that the 27th caller was answered incorrectly and that the player got the 32nd caller
+  correct.
 
-- "custom_cutscene_caller_requirement_should_be_correct" (Example: `true` or `[true, false, true]`): If it is required for the
-  caller to be correct or incorrectly answered for this to unlock. See above for an example.
+- "custom_cutscene_caller_requirement_should_be_correct" (Example: `true` or `[true, false, true]`): If it is required
+  for the caller to be correct or incorrectly answered for this to unlock. See above for an example.
 
 ### Advanced
 
-- "custom_cutscene_priority" (Example: `2` or `-7`) (Default: `0`): Ordering of the cutscene priority. Higher
-  priority means that it will be checked first. Lower priority (Example: `-1`) means that it will
-  be checked last. This shouldn't usually be used, but it helps order the decision order of cutscenes with the exact
-  same requirements.
+- "custom_cutscene_priority" (Example: `2` or `-7`) (Default: `0`): Ordering of the cutscene priority. Higher priority
+  means that it will be checked first. Lower priority (Example: `-1`) means that it will be checked last. This shouldn't
+  usually be used, but it helps order the decision order of cutscenes with the exact same requirements.
 
 ---
 
@@ -652,10 +664,10 @@ This is for main campaign consequence callers! For custom campaigns, see the sec
 - "text_file_required_accuracy" (Example: `0.2` or `[0.2, 0.5, 0.1]`):
   The accuracy or multiple accuracies required for this text file to appear.
 
-- "text_file_accuracy_days" (Example: `1` or `[5, 2, 6]`): For which days the accuracy should be checked for. If,
-  for example, the required accuracy is set to `[0.2, 0.5, 0.1]` with the days `[5, 2, 6]`,
-  then it means that on day 5 the accuracy needs to be 0.2 (20%), for day 2 it's 0.5 (50%), and for day 6 it's 0.1 (10%).
-  Now if that can be combined with the check types to check if greater or smaller or not equal.
+- "text_file_accuracy_days" (Example: `1` or `[5, 2, 6]`): For which days the accuracy should be checked for. If, for
+  example, the required accuracy is set to `[0.2, 0.5, 0.1]` with the days `[5, 2, 6]`, then it means that on day 5 the
+  accuracy needs to be 0.2 (20%), for day 2 it's 0.5 (50%), and for day 6 it's 0.1 (10%). Now if that can be combined
+  with the check types to check if greater or smaller or not equal.
 
 - "text_file_accuracy_check_type" (Example: `"eq"` or `["geq", "leq"]`): Defines what type of check should be
   performed. \
@@ -668,9 +680,10 @@ This is for main campaign consequence callers! For custom campaigns, see the sec
   Use this as a placeholder when you are not sure yet.
 
 - "text_file_caller_requirement_ids" (Example: `56` or `[51, 27, 32]`): This is a special type of check. It checks if
-  one got the caller right or wrong and displays it depending on the result. For example: `[51, 27, 32]`, if you provide 
-  (via the key below this one) `[true, false, true]` as well, you get the requirement that the 51st caller must have been
-  answered correctly and that the 27th caller was answered incorrectly and that the player got the 32nd caller correct.
+  one got the caller right or wrong and displays it depending on the result. For example: `[51, 27, 32]`, if you provide
+  (via the key below this one) `[true, false, true]` as well, you get the requirement that the 51st caller must have
+  been answered correctly and that the 27th caller was answered incorrectly and that the player got the 32nd caller
+  correct.
 
 - "text_file_caller_requirement_should_be_correct" (Example: `true` or `[true, false, true]`): If it is required for the
   caller to be correct or incorrectly answered for this to unlock. See above for an example.
@@ -678,10 +691,11 @@ This is for main campaign consequence callers! For custom campaigns, see the sec
 ### Advanced
 
 - "text_file_order_priority" (Example: `2` or `-7`) (Default: `0`): Ordering of the text file on the desktop. Higher
-  priority means that it will appear sooner than other text files with the same priority.
-  Lower priority (Example: `-1`) means that it will appear later on the desktop.
+  priority means that it will appear sooner than other text files with the same priority. Lower priority (Example: `-1`)
+  means that it will appear later on the desktop.
 
-- "text_file_desktop_position" (Example: `10` or `5`): Hard set position on the computer desktop to set the text file at.
+- "text_file_desktop_position" (Example: `10` or `5`): Hard set position on the computer desktop to set the text file
+  at.
 
 ---
 
@@ -757,6 +771,8 @@ This is for main campaign consequence callers! For custom campaigns, see the sec
 - "computer_3D_screen_center_music" (Default: `false`): If to center the music to appear as if it came from the center
   of the screen.
 
+- "computer_3D_screen_compress_music" (Default: `true`): If NewSafetyHelp should compress your audio to save on memory.
+
 ### Settings
 
 - "computer_3D_screen_skip_click_wait_time" (Default: `false`): By default the game waits a bit before allowing to the
@@ -777,7 +793,6 @@ This is for main campaign consequence callers! For custom campaigns, see the sec
   appear, you can the priority here.
 
 - "computer_3D_screen_add_sun" (Default: `false`): This option is in work in progress. It adds a fake sun to the scene.
-
 
 ---
 
@@ -801,13 +816,13 @@ This is for main campaign consequence callers! For custom campaigns, see the sec
 
 - "link_app_unlock_when_game_finished" (Default: `false`): If to unlock only when the custom campaign has been finished.
 
-- "link_app_required_accuracy" (Example: `0.2` or `[0.2, 0.5, 0.1]`): The accuracy or multiple accuracies required
-  for this link app to appear.
+- "link_app_required_accuracy" (Example: `0.2` or `[0.2, 0.5, 0.1]`): The accuracy or multiple accuracies required for
+  this link app to appear.
 
-- "link_app_accuracy_days" (Example: `1` or `[5, 2, 6]`): For which days the accuracy should be checked for. If,
-  for example, the required accuracy is set to `[0.2, 0.5, 0.1]` with the days `[5, 2, 6]`,
-  then it means that on day 5 the accuracy needs to be 0.2 (20%), for day 2 it's 0.5 (50%), and for day 6 it's 0.1 (10%).
-  Now if that can be combined with the check types to check if greater or smaller or not equal.
+- "link_app_accuracy_days" (Example: `1` or `[5, 2, 6]`): For which days the accuracy should be checked for. If, for
+  example, the required accuracy is set to `[0.2, 0.5, 0.1]` with the days `[5, 2, 6]`, then it means that on day 5 the
+  accuracy needs to be 0.2 (20%), for day 2 it's 0.5 (50%), and for day 6 it's 0.1 (10%). Now if that can be combined
+  with the check types to check if greater or smaller or not equal.
 
 - "link_app_accuracy_check_type" (Example: `"eq"` or `["geq", "leq"]`): Defines what type of check should be
   performed. \
@@ -819,19 +834,20 @@ This is for main campaign consequence callers! For custom campaigns, see the sec
   And there is `none`, which means that no check is required and that it will always work. \
   Use this as a placeholder when you are not sure yet.
 
-- "link_app_caller_requirement_ids" (Example: `56` or `[51, 27, 32]`): This is a special type of check. It checks if
-  one got the caller right or wrong and displays it depending on the result. For example: `[51, 27, 32]`, if you provide
-  (via the key below this one) `[true, false, true]` as well, you get the requirement that the 51st caller must have been
-  answered correctly and that the 27th caller was answered incorrectly and that the player got the 32nd caller correct.
+- "link_app_caller_requirement_ids" (Example: `56` or `[51, 27, 32]`): This is a special type of check. It checks if one
+  got the caller right or wrong and displays it depending on the result. For example: `[51, 27, 32]`, if you provide
+  (via the key below this one) `[true, false, true]` as well, you get the requirement that the 51st caller must have
+  been answered correctly and that the 27th caller was answered incorrectly and that the player got the 32nd caller
+  correct.
 
 - "link_app_caller_requirement_should_be_correct" (Example: `true` or `[true, false, true]`): If it is required for the
   caller to be correct or incorrectly answered for this to unlock. See above for an example.
 
 ### Advance
 
-- "link_app_priority" (Example: `"5"`): Ordering of the link app on the desktop. Higher
-  priority means that it will appear sooner than other link apps with the same priority.
-  Lower priority (Example: `-1`) means that it will appear later on the desktop.
+- "link_app_priority" (Example: `"5"`): Ordering of the link app on the desktop. Higher priority means that it will
+  appear sooner than other link apps with the same priority. Lower priority (Example: `-1`) means that it will appear
+  later on the desktop.
 
 - "link_app_desktop_position" (Example: `"5"` or `"13"`): Hard set position where the link app will appear on the
   desktop.
@@ -859,14 +875,13 @@ This is for main campaign consequence callers! For custom campaigns, see the sec
 - "video_player_desktop_wide_mode" (Default: `false`): If the desktop video player should be set to wide mode instead of
   using 4:3. Use this feature if you wish to play video files that do no fit into 4:3 cleanly (Example: 16:10 or 16:9).
 
-- "date_label_custom_text" (Example: `"2019/11/17"`): Option to set the date to any custom string. It does not have to be
-  anything date related, you could simply let it show `"The cat dances"`.
+- "date_label_custom_text" (Example: `"2019/11/17"`): Option to set the date to any custom string. It does not have to
+  be anything date related, you could simply let it show `"The cat dances"`.
 
 ### Desktop Background Values
 
-- "desktop_backgrounds" (Example: `["cat.png", "dog.png"]`): Different desktop backgrounds.
-  Will attempt to show the backgrounds in the same order as the unlock day if provided.
-  If not, it will attempt to show it following the list.
+- "desktop_backgrounds" (Example: `["cat.png", "dog.png"]`): Different desktop backgrounds. Will attempt to show the
+  backgrounds in the same order as the unlock day if provided. If not, it will attempt to show it following the list.
 
 - "animated_desktop_backgrounds" (Example: `"test_video.mp4"` or `["cats.mp4", "dog.mov"]`): The different animated
   desktop backgrounds. Must be videos. Use the same logic as the normal desktop image backgrounds.
@@ -888,8 +903,8 @@ This is for main campaign consequence callers! For custom campaigns, see the sec
 - "desktop_logo_image_name" (Example: `"cat.png"`):
   If you want to change the logo that hovers above the desktop background to a different image.
 
-- "desktop_logo_transparency" (Example: `0.2627`): Option to change the transparency of the logo.
-  Note: This can also be done by setting the color.
+- "desktop_logo_transparency" (Example: `0.2627`): Option to change the transparency of the logo. Note: This can also be
+  done by setting the color.
 
 ### In Game Values
 
@@ -941,8 +956,8 @@ This is for main campaign consequence callers! For custom campaigns, see the sec
 
 - "submit_window_icon" (Example: `"not_cat.png"`): The window icon shown for the submit window.
 
-- "in_game_clock_in_animation" (Example: `["firstImage.png", "secondFrame.png", "thirdAndSoOn.png"]`): A sequence
-  of images to replace the clock animation with. (NOTE: This is the clock, not the logo)
+- "in_game_clock_in_animation" (Example: `["firstImage.png", "secondFrame.png", "thirdAndSoOn.png"]`): A sequence of
+  images to replace the clock animation with. (NOTE: This is the clock, not the logo)
 
 - "in_game_clock_in_animation_duration" (Default `2.25`): Duration of the clock animation.
 
@@ -957,45 +972,46 @@ This is for main campaign consequence callers! For custom campaigns, see the sec
 - "main_game_desktop_icon_path" (Example: `"cat.png"`): Icon of the game on the desktop.
 
 
-- "show_mailbox_icon_on_desktop" (Example: `false`): If to enable or disable the mailbox.
-  Please note, setting it to false will hide the icon on the desktop.
+- "show_mailbox_icon_on_desktop" (Example: `false`): If to enable or disable the mailbox. Please note, setting it to
+  false will hide the icon on the desktop.
 
-- "desktop_mailbox_image_name" (Example: `"two_cats.png"`): Changes the mailbox program icon to the provided valid image.
+- "desktop_mailbox_image_name" (Example: `"two_cats.png"`): Changes the mailbox program icon to the provided valid
+  image.
 
 - "rename_mailbox_program" (Example: `"Home Safety Mailbox"`): Renames the mailbox program to a different name.
 
-- "desktop_mailbox_program_title" (Example: `"Home Safety Mailbox"`): Renames the title of the mailbox (when the window is
-  open) to the given name.
+- "desktop_mailbox_program_title" (Example: `"Home Safety Mailbox"`): Renames the title of the mailbox (when the window
+  is open) to the given name.
 
 
-- "show_entry_browser_icon_on_desktop" (Example: `false`): If to enable or disable the entry browser.
-  Please note, setting it to false will hide the icon on the desktop.
-  This option is different from the custom campaign one.
+- "show_entry_browser_icon_on_desktop" (Example: `false`): If to enable or disable the entry browser. Please note,
+  setting it to false will hide the icon on the desktop. This option is different from the custom campaign one.
 
 - "desktop_entry_browser_image_name" (Example: `"two_cats.png"`): Changes the entry browser program icon to the provided
   valid image.
 
-- "rename_entry_browser_program" (Example: `"Home Safety Entry Browser"`): Renames the entry browser program to a different name.
+- "rename_entry_browser_program" (Example: `"Home Safety Entry Browser"`): Renames the entry browser program to a
+  different name.
 
-- "desktop_entry_browser_program_title" (Example: `"Home Safety Entry Browser"`): Renames the title of the entry browser 
+- "desktop_entry_browser_program_title" (Example: `"Home Safety Entry Browser"`): Renames the title of the entry browser
   (when the window is open) to the given name.
 
 
-- "show_scorecard_icon_on_desktop" (Example: `true`): If to enable or disable scorecard.
-  Please note, setting it to false will hide the icon on the desktop.
-  This option is different from the custom campaign one.
+- "show_scorecard_icon_on_desktop" (Example: `true`): If to enable or disable scorecard. Please note, setting it to
+  false will hide the icon on the desktop. This option is different from the custom campaign one.
 
 - "desktop_scorecard_image_name" (Example: `"two_cats.png"`):
   Changes the scorecard program icon to the provided valid image.
 
-- "desktop_scorecard_program_image_name" (Example: `"Weekly Report"`): Renames the weekly report / scorecard program to a given name.
+- "desktop_scorecard_program_image_name" (Example: `"Weekly Report"`): Renames the weekly report / scorecard program to
+  a given name.
 
-- "desktop_scorecard_program_title" (Example: `"Weekly Report"`): Renames the weekly report / scorecard window title to a given name.
+- "desktop_scorecard_program_title" (Example: `"Weekly Report"`): Renames the weekly report / scorecard window title to
+  a given name.
 
 
-- "show_artbook_icon_on_desktop" (Example: `false`): If to enable or disable artbook.
-  Please note, setting it to false will hide the icon on the desktop.
-  This option is different from the custom campaign one.
+- "show_artbook_icon_on_desktop" (Example: `false`): If to enable or disable artbook. Please note, setting it to false
+  will hide the icon on the desktop. This option is different from the custom campaign one.
 
 - "desktop_artbook_image_name" (Example: `"two_cats.png"`):
   Changes the artbooks program icon to the provided valid image.
@@ -1005,14 +1021,13 @@ This is for main campaign consequence callers! For custom campaigns, see the sec
 - "desktop_artbook_program_title" (Example: `"Small Book"`): Renames the artbook window title to a given name.
 
 
-- "show_arcade_icon_on_desktop" (Example: `true`): If to enable or disable arcade.
-  Please note, setting it to false will hide the icon on the desktop.
-  This option is different from the custom campaign one.
+- "show_arcade_icon_on_desktop" (Example: `true`): If to enable or disable arcade. Please note, setting it to false will
+  hide the icon on the desktop. This option is different from the custom campaign one.
 
 - "desktop_arcade_image_name" (Example: `"two_cats.png"`): Changes the arcade program icon to the provided valid image.
 
-- "rename_arcade_program" (Example: `"Arcade and not training mode"`): Renames the arcade desktop program name to a given
-  name.
+- "rename_arcade_program" (Example: `"Arcade and not training mode"`): Renames the arcade desktop program name to a
+  given name.
 
 
 - "artbook_page_titles" (Example: `"All Pages"` or `["First Page", "Second Page"]`): Either a list of titles or you
@@ -1031,7 +1046,8 @@ This is for main campaign consequence callers! For custom campaigns, see the sec
   page) simply provide an empty string (i.e. `""`).
 
 
-- "desktop_credits_image_name" (Example: `"two_cats.png"`): Changes the credits program icon to the provided valid image.
+- "desktop_credits_image_name" (Example: `"two_cats.png"`): Changes the credits program icon to the provided valid
+  image.
 
 - "desktop_credits" (Example: `"We thank Nick Lives for the game and every..."`): Contents of the desktop credits.
 
@@ -1043,20 +1059,24 @@ This is for main campaign consequence callers! For custom campaigns, see the sec
 
 - "rename_options_program" (Example: `"Special Settings"`): Renames the option program on the desktop to a given name.
 
-- "desktop_options_program_title" (Example: `"Special Settings"`): Renames the option program window name to a given name.
+- "desktop_options_program_title" (Example: `"Special Settings"`): Renames the option program window name to a given
+  name.
 
-- "desktop_options_image_name" (Example: `"two_cats.png"`): Changes the options program icon to the provided valid image.
+- "desktop_options_image_name" (Example: `"two_cats.png"`): Changes the options program icon to the provided valid
+  image.
 
 ### Timed Caller Values
 
-- "use_clock_instead_of_timer" (Default: `false`): If the timed caller should show an analog clock instead of a digital clock.
+- "use_clock_instead_of_timer" (Default: `false`): If the timed caller should show an analog clock instead of a digital
+  clock.
 
 
-- "caller_digital_clock_tick_rate" (Example: `1` or `5.5`): Update rate at which the digital clock should update its values. If
-  at 1 second, it will update every 1 second. If, for example, we have it at 10 seconds, it will update every 10 seconds.
-- "caller_analog_clock_tick_rate" (Example: `0.05` or `1`): Update rate at which the analog clock should move the clock handle.
-  If at 0.1 seconds, it will move the clock handle every 0.1 seconds. If, for example, we have it at 1 second, it will
-  move the clock handle every second.
+- "caller_digital_clock_tick_rate" (Example: `1` or `5.5`): Update rate at which the digital clock should update its
+  values. If at 1 second, it will update every 1 second. If, for example, we have it at 10 seconds, it will update every
+  10 seconds.
+- "caller_analog_clock_tick_rate" (Example: `0.05` or `1`): Update rate at which the analog clock should move the clock
+  handle. If at 0.1 seconds, it will move the clock handle every 0.1 seconds. If, for example, we have it at 1 second,
+  it will move the clock handle every second.
 
 
 - "timed_caller_disconnect_message" (Example: `"CALLER DISCONNECTED: CONNECTION LOST"`): Message to show after a timed
@@ -1064,7 +1084,8 @@ This is for main campaign consequence callers! For custom campaigns, see the sec
 
 
 - "timed_caller_start_audio_name" (Example: `"bell.wav"`): Sound effect played at the start of the timed caller.
-- "timed_caller_half_point_audio_name" (Example: `"pipe.wav"`): Sound effect played at the half point of the timed caller.
+- "timed_caller_half_point_audio_name" (Example: `"pipe.wav"`): Sound effect played at the half point of the timed
+  caller.
 - "timed_caller_critical_audio_name" (Example: `"critical_sound.wav"`): Sound effect played close to the end of the
   timed caller when time is running out.
 
@@ -1082,7 +1103,6 @@ This is for main campaign consequence callers! For custom campaigns, see the sec
 - "timed_caller_profile_clock_horizontal_spacing" (Default: `5`) (Example: `10`): By how much the clock should be spaced
   horizontally. Zero (`0`) would mean that it is exactly on the corner. (This refers to the clock on the caller window).
 
-
 ### Final Cutscene Values
 
 - "final_cutscene_fade_to_black" (Default: `true`): If the final cutscene should fade to black.
@@ -1091,7 +1111,8 @@ This is for main campaign consequence callers! For custom campaigns, see the sec
 - "final_cutscene_shake" (Default: `true`): If the final cutscene should shake the screen while fading.
 
 
-- "final_cutscene_glitch_sounds" (Default: `true`): If the final cutscene should play the glitch sound effects while fading.
+- "final_cutscene_glitch_sounds" (Default: `true`): If the final cutscene should play the glitch sound effects while
+  fading.
 
 
 - "final_cutscene_prevent_clicks" (Default: `true`): If the final cutscene should prevent the user from clicking things.
@@ -1117,11 +1138,21 @@ This is for main campaign consequence callers! For custom campaigns, see the sec
 - "final_cutscene_disable_skipping" (Default: `false`): Disables the cutscene from being skipped by pressing `Space` or
   `Enter`.
 
-
 ### Helper Values
 
-- "skip_desktop_loading" (Default: `false`): If enabled, this option allows skipping the desktop loading screen (OS
-  boot sequence).
+- "skip_desktop_loading" (Default: `false`): If enabled, this option allows skipping the desktop loading screen (OS boot
+  sequence).
+
+### Advanced
+
+- "final_cutscene_compress_audio" (Default: `true`): If NewSafetyHelp should compress your final cutscene audio to save
+  on memory.
+
+- "timed_caller_compress_audio" (Default: `true`): If NewSafetyHelp should compress your timed caller audio to save on
+  memory. This is only for the clock sound effects.
+
+- "clocked_in_compress_audio" (Default: `true`): If NewSafetyHelp should compress your clock in audio to save on memory.
+  This is the audio that gets played while your clocking in.
 
 ***
 
